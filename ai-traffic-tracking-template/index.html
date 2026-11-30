@@ -65,7 +65,7 @@
       {
         "@type": "Question",
         "name": "What metrics should I report for AI traffic?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Sessions, engaged sessions, engagement rate, key events (conversions), conversion rate and landing pages. Compare AI traffic with organic search to judge its quality." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Key events, key event rate, sessions, total users, returning users, avg. engagement time on site and bounce rate. The template tracks these across two tabs: Monthly Performance and AI Traffic Source Performance. Compare AI traffic with organic search to judge its quality." }
       },
       {
         "@type": "Question",
@@ -93,7 +93,7 @@
     "description": "A step-by-step guide to setting up AI traffic tracking in Google Analytics 4 using the XYZ Lab template.",
     "totalTime": "PT5M",
     "step": [
-      { "@type": "HowToStep", "position": 1, "name": "Download and open the template", "text": "The template has four tabs. Start with the GA4 Setup Guide, which walks you through creating a custom channel group for AI traffic." },
+      { "@type": "HowToStep", "position": 1, "name": "Download and open the template", "text": "The template has two tabs: Monthly Performance and AI Traffic Source Performance. Set up your GA4 AI Assistants channel group first so your AI referral traffic is correctly separated from generic referral." },
       { "@type": "HowToStep", "position": 2, "name": "Create the AI Assistants channel group in GA4", "text": "Go to Admin → Data Settings → Channel Groups → Create new. Paste the regex from the Regex Rule Sheet into the Source filter. Name the channel AI Assistants." },
       { "@type": "HowToStep", "position": 3, "name": "Verify the setup", "text": "In GA4, go to Reports → Acquisition → Traffic acquisition and switch the dimension to Session default channel group. AI Assistants will appear as a row once you have AI traffic." },
       { "@type": "HowToStep", "position": 4, "name": "Track monthly in the report sheet", "text": "Copy your AI Assistants data from GA4 each month and paste it into the Monthly Report Sheet to track trends over time." }
@@ -292,7 +292,7 @@
       <ul>
         <li>Track AI traffic from <strong>ChatGPT, Perplexity, Claude, Gemini, Copilot</strong> and 10+ other sources</li>
         <li><strong>Ready-made GA4 custom channel group</strong> with a regex rule you can copy and paste</li>
-        <li><strong>Monthly report sheet</strong> to track sessions, engagement rate and conversions from AI sources</li>
+        <li><strong>Monthly Performance tab</strong> to track key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate from AI sources</li>
         <li><strong>No Google Tag Manager required</strong> for the core setup</li>
         <li>Free to download</li>
       </ul>
@@ -301,10 +301,8 @@
     <section class="content-section" aria-label="What's inside">
       <h2>What's Inside the Template</h2>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">📋</div><h3>GA4 Setup Guide</h3><p>Step-by-step instructions to create a custom AI Assistants channel group in GA4.</p></div>
-        <div class="include-card"><div class="ic-icon">🔧</div><h3>Regex Rule Sheet</h3><p>Ready-made regex patterns for 15+ AI referral domains, updated for 2025.</p></div>
-        <div class="include-card"><div class="ic-icon">📈</div><h3>Monthly Report Sheet</h3><p>Track AI sessions, engagement rate, conversions and revenue month by month.</p></div>
-        <div class="include-card"><div class="ic-icon">🌐</div><h3>Source Reference</h3><p>Full list of AI referral domains with notes on which pass referrer data reliably.</p></div>
+        <div class="include-card"><div class="ic-icon">📈</div><h3>Monthly Performance</h3><p>Month-by-month view of key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate from AI traffic sources.</p></div>
+        <div class="include-card"><div class="ic-icon">🌐</div><h3>AI Traffic Source Performance</h3><p>Breakdown by AI source (ChatGPT, Perplexity, Claude, Gemini, Copilot and others) — compare quality and key event rate across platforms.</p></div>
       </div>
     </section>
 
@@ -321,7 +319,7 @@
     <section class="content-section">
       <h2>How to Track AI Traffic in GA4 (Step by Step)</h2>
       <div class="steps-grid">
-        <div class="step-card"><div class="step-num">1</div><h3>Download and open the template</h3><p>The template has four tabs. Start with the GA4 Setup Guide, which walks you through creating a custom channel group for AI traffic.</p></div>
+        <div class="step-card"><div class="step-num">1</div><h3>Download and open the template</h3><p>The template has two tabs: Monthly Performance and AI Traffic Source Performance. Set up your GA4 AI Assistants channel group first so the data flows correctly.</p></div>
         <div class="step-card"><div class="step-num">2</div><h3>Create the AI Assistants channel group</h3><p>Go to Admin &gt; Data Settings &gt; Channel Groups &gt; Create new. Paste the regex from the Regex Rule Sheet into the Source filter. Name the channel "AI Assistants".</p></div>
         <div class="step-card"><div class="step-num">3</div><h3>Verify the setup</h3><p>In GA4, go to Reports &gt; Acquisition &gt; Traffic acquisition and switch to Session default channel group. AI Assistants will appear as a row once you have AI traffic.</p></div>
         <div class="step-card"><div class="step-num">4</div><h3>Track monthly in the report sheet</h3><p>Copy your AI Assistants data from GA4 each month and paste it into the Monthly Report Sheet to track trends over time.</p></div>
@@ -355,7 +353,7 @@
         <li><strong>Regex rule</strong> - A source filter that captures all major AI referral domains with a single rule</li>
         <li><strong>UTM parameter recognition</strong> - Handling of utm_source=chatgpt.com and similar UTM-tagged AI links</li>
         <li><strong>Monthly tracking sheet</strong> - A structured log of AI traffic by month so you can spot trends over time</li>
-        <li><strong>Quality metrics</strong> - Engaged sessions, engagement rate and conversion rate from AI traffic, not just raw sessions</li>
+        <li><strong>Quality metrics</strong> — Key event rate, bounce rate and avg. engagement time from AI traffic, not just raw sessions</li>
         <li><strong>Landing page breakdown</strong> - Which pages AI tools are sending traffic to, and how those visitors behave</li>
       </ul>
       <p>For the official guide to custom channel groups in GA4, see the <a href="https://support.google.com/analytics" target="_blank" rel="noopener">Google Analytics Help Centre</a>.</p>
@@ -368,7 +366,7 @@
 
     <section class="content-section">
       <h2>How to Measure AI Traffic Quality and Conversions</h2>
-      <p>Don't just count sessions. Compare AI traffic against organic search on four metrics: <strong>Engaged session rate</strong> (target above 50%), <strong>Key event rate</strong> (conversion rate), <strong>Pages per session</strong> and <strong>Revenue per session</strong> for ecommerce. AI traffic that converts at a comparable rate to organic search is a strong growth signal - it means AI platforms are sending high-intent visitors, and investing in AEO is likely to deliver measurable returns.</p>
+      <p>Don't just count sessions. Compare AI traffic against organic search on these metrics: <strong>Key event rate</strong>, <strong>bounce rate</strong>, <strong>avg. engagement time</strong>, <strong>returning users</strong> and <strong>total users</strong>. AI traffic that converts at a comparable key event rate to organic search is a strong growth signal — it means AI platforms are sending high-intent visitors, and investing in AEO is likely to deliver measurable returns.</p>
     </section>
 
     <p class="author-label">Author of AI Traffic Tracking Template</p>
@@ -442,7 +440,7 @@
         <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does GA4 have a default AI channel? <span class="faq-toggle">+</span></div><div class="faq-a">No. <strong>GA4's default channel grouping does not separate AI assistants.</strong> The template shows you how to create a custom channel group with a regex rule that groups AI sources into one "AI Assistants" channel.</div></div>
         <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Which referral domains should I track? <span class="faq-toggle">+</span></div><div class="faq-a">Common sources include <strong>chatgpt.com, chat.openai.com, perplexity.ai, claude.ai, gemini.google.com</strong>, copilot.microsoft.com and you.com. The template includes a ready-made regex you can update as new tools appear.</div></div>
         <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I track traffic from Google AI Overviews? <span class="faq-toggle">+</span></div><div class="faq-a">Not separately. <strong>Clicks from AI Overviews are reported as Google organic traffic</strong> in both GA4 and Search Console.</div></div>
-        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What metrics should I report for AI traffic? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Sessions, engaged sessions, engagement rate, key events (conversions), conversion rate and landing pages.</strong> Compare AI traffic with organic search to judge its quality.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What metrics should I report for AI traffic? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate.</strong> The template tracks all seven across Monthly Performance and AI Traffic Source Performance tabs. Compare AI traffic against organic search to judge its quality.</div></div>
         <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Do I need Google Tag Manager? <span class="faq-toggle">+</span></div><div class="faq-a">No. <strong>The core setup works in GA4 alone.</strong> Google Tag Manager is only needed for advanced event tracking.</div></div>
         <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is the template free? <span class="faq-toggle">+</span></div><div class="faq-a">Yes. <strong>It includes the GA4 setup steps, the regex rule and a monthly AI traffic report sheet.</strong></div></div>
       </div>

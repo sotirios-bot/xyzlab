@@ -12,16 +12,16 @@
   <link rel="icon" type="image/png" href="/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GA4 Report Template — Free Download | XYZ Lab</title>
-  <meta name="description" content="Free GA4 reporting dashboard template for Google Sheets. Track traffic, engagement, conversions and channel performance. Download free - updated for GA4." />
+  <meta name="description" content="Free Google Analytics 4 report template for Google Sheets. Track key events, sessions, users, bounce rate and channel performance across 3 tabs. Download free." />
   <link rel="canonical" href="https://xyzlab.com/google-analytics-report-template/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xyzlab.com/google-analytics-report-template/" />
-  <meta property="og:title" content="GA4 Report Template — Free Download | XYZ Lab" />
-  <meta property="og:description" content="Free GA4 reporting dashboard for Google Sheets. Traffic, engagement, conversions and channel breakdowns." />
+  <meta property="og:title" content="Google Analytics Report Template — Free Download | XYZ Lab" />
+  <meta property="og:description" content="Free GA4 report template for Google Sheets. Track key events, sessions, users, bounce rate and channel performance across 3 tabs." />
   <meta property="og:image" content="https://xyzlab.com/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GA4 Report Template — Free Download | XYZ Lab" />
-  <meta name="twitter:description" content="Free GA4 reporting dashboard for Google Sheets. Track sessions, conversions and channel performance." />
+  <meta name="twitter:title" content="Google Analytics Report Template — Free Download | XYZ Lab" />
+  <meta name="twitter:description" content="Free GA4 report template for Google Sheets. Track key events, sessions, users, bounce rate and channel performance across 3 tabs." />
   <meta name="twitter:image" content="https://xyzlab.com/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,7 +40,7 @@
       {
         "@type": "Question",
         "name": "What GA4 metrics does the template cover?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The template covers sessions, users, engaged sessions, engagement rate, key events (conversions) and conversion rate, with channel-level breakdowns — the core GA4 reporting metrics." }
+        "acceptedAnswer": { "@type": "Answer", "text": "The template covers key events, key event rate, sessions, total users, returning users, avg. engagement time on site and bounce rate — the seven core GA4 metrics — broken down across Monthly Performance, Channel Performance and Source/Medium Performance tabs." }
       },
       {
         "@type": "Question",
@@ -54,13 +54,13 @@
       },
       {
         "@type": "Question",
-        "name": "Can I report on GA4 conversions in the template?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Conversions tab tracks your key events by channel and by event name. You can see which channels drive the most conversions and which events are performing best." }
+        "name": "Can I report on GA4 key events in the template?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Key events (what GA4 calls conversions) are one of the seven metrics tracked across all three tabs. The Channel Performance tab shows key events and key event rate by channel group, so you can see which channels drive the most valuable traffic." }
       },
       {
         "@type": "Question",
         "name": "Does the template include channel breakdowns?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The dashboard includes a channel breakdown chart showing sessions and conversion rate by default channel group: Organic Search, Direct, Paid Search, Organic Social, Paid Social, Email, Referral and AI Assistants." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Channel Performance tab breaks down all seven metrics by default channel group: Organic Search, Direct, Paid Search, Organic Social, Paid Social, Email, Referral and AI Assistants." }
       },
       {
         "@type": "Question",
@@ -80,7 +80,7 @@
       {
         "@type": "Question",
         "name": "What is the difference between GA4 and Universal Analytics?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Universal Analytics (UA) was replaced by GA4 on 1 July 2023. GA4 uses an event-based data model instead of session-based, introduces engaged sessions (replacing bounce rate), renames goals to key events, and uses a different attribution model. This template is built for GA4 from scratch and uses GA4-native metrics including engaged sessions and channel performance breakdowns." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Universal Analytics (UA) was replaced by GA4 on 1 July 2023. GA4 uses an event-based data model instead of session-based, renames goals to key events, and uses a different attribution model. This template is built for GA4 from scratch and uses GA4-native metrics: key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate." }
       }
     ]
   }
@@ -93,9 +93,9 @@
     "description": "A step-by-step guide to setting up and using the GA4 reporting dashboard in Google Sheets.",
     "totalTime": "PT5M",
     "step": [
-      { "@type": "HowToStep", "position": 1, "name": "Export your GA4 data", "text": "In GA4, go to Reports → Acquisition → Traffic acquisition. Set your date range, then click the download icon and select Download CSV. Do the same for the Conversions report." },
-      { "@type": "HowToStep", "position": 2, "name": "Paste data into the tabs", "text": "Open the template in Google Sheets. Paste your traffic data into the Traffic tab and conversions into the Conversions tab. The dashboard reads from both automatically." },
-      { "@type": "HowToStep", "position": 3, "name": "Review the dashboard", "text": "Switch to the Dashboard tab. KPI tiles, channel breakdown chart and top landing pages table all update from the data you pasted." },
+      { "@type": "HowToStep", "position": 1, "name": "Export your GA4 data", "text": "In GA4, go to Reports → Acquisition → Traffic acquisition and Source/Medium. Set your date range, then click the download icon and choose Download CSV for each report." },
+      { "@type": "HowToStep", "position": 2, "name": "Paste data into the tabs", "text": "Open the template in Google Sheets. Paste your monthly data into Monthly Performance, your channel data into Channel Performance and your source/medium data into Source/Medium Performance." },
+      { "@type": "HowToStep", "position": 3, "name": "Review the data", "text": "All three tabs are ready to present — key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate are shown for each view." },
       { "@type": "HowToStep", "position": 4, "name": "Share or export", "text": "Share the Google Sheet with stakeholders via view-only link, or export as PDF for a clean monthly report." }
     ]
   }
@@ -285,39 +285,40 @@
     <div class="takeaways">
       <h2>What you'll love in the GA4 Reporting Dashboard</h2>
       <ul>
-        <li><strong>Built specifically for GA4</strong> - uses sessions, engaged sessions and engagement rate (not bounce rate)</li>
+        <li><strong>Built specifically for GA4</strong> — tracks key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate</li>
+        <li><strong>Three tabs</strong>: Monthly Performance, Channel Performance and Source/Medium Performance</li>
         <li><strong>Channel breakdown</strong>: Organic Search, Paid Search, Direct, Organic Social, Paid Social, Email, Referral, AI Assistants</li>
-        <li><strong>Conversion tracking by channel and by event name</strong></li>
-        <li><strong>Monthly trend charts</strong> - spot traffic and conversion growth at a glance</li>
+        <li><strong>Monthly trend view</strong> — spot traffic and key event growth at a glance</li>
         <li><strong>Free Google Sheets template</strong>, no extra tools required</li>
       </ul>
     </div>
 
     <section class="content-section" aria-label="What's inside">
       <h2>What's Inside the Template</h2>
-      <p>The <strong>Google Analytics 4</strong> report template gives digital marketers a structured dashboard to track website traffic, <strong>engaged sessions</strong> and <strong>channel performance</strong> in one place. Export data from GA4 monthly and paste it into Google Sheets — KPI tiles, channel breakdowns and trend charts update automatically.</p>
+      <p>The <strong>Google Analytics 4</strong> report template gives digital marketers a structured way to track website traffic, <strong>key events</strong> and <strong>channel performance</strong> across three tabs. Export data from GA4 monthly, paste it into Google Sheets, and your reporting view is ready to share.</p>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">📊</div><h3>Dashboard Tab</h3><p>KPI tiles for sessions, engaged sessions, engagement rate, conversions and conversion rate - with channel breakdown chart.</p></div>
-        <div class="include-card"><div class="ic-icon">📋</div><h3>Traffic Data Tab</h3><p>Paste your GA4 traffic acquisition export here. All dashboard metrics and charts pull from this tab.</p></div>
-        <div class="include-card"><div class="ic-icon">🎯</div><h3>Conversions Tab</h3><p>Conversion breakdown by channel and by event. Identify which channels and which events drive the most results.</p></div>
-        <div class="include-card"><div class="ic-icon">📈</div><h3>Monthly Trends Tab</h3><p>Sessions and conversions plotted month over month. Add a row each month and the chart updates automatically.</p></div>
+        <div class="include-card"><div class="ic-icon">📈</div><h3>Monthly Performance</h3><p>Month-by-month view of key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate.</p></div>
+        <div class="include-card"><div class="ic-icon">📊</div><h3>Channel Performance</h3><p>Breakdown by default channel group — see which channels drive the most sessions, key events and best key event rates.</p></div>
+        <div class="include-card"><div class="ic-icon">🔍</div><h3>Source/Medium Performance</h3><p>Granular view by source and medium — drill into specific traffic sources to compare quality and key event performance.</p></div>
       </div>
     </section>
 
     <section class="content-section">
       <h2>What Is a GA4 Reporting Dashboard?</h2>
-      <p>A GA4 reporting dashboard is a structured summary of your Google Analytics 4 data. Rather than reading a raw export from GA4 each month, the dashboard organises your traffic, engagement and conversion data into a shareable format - with KPI tiles, channel breakdowns and trend charts that make it easy to explain performance to clients, managers or stakeholders.</p>
-      <p>GA4 changed many of Universal Analytics' core metrics. This template is built for GA4 from scratch - it uses engaged sessions and engagement rate as the primary engagement metrics, not bounce rate.</p>
+      <p>A Google Analytics report template is a structured summary of your GA4 data. Rather than reading a raw export each month, the template organises your traffic, key events and channel performance into a shareable format — with monthly trends, channel breakdowns and source/medium views that make it easy to explain performance to clients, managers or stakeholders.</p>
+      <p>This template is built for GA4 from scratch and uses GA4-native metrics: key events (what GA4 calls conversions), key event rate, sessions, total users, returning users, avg. engagement time and bounce rate.</p>
     </section>
 
     <section class="content-section">
       <h2>GA4 Metrics Explained: What to Report and Why</h2>
-      <p><strong>Sessions</strong> - total visits. The baseline traffic metric.</p>
-      <p><strong>Engaged sessions</strong> - visits lasting over 10 seconds, with 2+ page views, or with a conversion. This replaced bounce rate as GA4's core engagement signal.</p>
-      <p><strong>Engagement rate</strong> - engaged sessions ÷ sessions. Target: above 50% for most sites.</p>
-      <p><strong>Key events</strong> - what GA4 calls conversions. These are the actions you've marked as important: purchases, form submissions, sign-ups.</p>
-      <p><strong>Conversion rate</strong> - key events ÷ sessions. The most important metric for campaign evaluation.</p>
-      <p>The template displays all five metrics as KPI tiles and breaks them down by channel in the dashboard view.</p>
+      <p><strong>Key Events</strong> — what GA4 calls conversions. The actions you've marked as important: purchases, form submissions, sign-ups. The core outcome metric.</p>
+      <p><strong>Key Event Rate</strong> — key events ÷ sessions. How well your traffic converts into the actions that matter.</p>
+      <p><strong>Sessions</strong> — total visits. The baseline traffic metric.</p>
+      <p><strong>Total Users</strong> — unique users in the period, including new and returning.</p>
+      <p><strong>Returning Users</strong> — users who visited before. A rising share indicates retention and brand recall.</p>
+      <p><strong>Avg. Engagement Time on Site</strong> — average time users actively engaged with the page. A better quality signal than raw session duration.</p>
+      <p><strong>Bounce Rate</strong> — percentage of sessions with no engagement event. High bounce rate on key landing pages points to relevance or UX issues.</p>
+      <p>The template tracks all seven metrics across Monthly Performance, Channel Performance and Source/Medium Performance tabs.</p>
     </section>
 
     <section class="content-section">
@@ -326,17 +327,17 @@
         <div class="step-card">
           <div class="step-num">1</div>
           <h3>Export your GA4 data</h3>
-          <p>In GA4, go to Reports → Acquisition → Traffic acquisition. Set your date range, click the download icon and select "Download CSV". Do the same for the Conversions report.</p>
+          <p>In GA4, go to Reports → Acquisition → Traffic acquisition. Set your date range, click the download icon and select "Download CSV". Do the same for the Source/Medium report.</p>
         </div>
         <div class="step-card">
           <div class="step-num">2</div>
           <h3>Paste data into the tabs</h3>
-          <p>Open the template in Google Sheets. Paste your traffic data into the Traffic tab and conversions into the Conversions tab. The dashboard reads from both automatically.</p>
+          <p>Open the template in Google Sheets. Paste your traffic data into the Monthly Performance tab, your channel data into Channel Performance and your source/medium data into Source/Medium Performance.</p>
         </div>
         <div class="step-card">
           <div class="step-num">3</div>
           <h3>Review the dashboard</h3>
-          <p>Switch to the Dashboard tab - KPI tiles, channel breakdown chart and top landing pages table all update from the data you pasted.</p>
+          <p>Review Channel Performance and Source/Medium Performance tabs — key event rate, bounce rate and session data are ready to present or export.</p>
         </div>
         <div class="step-card">
           <div class="step-num">4</div>
@@ -399,20 +400,18 @@
       <h2>What should a good GA4 reporting dashboard include?</h2>
       <p>A useful GA4 dashboard answers three questions in one view: how much traffic came in, how engaged were those visitors, and how many converted? Here's the structure that answers all three:</p>
       <ul>
-        <li><strong>KPI tiles</strong> - Sessions, users, engaged sessions, engagement rate and key events (conversions)</li>
-        <li><strong>Channel breakdown</strong> - Sessions and conversion rate by channel group, so you can see where converting traffic is coming from</li>
-        <li><strong>Top landing pages</strong> - Which pages are driving the most traffic and engagement</li>
-        <li><strong>MoM trend chart</strong> - Sessions and conversions plotted month over month</li>
-        <li><strong>Device breakdown</strong> - Desktop vs. mobile sessions and engagement, to inform UX decisions</li>
-        <li><strong>Period comparison</strong> - MoM or YoY change clearly shown next to each metric</li>
+        <li><strong>Monthly Performance tab</strong> — Key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate month by month</li>
+        <li><strong>Channel Performance tab</strong> — All seven metrics broken down by default channel group, so you can see which channels drive the most key events and best key event rates</li>
+        <li><strong>Source/Medium Performance tab</strong> — Granular view by source/medium to compare traffic quality and key event performance across specific referrers and campaigns</li>
+        <li><strong>Period comparison</strong> — MoM or YoY change clearly shown next to each metric</li>
       </ul>
       <p>For the official introduction to GA4 reports, see Google's <a href="https://support.google.com/analytics/answer/9212670" target="_blank" rel="noopener">GA4 reports overview</a>.</p>
     </section>
 
     <section class="content-section">
       <h2>How to Use the Channel Breakdown Effectively</h2>
-      <p>The channel breakdown shows sessions and conversion rate by default channel group. The most useful question it answers: <em>which channels are sending converting traffic, and which are sending volume without results?</em> A channel with 10% of sessions but 25% of conversions is punching above its weight - worth investing more in. A channel with 40% of sessions but 5% of conversions needs either better targeting or a landing page fix.</p>
-      <p>The template flags channels where conversion rate is below account average with conditional formatting, so you don't have to scan for underperformers manually.</p>
+      <p>The Channel Performance tab breaks down all seven metrics by default channel group. The most useful question it answers: <em>which channels are sending high-quality traffic that converts, and which are sending volume without results?</em> A channel with 10% of sessions but 25% of key events is punching above its weight — worth investing more in. A channel with 40% of sessions but a high bounce rate needs either better targeting or a landing page fix.</p>
+      <p>The Source/Medium tab goes one level deeper, letting you compare individual sources side by side — useful for evaluating specific campaigns, newsletter links or partner referrals.</p>
     </section>
 
     <p class="author-label">Author of GA4 Dashboard Template</p>
@@ -481,15 +480,15 @@
       <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
         <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is a GA4 reporting dashboard? <span class="faq-toggle">+</span></div><div class="faq-a">A GA4 reporting dashboard aggregates <strong>traffic, engagement and conversion data</strong> into KPI tiles, channel breakdowns and trend charts - giving you a shareable report without manually building charts each month.</div></div>
-        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What GA4 metrics does the template cover? <span class="faq-toggle">+</span></div><div class="faq-a">The template covers <strong>sessions, users, engaged sessions, engagement rate, key events (conversions) and conversion rate</strong>, with channel-level breakdowns - the core GA4 reporting metrics.</div></div>
-        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is the difference between GA4 sessions and engaged sessions? <span class="faq-toggle">+</span></div><div class="faq-a">Sessions is the total visits. <strong>Engaged sessions is the subset lasting over 10 seconds, including a conversion event, or 2+ page views.</strong> It replaced bounce rate as GA4's primary engagement metric.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What GA4 metrics does the template cover? <span class="faq-toggle">+</span></div><div class="faq-a">The template covers <strong>key events, key event rate, sessions, total users, returning users, avg. engagement time on site and bounce rate</strong> — across Monthly Performance, Channel Performance and Source/Medium Performance tabs.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is the difference between key events and sessions in GA4? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Sessions</strong> is the total number of visits. <strong>Key events</strong> (what GA4 calls conversions) are the specific actions you've marked as important — purchases, form submissions, sign-ups. <strong>Key event rate</strong> is key events divided by sessions — the most important metric for campaign evaluation.</div></div>
         <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How do I export data from GA4 for the template? <span class="faq-toggle">+</span></div><div class="faq-a">In GA4, go to Reports → Acquisition → Traffic acquisition. Set your date range, then <strong>click the download icon and choose Download CSV</strong>. The Raw Data tab is formatted to match a standard GA4 traffic acquisition export.</div></div>
-        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I report on GA4 conversions in the template? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Yes.</strong> The Conversions tab tracks your key events by channel and by event name. You can see which channels drive the most conversions and which events are performing best.</div></div>
-        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does the template include channel breakdowns? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Yes.</strong> The dashboard includes a channel breakdown chart showing sessions and conversion rate by default channel group: Organic Search, Direct, Paid Search, Organic Social, Paid Social, Email, Referral and AI Assistants.</div></div>
-        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is a good engagement rate in GA4? <span class="faq-toggle">+</span></div><div class="faq-a">A commonly cited benchmark is <strong>50–70% engaged sessions</strong>, but it varies by industry and traffic source. Compare your own channels against each other first rather than against an industry average.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I report on GA4 key events in the template? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Yes.</strong> Key events (what GA4 calls conversions) are tracked across all three tabs. The Channel Performance tab shows which channels drive the most key events and best key event rates.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does the template include channel breakdowns? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Yes.</strong> The Channel Performance tab breaks down all seven metrics by default channel group: Organic Search, Direct, Paid Search, Organic Social, Paid Social, Email, Referral and AI Assistants.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is a good bounce rate in GA4? <span class="faq-toggle">+</span></div><div class="faq-a">A commonly cited benchmark is <strong>below 40–50% bounce rate</strong> for most sites, but it varies by industry and traffic source. Compare your own channels against each other first — a high bounce rate on a paid traffic channel is a stronger signal than one on a blog post.</div></div>
         <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I use this template for client reporting? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Yes.</strong> The cover tab supports a client name and logo. Share view-only access via Google Sheets or export as PDF. The dashboard is designed to be sent directly to clients without additional formatting.</div></div>
         <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is the template free? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Yes - completely free.</strong> Enter your email below to receive the free GA4 Google Sheets template.</div></div>
-        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is the difference between GA4 and Universal Analytics? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Universal Analytics (UA) was replaced by GA4 on 1 July 2023.</strong> GA4 uses an event-based data model instead of session-based, introduces <strong>engaged sessions</strong> (replacing bounce rate), renames goals to key events, and uses a different attribution model. This template is built for GA4 from scratch and uses GA4-native metrics including <strong>channel performance</strong> breakdowns.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is the difference between GA4 and Universal Analytics? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Universal Analytics (UA) was replaced by GA4 on 1 July 2023.</strong> GA4 uses an event-based data model instead of session-based, renames goals to <strong>key events</strong>, and uses a different attribution model. This template is built for GA4 from scratch using GA4-native metrics: key events, key event rate, sessions, total users, returning users, avg. engagement time and <strong>bounce rate</strong>.</div></div>
       </div>
     </section>
   </div>
