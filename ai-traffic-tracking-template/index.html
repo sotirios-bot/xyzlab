@@ -87,8 +87,8 @@
     .breadcrumb a { color: var(--mid); }
     .breadcrumb a:hover { color: var(--primary); text-decoration: none; }
     .breadcrumb span { margin: 0 .4rem; opacity: .5; }
-    .tmpl-hero { padding: 2.25rem 0 2.75rem; border-bottom: 1px solid var(--border); }
-    .tmpl-hero h1 { font-size: clamp(1.75rem, 4vw, 2.6rem); font-weight: 900; color: var(--dark); line-height: 1.18; margin-bottom: .9rem; }
+    .tmpl-hero { padding: 2.25rem 0 2.75rem; border-bottom: 1px solid var(--border); text-align: center; }
+    .tmpl-hero h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; color: var(--dark); line-height: 1.18; margin-bottom: .9rem; }
     .tmpl-hero h1 .highlight { color: var(--primary); }
     .tmpl-answer { font-size: 1.08rem; color: var(--mid); line-height: 1.65; max-width: 640px; margin-bottom: 1.75rem; }
     .download-box { background: var(--light); border: 1px solid var(--border); border-radius: 14px; padding: 2rem 2.25rem; max-width: 600px; margin-left: auto; margin-right: auto; }
@@ -158,6 +158,27 @@
     .modal-btn { display: inline-block; background: var(--primary); color: #fff; border-radius: 8px; padding: .7rem 1.5rem; font-size: .92rem; font-weight: 700; text-decoration: none; margin-bottom: .6rem; }
     .modal-spam { font-size: .78rem; color: var(--mid); opacity: .7; }
     @media (max-width: 540px) { .author-section { flex-direction: column; gap: .9rem; } .download-box { padding: 1.25rem; } .includes-grid { grid-template-columns: 1fr; } .steps-grid { grid-template-columns: 1fr; } }
+
+    /* ---- ACCORDION FAQ ---- */
+    .faq-a { display: none; padding-top: .5rem; }
+    .faq-item.open .faq-a { display: block; }
+    .faq-q { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; margin-bottom: 0; }
+    .faq-toggle { font-size: 1.3rem; color: var(--primary); font-weight: 300; flex-shrink: 0; margin-left: .5rem; transition: transform .2s; }
+    .faq-item.open .faq-toggle { transform: rotate(45deg); }
+    /* ---- AUTHOR LABEL + BULLETS ---- */
+    .author-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: .5rem; }
+    .author-bullets { list-style: none; padding: 0; margin: 0; }
+    .author-bullets li { font-size: .88rem; color: var(--mid); line-height: 1.6; padding: .15rem 0; }
+    .author-bullets li::before { content: '\2713 '; color: var(--primary); font-weight: 700; }
+    /* ---- TEMPLATES GRID ---- */
+    .templates-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.1rem; }
+    .tmpl-card { background: var(--light); border: 1px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; text-decoration: none; display: block; transition: border-color .2s; }
+    .tmpl-card:hover { border-color: var(--primary); text-decoration: none; }
+    .tmpl-card-icon { font-size: 1.5rem; display: block; margin-bottom: .4rem; }
+    .tmpl-card h3 { font-size: .9rem; font-weight: 700; color: var(--dark); margin-bottom: .3rem; }
+    .tmpl-card p { font-size: .8rem; color: var(--mid); line-height: 1.5; margin: 0; }
+    /* ---- DOWNLOAD FLOAT BTN ---- */
+    .floating-btn--download { background: var(--primary); color: #fff; }
   </style>
 </head>
 <body>
@@ -186,7 +207,7 @@
         <li class="nav-has-dropdown">
           <a href="#" onclick="return false;" style="cursor:default;">Tools <span class="nav-caret">&#9662;</span></a>
           <ul class="nav-dropdown">
-            <li><a href="/utm-builder/">UTM Builder</a></li>
+            <li><a href="/campaign-utm-builder/">UTM Builder</a></li>
             <li><a href="/google-ads-preview/">Google Ads Preview</a></li>
             <li><a href="/meta-ads-preview/">Meta Ads Preview</a></li>
             <li><a href="/linkedin-ads-preview/">LinkedIn Ads Preview</a></li>
@@ -207,22 +228,22 @@
 
     <section class="tmpl-hero">
       <h1>AI Traffic <span class="highlight">Tracking Template</span></h1>
-      <p class="tmpl-answer">See which visits come from <strong>ChatGPT, Perplexity, Claude and Gemini</strong> in GA4. Download this free template, set up your custom AI channel group in minutes, and track AI traffic month by month.</p>
+      <p class="tmpl-answer"><strong>Ready to use, human-made</strong> AI traffic tracking template. Download it, paste in your numbers, and share with clients in minutes!</p>
 
       <div class="download-box" id="download-form">
-        <h2>Download the free template</h2>
+        <h2>Download the AI Traffic Tracking Template</h2>
         <p class="dl-sub">Google Sheets compatible · GA4 setup included</p>
         <form id="form-download" novalidate>
           <div class="dl-field">
-            <label for="dl-email">Your work email</label>
+            <label for="dl-email">Your Email:</label>
             <input type="email" id="dl-email" placeholder="you@company.com" required autocomplete="email" />
           </div>
           <div class="dl-check">
             <input type="checkbox" id="dl-terms" required />
             <label for="dl-terms">I agree to the <a href="/terms/" target="_blank">Terms &amp; Conditions</a> and consent to receive emails from XYZ Lab, including the free newsletter The Walkthrough. Unsubscribe any time.</label>
           </div>
-          <button type="submit" class="dl-btn" id="dl-submit">Download Free Template →</button>
-          <p class="dl-note">No spam. Unsubscribe any time.</p>
+          <button type="submit" class="dl-btn" id="dl-submit">Download the AI Traffic Tracking Template →</button>
+          <p class="dl-note">Get the AI Traffic Tracking Template straight to your inbox</p>
         </form>
       </div>
     </section>
@@ -255,7 +276,7 @@
 
     <section class="content-section">
       <h2>Why AI Traffic Is Hard to Track</h2>
-      <p>Two problems make AI traffic difficult to measure accurately. First, not all AI tools pass referrer data — some strip it, so the visit looks like Direct traffic in GA4. Second, GA4's default channel groups don't have a category for AI assistants — that traffic gets lumped into Referral or Direct. The template solves problem two directly with a custom channel group, and the Monthly Report Sheet helps you estimate the hidden share from problem one by tracking Direct traffic trends to key pages.</p>
+      <p>Two problems make AI traffic difficult to measure accurately. First, not all AI tools pass referrer data - some strip it, so the visit looks like Direct traffic in GA4. Second, GA4's default channel groups don't have a category for AI assistants - that traffic gets lumped into Referral or Direct. The template solves problem two directly with a custom channel group, and the Monthly Report Sheet helps you estimate the hidden share from problem one by tracking Direct traffic trends to key pages.</p>
     </section>
 
     <section class="content-section">
@@ -281,7 +302,7 @@
       <h2>Who is this AI traffic tracking template for?</h2>
       <div class="includes-grid">
         <div class="include-card"><div class="ic-icon">📊</div><h3>SEOs &amp; Content Marketers</h3><p>Measure the impact of AEO efforts on referral traffic with a clean, channel-level view in GA4.</p></div>
-        <div class="include-card"><div class="ic-icon">🔧</div><h3>Analytics Practitioners</h3><p>Get a ready-made GA4 AI channel group with regex — no need to build the setup from scratch.</p></div>
+        <div class="include-card"><div class="ic-icon">🔧</div><h3>Analytics Practitioners</h3><p>Get a ready-made GA4 AI channel group with regex - no need to build the setup from scratch.</p></div>
         <div class="include-card"><div class="ic-icon">🏢</div><h3>Digital Agencies</h3><p>Add AI traffic as a standard channel in monthly client reports alongside organic and paid.</p></div>
         <div class="include-card"><div class="ic-icon">📋</div><h3>Marketing Leads</h3><p>Report AI-referred traffic to leadership with the same structure as other acquisition channels.</p></div>
       </div>
@@ -291,12 +312,12 @@
       <h2>What should a good AI traffic tracking setup include?</h2>
       <p>Tracking AI traffic reliably in GA4 requires more than just checking the referrals report. Here's what a complete setup looks like:</p>
       <ul>
-        <li><strong>Custom channel group</strong> — An "AI Assistants" channel group in GA4 Admin that separates AI traffic from generic referral</li>
-        <li><strong>Regex rule</strong> — A source filter that captures all major AI referral domains with a single rule</li>
-        <li><strong>UTM parameter recognition</strong> — Handling of utm_source=chatgpt.com and similar UTM-tagged AI links</li>
-        <li><strong>Monthly tracking sheet</strong> — A structured log of AI traffic by month so you can spot trends over time</li>
-        <li><strong>Quality metrics</strong> — Engaged sessions, engagement rate and conversion rate from AI traffic, not just raw sessions</li>
-        <li><strong>Landing page breakdown</strong> — Which pages AI tools are sending traffic to, and how those visitors behave</li>
+        <li><strong>Custom channel group</strong> - An "AI Assistants" channel group in GA4 Admin that separates AI traffic from generic referral</li>
+        <li><strong>Regex rule</strong> - A source filter that captures all major AI referral domains with a single rule</li>
+        <li><strong>UTM parameter recognition</strong> - Handling of utm_source=chatgpt.com and similar UTM-tagged AI links</li>
+        <li><strong>Monthly tracking sheet</strong> - A structured log of AI traffic by month so you can spot trends over time</li>
+        <li><strong>Quality metrics</strong> - Engaged sessions, engagement rate and conversion rate from AI traffic, not just raw sessions</li>
+        <li><strong>Landing page breakdown</strong> - Which pages AI tools are sending traffic to, and how those visitors behave</li>
       </ul>
       <p>For the official guide to custom channel groups in GA4, see the <a href="https://support.google.com/analytics" target="_blank" rel="noopener">Google Analytics Help Centre</a>.</p>
     </section>
@@ -308,39 +329,83 @@
 
     <section class="content-section">
       <h2>How to Measure AI Traffic Quality and Conversions</h2>
-      <p>Don't just count sessions. Compare AI traffic against organic search on four metrics: <strong>Engaged session rate</strong> (target above 50%), <strong>Key event rate</strong> (conversion rate), <strong>Pages per session</strong> and <strong>Revenue per session</strong> for ecommerce. AI traffic that converts at a comparable rate to organic search is a strong growth signal — it means AI platforms are sending high-intent visitors, and investing in AEO is likely to deliver measurable returns.</p>
+      <p>Don't just count sessions. Compare AI traffic against organic search on four metrics: <strong>Engaged session rate</strong> (target above 50%), <strong>Key event rate</strong> (conversion rate), <strong>Pages per session</strong> and <strong>Revenue per session</strong> for ecommerce. AI traffic that converts at a comparable rate to organic search is a strong growth signal - it means AI platforms are sending high-intent visitors, and investing in AEO is likely to deliver measurable returns.</p>
     </section>
 
+    <p class="author-label">Author of AI Traffic Tracking Template</p>
     <div class="author-section">
       <img src="/instructor.png" alt="Sotirios Seridis" class="author-avatar" />
       <div class="author-info">
         <h3><a href="https://www.linkedin.com/in/sotirios-seridis/" target="_blank" rel="noopener">Sotirios Seridis</a></h3>
         <div class="author-title">Founder, XYZ Lab</div>
-        <p>Sotirios Seridis is the author of this template.</p>
+                <ul class="author-bullets">
+          <li>Digital marketing veteran, 15+ years</li>
+          <li>Ex-WPP, Ex-HAVAS, Ex-Omnicom</li>
+          <li>Founder &amp; CEO, XYZ Lab</li>
+          <li>Digital Marketing Trainer &amp; Consultant</li>
+          <li>Based in Singapore</li>
+        </ul>
       </div>
     </div>
 
-    <section class="content-section" aria-label="Related templates">
-      <h2>Digital marketing templates</h2>
-      <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">🔍</div><h3><a href="/ai-search-visibility-audit-template/">AI Search Visibility Audit</a></h3><p>Check if your brand appears in ChatGPT, Claude, Perplexity and Gemini answers — with scoring and a fix list.</p></div>
-        <div class="include-card"><div class="ic-icon">📈</div><h3><a href="/google-analytics-report-template/">GA4 Reporting Dashboard</a></h3><p>Sessions, engaged sessions, channel breakdowns and conversion tracking — built for GA4 from scratch.</p></div>
-        <div class="include-card"><div class="ic-icon">🔗</div><h3><a href="/utm-builder/">UTM Builder</a></h3><p>Generate UTM-tagged URLs for any campaign in seconds. No sign-up required — build and copy instantly.</p></div>
+        <section class="content-section" aria-label="Related templates">
+      <h2>Browse our Free Digital Marketing Templates</h2>
+      <div class="templates-grid">
+        <a href="/google-ads-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F4CA;</span>
+          <h3>Google Ads Report Template</h3>
+          <p>Free Data Studio template for Google Ads performance reporting.</p>
+        </a>
+        <a href="/chatgpt-ads-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F916;</span>
+          <h3>ChatGPT Ads Report Template</h3>
+          <p>Track ChatGPT Search Ads performance in a free dashboard.</p>
+        </a>
+        <a href="/linkedin-ads-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F4BC;</span>
+          <h3>LinkedIn Ads Report Template</h3>
+          <p>Free Data Studio template for LinkedIn Ads reporting.</p>
+        </a>
+        <a href="/linkedin-personal-branding-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F3F7;&#xFE0F;</span>
+          <h3>LinkedIn Personal Brand Report</h3>
+          <p>Track your LinkedIn personal brand growth and engagement.</p>
+        </a>
+        <a href="/meta-ads-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F4F1;</span>
+          <h3>Meta Ads Dashboard</h3>
+          <p>Free Meta Ads performance dashboard template.</p>
+        </a>
+        <a href="/google-analytics-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F4C8;</span>
+          <h3>GA4 Dashboard</h3>
+          <p>Free Google Analytics 4 dashboard and reporting template.</p>
+        </a>
+        <a href="/ai-search-visibility-audit-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F50D;</span>
+          <h3>AI Visibility Audit</h3>
+          <p>Audit your brand's visibility across AI search engines.</p>
+        </a>
+        <a href="/ai-traffic-tracking-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F6A6;</span>
+          <h3>AI Traffic Tracking</h3>
+          <p>Track and attribute traffic from AI-powered search tools.</p>
+        </a>
       </div>
     </section>
 
     <section class="content-section" aria-label="FAQ">
       <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-        <div class="faq-item"><div class="faq-q">What is AI traffic?</div><div class="faq-a">AI traffic is <strong>visits to your website from links inside AI assistants</strong> and AI search tools, such as ChatGPT, Claude, Perplexity, Gemini and Microsoft Copilot.</div></div>
-        <div class="faq-item"><div class="faq-q">Can Google Analytics 4 track traffic from ChatGPT?</div><div class="faq-a">Yes. When a link in ChatGPT passes referrer data, <strong>GA4 records it as referral traffic from chatgpt.com</strong>. ChatGPT also adds utm_source=chatgpt.com to many outbound links, which makes these visits easier to identify.</div></div>
-        <div class="faq-item"><div class="faq-q">Why does some AI traffic show up as "Direct"?</div><div class="faq-a">Some apps and browsers strip referrer data, and some users copy and paste URLs from AI answers. In those cases GA4 cannot see the source, so <strong>the visit is reported as Direct</strong>. Tracking trends in Direct traffic to key pages helps estimate this hidden share.</div></div>
-        <div class="faq-item"><div class="faq-q">Does GA4 have a default AI channel?</div><div class="faq-a">No. <strong>GA4's default channel grouping does not separate AI assistants.</strong> The template shows you how to create a custom channel group with a regex rule that groups AI sources into one "AI Assistants" channel.</div></div>
-        <div class="faq-item"><div class="faq-q">Which referral domains should I track?</div><div class="faq-a">Common sources include <strong>chatgpt.com, chat.openai.com, perplexity.ai, claude.ai, gemini.google.com</strong>, copilot.microsoft.com and you.com. The template includes a ready-made regex you can update as new tools appear.</div></div>
-        <div class="faq-item"><div class="faq-q">Can I track traffic from Google AI Overviews?</div><div class="faq-a">Not separately. <strong>Clicks from AI Overviews are reported as Google organic traffic</strong> in both GA4 and Search Console.</div></div>
-        <div class="faq-item"><div class="faq-q">What metrics should I report for AI traffic?</div><div class="faq-a"><strong>Sessions, engaged sessions, engagement rate, key events (conversions), conversion rate and landing pages.</strong> Compare AI traffic with organic search to judge its quality.</div></div>
-        <div class="faq-item"><div class="faq-q">Do I need Google Tag Manager?</div><div class="faq-a">No. <strong>The core setup works in GA4 alone.</strong> Google Tag Manager is only needed for advanced event tracking.</div></div>
-        <div class="faq-item"><div class="faq-q">Is the template free?</div><div class="faq-a">Yes. <strong>It includes the GA4 setup steps, the regex rule and a monthly AI traffic report sheet.</strong></div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is AI traffic? <span class="faq-toggle">+</span></div><div class="faq-a">AI traffic is <strong>visits to your website from links inside AI assistants</strong> and AI search tools, such as ChatGPT, Claude, Perplexity, Gemini and Microsoft Copilot.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can Google Analytics 4 track traffic from ChatGPT? <span class="faq-toggle">+</span></div><div class="faq-a">Yes. When a link in ChatGPT passes referrer data, <strong>GA4 records it as referral traffic from chatgpt.com</strong>. ChatGPT also adds utm_source=chatgpt.com to many outbound links, which makes these visits easier to identify.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Why does some AI traffic show up as "Direct"? <span class="faq-toggle">+</span></div><div class="faq-a">Some apps and browsers strip referrer data, and some users copy and paste URLs from AI answers. In those cases GA4 cannot see the source, so <strong>the visit is reported as Direct</strong>. Tracking trends in Direct traffic to key pages helps estimate this hidden share.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does GA4 have a default AI channel? <span class="faq-toggle">+</span></div><div class="faq-a">No. <strong>GA4's default channel grouping does not separate AI assistants.</strong> The template shows you how to create a custom channel group with a regex rule that groups AI sources into one "AI Assistants" channel.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Which referral domains should I track? <span class="faq-toggle">+</span></div><div class="faq-a">Common sources include <strong>chatgpt.com, chat.openai.com, perplexity.ai, claude.ai, gemini.google.com</strong>, copilot.microsoft.com and you.com. The template includes a ready-made regex you can update as new tools appear.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I track traffic from Google AI Overviews? <span class="faq-toggle">+</span></div><div class="faq-a">Not separately. <strong>Clicks from AI Overviews are reported as Google organic traffic</strong> in both GA4 and Search Console.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What metrics should I report for AI traffic? <span class="faq-toggle">+</span></div><div class="faq-a"><strong>Sessions, engaged sessions, engagement rate, key events (conversions), conversion rate and landing pages.</strong> Compare AI traffic with organic search to judge its quality.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Do I need Google Tag Manager? <span class="faq-toggle">+</span></div><div class="faq-a">No. <strong>The core setup works in GA4 alone.</strong> Google Tag Manager is only needed for advanced event tracking.</div></div>
+        <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is the template free? <span class="faq-toggle">+</span></div><div class="faq-a">Yes. <strong>It includes the GA4 setup steps, the regex rule and a monthly AI traffic report sheet.</strong></div></div>
       </div>
     </section>
   </div>
@@ -348,14 +413,14 @@
   <section class="bottom-cta">
     <div class="page-wrap">
       <h2>Download the AI Traffic Tracking Template</h2>
-      <p>Free — takes 30 seconds to get.</p>
+      <p>Free - takes 30 seconds to get.</p>
       <a href="#download-form" class="dl-btn">Download Free Template →</a>
     </div>
   </section>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-brand"><p>Practical digital marketing tutorials and training on Google Ads, Meta Ads, TikTok Ads, SEO, Analytics and AI — free on YouTube. 1-on-1 training available for teams and professionals.</p></div>
+      <div class="footer-brand"><p>Practical digital marketing tutorials and training on Google Ads, Meta Ads, TikTok Ads, SEO, Analytics and AI - free on YouTube. 1-on-1 training available for teams and professionals.</p></div>
       <div class="footer-col"><h4>Newsletter</h4><ul><li><a href="https://xyzlab.beehiiv.com/" target="_blank" rel="noopener">The Walkthrough</a></li></ul></div>
       <div class="footer-col"><h4>Tutorials</h4><ul><li><a href="/request-tutorial/">Request a Tutorial</a></li></ul></div>
       <div class="footer-col">
@@ -374,7 +439,7 @@
             <div class="footer-col">
         <h4>Tools</h4>
         <ul>
-          <li><a href="/utm-builder/">UTM Builder</a></li>
+          <li><a href="/campaign-utm-builder/">UTM Builder</a></li>
           <li><a href="/google-ads-preview/">Google Ads Preview</a></li>
           <li><a href="/meta-ads-preview/">Meta Ads Preview</a></li>
           <li><a href="/linkedin-ads-preview/">LinkedIn Ads Preview</a></li>
@@ -392,7 +457,7 @@
       <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
       <div class="modal-emoji">📥</div>
       <h3 id="modal-title">Your template is on its way!</h3>
-      <p>We've sent the download link to your inbox. <strong>Check your email now</strong> — it should arrive within the next minute.</p>
+      <p>We've sent the download link to your inbox. <strong>Check your email now</strong> - it should arrive within the next minute.</p>
       <a href="https://mail.google.com/mail/u/0/#search/from:xyzlab.com" class="modal-btn" id="modal-inbox-btn">Open my inbox →</a>
       <p class="modal-spam">Can't find it? Check your spam folder and mark it as "Not spam".</p>
     </div>
@@ -400,13 +465,13 @@
 
   <!-- FLOATING BUTTONS -->
   <div class="floating-btns">
+    <a class="floating-btn floating-btn--download" href="#download-form">
+      <span>Download</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    </a>
     <a class="floating-btn floating-btn--booking" href="/#contact">
       <span>Let&#8217;s Talk</span>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-    </a>
-    <a class="floating-btn floating-btn--whatsapp" href="https://wa.me/6594260742" target="_blank" rel="noopener">
-      <span>WhatsApp</span>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
     <a class="floating-btn floating-btn--youtube" href="https://www.youtube.com/@xyzl" target="_blank" rel="noopener">
       <span>YouTube</span>
@@ -437,10 +502,10 @@
     });
     document.getElementById('modal-close').addEventListener('click', function() {
       document.getElementById('modal').classList.remove('open');
-      const btn = document.getElementById('dl-submit'); btn.disabled = false; btn.textContent = 'Download Free Template →';
+      const btn = document.getElementById('dl-submit'); btn.disabled = false; btn.textContent = 'Download the AI Traffic Tracking Template →';
     });
     document.getElementById('modal').addEventListener('click', function(e) {
-      if (e.target === this) { this.classList.remove('open'); const btn = document.getElementById('dl-submit'); btn.disabled = false; btn.textContent = 'Download Free Template →'; }
+      if (e.target === this) { this.classList.remove('open'); const btn = document.getElementById('dl-submit'); btn.disabled = false; btn.textContent = 'Download the AI Traffic Tracking Template →'; }
     });
   </script>
 </body>

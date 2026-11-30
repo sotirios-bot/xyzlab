@@ -11,17 +11,17 @@
   <!-- End Google Tag Manager -->
   <link rel="icon" type="image/png" href="/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QR Code Generator — Free | XYZ Lab</title>
-  <meta name="description" content="Generate a QR code for any URL instantly. Free, no sign-up, no watermark — download as PNG in one click." />
+  <title>QR Code Generator - Free | XYZ Lab</title>
+  <meta name="description" content="Generate a QR code for any URL instantly. Free, no sign-up, no watermark - download as PNG in one click." />
   <link rel="canonical" href="https://xyzlab.com/qr-code-generator/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xyzlab.com/qr-code-generator/" />
-  <meta property="og:title" content="QR Code Generator — Free | XYZ Lab" />
-  <meta property="og:description" content="Generate a QR code for any URL instantly. Free, no sign-up, no watermark — download as PNG in one click." />
+  <meta property="og:title" content="QR Code Generator - Free | XYZ Lab" />
+  <meta property="og:description" content="Generate a QR code for any URL instantly. Free, no sign-up, no watermark - download as PNG in one click." />
   <meta property="og:image" content="https://xyzlab.com/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="QR Code Generator — Free | XYZ Lab" />
-  <meta name="twitter:description" content="Generate a QR code for any URL instantly. Free, no sign-up, no watermark — download as PNG in one click." />
+  <meta name="twitter:title" content="QR Code Generator - Free | XYZ Lab" />
+  <meta name="twitter:description" content="Generate a QR code for any URL instantly. Free, no sign-up, no watermark - download as PNG in one click." />
   <meta name="twitter:image" content="https://xyzlab.com/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -33,8 +33,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "QR Code Generator — Free",
-    "description": "Generate a QR code for any URL instantly. Free, no sign-up, no watermark — download as PNG in one click.",
+    "headline": "QR Code Generator - Free",
+    "description": "Generate a QR code for any URL instantly. Free, no sign-up, no watermark - download as PNG in one click.",
     "author": { "@type": "Person", "name": "Sotirios Seridis", "jobTitle": "Founder, XYZ Lab", "url": "https://xyzlab.com" },
     "publisher": { "@type": "Organization", "name": "XYZ Lab", "url": "https://xyzlab.com" }
   },
@@ -376,6 +376,28 @@
       .author-section { flex-direction: column; gap: .9rem; }
       .includes-grid { grid-template-columns: 1fr; }
     }
+
+    /* ---- AUTHOR LABEL + BULLETS ---- */
+    .author-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: .5rem; }
+    .author-bullets { list-style: none; padding: 0; margin: 0; }
+    .author-bullets li { font-size: .88rem; color: var(--mid); line-height: 1.6; padding: .15rem 0; }
+    .author-bullets li::before { content: '\2713 '; color: var(--primary); font-weight: 700; }
+    /* ---- TEMPLATES GRID ---- */
+    .templates-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.1rem; }
+    .tmpl-card { background: var(--light); border: 1px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; text-decoration: none; display: block; transition: border-color .2s; }
+    .tmpl-card:hover { border-color: var(--primary); text-decoration: none; }
+    .tmpl-card-icon { font-size: 1.5rem; display: block; margin-bottom: .4rem; }
+    .tmpl-card h3 { font-size: .9rem; font-weight: 700; color: var(--dark); margin-bottom: .3rem; }
+    .tmpl-card p { font-size: .8rem; color: var(--mid); line-height: 1.5; margin: 0; }
+    /* ---- FAQ ACCORDION ---- */
+    .faq-a { display: none; padding-top: .5rem; }
+    .faq-item.open .faq-a { display: block; }
+    .faq-q { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; margin-bottom: 0; }
+    .faq-toggle { font-size: 1.3rem; color: var(--primary); font-weight: 300; flex-shrink: 0; margin-left: .5rem; transition: transform .2s; }
+    .faq-item.open .faq-toggle { transform: rotate(45deg); }
+    /* ---- PNG DOWNLOAD BTN ---- */
+    .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
+    .png-download-btn:hover { background: var(--primary-dark); }
   </style>
 </head>
 <body>
@@ -436,7 +458,7 @@
     <!-- HERO -->
     <section class="tmpl-hero">
       <h1>Free <span class="highlight">QR Code Generator</span></h1>
-      <p class="tmpl-answer">Enter any URL and get a <strong>clean, downloadable QR code</strong> instantly — no sign-up, no watermark.</p>
+      <p class="tmpl-answer">Enter any URL and get a <strong>clean, downloadable QR code</strong> instantly - no sign-up, no watermark.</p>
     </section>
 
     <!-- TOOL -->
@@ -502,7 +524,14 @@
       <div class="author-info">
         <h3><a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">Sotirios Seridis</a></h3>
         <div class="author-title">Founder, XYZ Lab</div>
-        <p>Sotirios Seridis is the creator of this tool.</p>
+                <ul class="author-bullets">
+          <li>Digital marketing veteran, 15+ years</li>
+          <li>Ex-WPP, Ex-HAVAS, Ex-Omnicom</li>
+          <li>Founder &amp; CEO, XYZ Lab</li>
+          <li>Digital Marketing Trainer &amp; Consultant</li>
+          <li>Based in Singapore</li>
+        </ul>
+      
       </div>
     </div>
 
@@ -510,22 +539,34 @@
     <section class="content-section" aria-label="FAQ">
       <h2>Frequently asked questions</h2>
       <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name">Is this QR code generator really free?</div>
+        <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Is this QR code generator really free? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text"><strong>Yes — completely free.</strong> No sign-up, no watermark, no limit on how many you generate.</span>
+            <span itemprop="text"><strong>Yes - completely free.</strong> No sign-up, no watermark, no limit on how many you generate.</span>
           </div>
         </div>
         <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name">What URL formats work?</div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What URL formats work? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text"><strong>Any URL works</strong> — including https://, http://, and deep links. For best results, use a full URL starting with https://. You can also encode plain text, phone numbers or email addresses.</span>
+            <span itemprop="text"><strong>Any URL works</strong> - including https://, http://, and deep links. For best results, use a full URL starting with https://. You can also encode plain text, phone numbers or email addresses.</span>
           </div>
         </div>
         <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name">What file format is the download?</div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What file format is the download? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text"><strong>PNG</strong> — a lossless image format that works for digital use and print. For high-resolution print materials, use the Large size (400px) and export at high DPI in your design tool.</span>
+            <span itemprop="text"><strong>PNG</strong> - a lossless image format that works for digital use and print. For high-resolution print materials, use the Large size (400px) and export at high DPI in your design tool.</span>
+          </div>
+        </div>
+        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I use QR codes for UTM-tagged URLs? <span class="faq-toggle">+</span></div>
+          <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <span itemprop="text"><strong>Yes - this is a best practice.</strong> Generate a UTM-tagged URL with our <a href="/campaign-utm-builder/">Campaign UTM Builder</a>, then paste it into the QR generator. You'll be able to track scans in Google Analytics 4 as a distinct source/medium.</span>
+          </div>
+        </div>
+        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How do I make my QR code more scannable? <span class="faq-toggle">+</span></div>
+          <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <span itemprop="text">Keep the destination URL as short as possible to reduce code density. Use <strong>high contrast</strong> (dark on light). Ensure adequate quiet zone (white space) around the code. Avoid printing below 2.5 × 2.5cm.</span>
           </div>
         </div>
       </div>
@@ -605,10 +646,6 @@
     <a class="floating-btn floating-btn--booking" href="/#contact">
       <span>Let&#8217;s Talk</span>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-    </a>
-    <a class="floating-btn floating-btn--whatsapp" href="https://wa.me/6594260742" target="_blank" rel="noopener">
-      <span>WhatsApp</span>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
     <a class="floating-btn floating-btn--youtube" href="https://www.youtube.com/@xyzl" target="_blank" rel="noopener">
       <span>YouTube</span>

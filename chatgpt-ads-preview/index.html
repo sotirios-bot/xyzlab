@@ -11,17 +11,17 @@
   <!-- End Google Tag Manager -->
   <link rel="icon" type="image/png" href="/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ChatGPT Ads Preview Tool — Free | XYZ Lab</title>
-  <meta name="description" content="Preview your ChatGPT sponsored placement copy before it goes live. See your headline, body text and brand name in a realistic ChatGPT interface mock — free." />
+  <title>ChatGPT Ads Preview Tool - Free | XYZ Lab</title>
+  <meta name="description" content="Preview your ChatGPT sponsored placement copy before it goes live. See your headline, body text and brand name in a realistic ChatGPT interface mock - free." />
   <link rel="canonical" href="https://xyzlab.com/chatgpt-ads-preview/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xyzlab.com/chatgpt-ads-preview/" />
-  <meta property="og:title" content="ChatGPT Ads Preview Tool — Free | XYZ Lab" />
-  <meta property="og:description" content="Preview your ChatGPT sponsored placement copy before it goes live. See your headline, body text and brand name in a realistic ChatGPT interface mock — free." />
+  <meta property="og:title" content="ChatGPT Ads Preview Tool - Free | XYZ Lab" />
+  <meta property="og:description" content="Preview your ChatGPT sponsored placement copy before it goes live. See your headline, body text and brand name in a realistic ChatGPT interface mock - free." />
   <meta property="og:image" content="https://xyzlab.com/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="ChatGPT Ads Preview Tool — Free | XYZ Lab" />
-  <meta name="twitter:description" content="Preview your ChatGPT sponsored placement copy before it goes live. See your headline, body text and brand name in a realistic ChatGPT interface mock — free." />
+  <meta name="twitter:title" content="ChatGPT Ads Preview Tool - Free | XYZ Lab" />
+  <meta name="twitter:description" content="Preview your ChatGPT sponsored placement copy before it goes live. See your headline, body text and brand name in a realistic ChatGPT interface mock - free." />
   <meta name="twitter:image" content="https://xyzlab.com/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -32,8 +32,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "ChatGPT Ads Preview Tool — Free",
-    "description": "Preview your ChatGPT sponsored placement copy before it goes live. See your headline, body text and brand name in a realistic ChatGPT interface mock — free.",
+    "headline": "ChatGPT Ads Preview Tool - Free",
+    "description": "Preview your ChatGPT sponsored placement copy before it goes live. See your headline, body text and brand name in a realistic ChatGPT interface mock - free.",
     "author": { "@type": "Person", "name": "Sotirios Seridis", "jobTitle": "Founder, XYZ Lab", "url": "https://xyzlab.com" },
     "publisher": { "@type": "Organization", "name": "XYZ Lab", "url": "https://xyzlab.com" }
   },
@@ -393,7 +393,30 @@
       .preview-panel { position: static; }
       .author-section { flex-direction: column; gap: .9rem; }
     }
+
+    /* ---- AUTHOR LABEL + BULLETS ---- */
+    .author-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: .5rem; }
+    .author-bullets { list-style: none; padding: 0; margin: 0; }
+    .author-bullets li { font-size: .88rem; color: var(--mid); line-height: 1.6; padding: .15rem 0; }
+    .author-bullets li::before { content: '\2713 '; color: var(--primary); font-weight: 700; }
+    /* ---- TEMPLATES GRID ---- */
+    .templates-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.1rem; }
+    .tmpl-card { background: var(--light); border: 1px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; text-decoration: none; display: block; transition: border-color .2s; }
+    .tmpl-card:hover { border-color: var(--primary); text-decoration: none; }
+    .tmpl-card-icon { font-size: 1.5rem; display: block; margin-bottom: .4rem; }
+    .tmpl-card h3 { font-size: .9rem; font-weight: 700; color: var(--dark); margin-bottom: .3rem; }
+    .tmpl-card p { font-size: .8rem; color: var(--mid); line-height: 1.5; margin: 0; }
+    /* ---- FAQ ACCORDION ---- */
+    .faq-a { display: none; padding-top: .5rem; }
+    .faq-item.open .faq-a { display: block; }
+    .faq-q { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; margin-bottom: 0; }
+    .faq-toggle { font-size: 1.3rem; color: var(--primary); font-weight: 300; flex-shrink: 0; margin-left: .5rem; transition: transform .2s; }
+    .faq-item.open .faq-toggle { transform: rotate(45deg); }
+    /* ---- PNG DOWNLOAD BTN ---- */
+    .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
+    .png-download-btn:hover { background: var(--primary-dark); }
   </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -453,7 +476,7 @@
   <div class="page-wrap">
     <section class="tmpl-hero">
       <h1>ChatGPT Ads <span class="highlight">Preview Tool</span></h1>
-      <p class="tmpl-answer">See how your <strong>sponsored placement headline and body text</strong> will look inside ChatGPT — before you go live.</p>
+      <p class="tmpl-answer">See how your <strong>sponsored placement headline and body text</strong> will look inside ChatGPT - before you go live.</p>
     </section>
   </div>
 
@@ -490,7 +513,7 @@
 
         <div class="field-group">
           <label for="inp-body">Body text</label>
-          <textarea id="inp-body" placeholder="Describe your offer concisely — what it is and why it matters" maxlength="150"></textarea>
+          <textarea id="inp-body" placeholder="Describe your offer concisely - what it is and why it matters" maxlength="150"></textarea>
           <div class="char-row">
             <span class="char-hint">Max 150 chars</span>
             <span class="char-count" id="cnt-body">0/150</span>
@@ -524,7 +547,7 @@
             <hr class="sponsored-divider" />
             <div class="sponsored-meta" id="prev-meta">Your Brand &nbsp;·&nbsp; yourbrand.com</div>
             <div class="sponsored-headline" id="prev-headline">Your headline will appear here</div>
-            <div class="sponsored-body" id="prev-body">Your body text will appear here — keep it concise and relevant to the user's intent.</div>
+            <div class="sponsored-body" id="prev-body">Your body text will appear here - keep it concise and relevant to the user's intent.</div>
             <div class="sponsored-footer">
               <button class="sponsored-cta" id="prev-cta">Learn more</button>
             </div>
@@ -556,7 +579,7 @@
         <div class="include-card">
           <div class="ic-icon">🎯</div>
           <h3>Lead with your strongest value prop</h3>
-          <p>Users are in a task-focused mindset — your headline has less than a second to earn attention.</p>
+          <p>Users are in a task-focused mindset - your headline has less than a second to earn attention.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📏</div>
@@ -577,7 +600,14 @@
       <div class="author-info">
         <h3><a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">Sotirios Seridis</a></h3>
         <div class="author-title">Founder, XYZ Lab</div>
-        <p>Sotirios Seridis is the creator of this tool. He tracks emerging AI advertising platforms and built this preview tool to help marketers prepare for ChatGPT Ads.</p>
+                <ul class="author-bullets">
+          <li>Digital marketing veteran, 15+ years</li>
+          <li>Ex-WPP, Ex-HAVAS, Ex-Omnicom</li>
+          <li>Founder &amp; CEO, XYZ Lab</li>
+          <li>Digital Marketing Trainer &amp; Consultant</li>
+          <li>Based in Singapore</li>
+        </ul>
+      
       </div>
     </div>
 
@@ -585,22 +615,22 @@
     <section class="content-section" aria-label="FAQ">
       <h2>Frequently asked questions</h2>
       <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name">What are the official ChatGPT Ads specs?</div>
+        <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What are the official ChatGPT Ads specs? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">OpenAI has not published full technical specifications for ChatGPT Ads publicly. <strong>This tool uses specs based on publicly reported information</strong> and may be updated as more details become available.</span>
           </div>
         </div>
         <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name">Who can run ChatGPT Ads?</div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Who can run ChatGPT Ads? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">ChatGPT Ads is currently in limited rollout. <strong>Access is being granted to select advertisers</strong> through OpenAI's early access programme. Check openai.com for the latest availability updates.</span>
           </div>
         </div>
         <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name">What makes a good ChatGPT sponsored placement?</div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What makes a good ChatGPT sponsored placement? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text">Focus on <strong>relevance to the user's query</strong>. Unlike social ads, users in ChatGPT are actively seeking information — match your ad to their intent and lead with a clear, specific benefit.</span>
+            <span itemprop="text">Focus on <strong>relevance to the user's query</strong>. Unlike social ads, users in ChatGPT are actively seeking information - match your ad to their intent and lead with a clear, specific benefit.</span>
           </div>
         </div>
       </div>
@@ -619,6 +649,18 @@
           <div class="ic-icon">🔍</div>
           <h3><a href="/google-ads-preview/">Google Ads Preview</a></h3>
           <p>Preview your RSA headlines and descriptions in a realistic Google search result mock before going live.</p>
+        </div>
+        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I download my ChatGPT Ads preview as an image? <span class="faq-toggle">+</span></div>
+          <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <span itemprop="text"><strong>Yes.</strong> Use the "Download as PNG" button above the preview to save a screenshot of your sponsored placement. Useful for sharing with stakeholders.</span>
+          </div>
+        </div>
+        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How should I track ChatGPT Ads performance? <span class="faq-toggle">+</span></div>
+          <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <span itemprop="text">Use <strong>UTM parameters</strong> on your destination URL to track ChatGPT Ads traffic in Google Analytics 4. Set utm_source=chatgpt and utm_medium=cpc. Use our <a href="/campaign-utm-builder/">UTM Builder</a> to generate tagged URLs in seconds.</span>
+          </div>
         </div>
       </div>
     </section>
@@ -698,10 +740,6 @@
       <span>Let&#8217;s Talk</span>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
     </a>
-    <a class="floating-btn floating-btn--whatsapp" href="https://wa.me/6594260742" target="_blank" rel="noopener">
-      <span>WhatsApp</span>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-    </a>
     <a class="floating-btn floating-btn--youtube" href="https://www.youtube.com/@xyzl" target="_blank" rel="noopener">
       <span>YouTube</span>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
@@ -743,7 +781,7 @@
       var brand = getVal('inp-brand', 'Your Brand');
       var domain = getVal('inp-domain', 'yourbrand.com');
       var headline = getVal('inp-headline', 'Your headline will appear here');
-      var body = getVal('inp-body', 'Your body text will appear here — keep it concise and relevant to the user\'s intent.');
+      var body = getVal('inp-body', 'Your body text will appear here - keep it concise and relevant to the user\'s intent.');
       var cta = getVal('inp-cta', 'Learn more');
 
       document.getElementById('prev-meta').textContent = brand + ' · ' + domain;
@@ -756,6 +794,23 @@
       var el = document.getElementById(id);
       if (el) el.addEventListener('input', updatePreview);
     });
+  </script>
+  <script>
+    function downloadPreviewPng() {
+      var el = document.querySelector('.sponsored-card');
+      if (!el) return;
+      var btn = document.getElementById('btn-png-dl');
+      if (btn) { btn.disabled = true; btn.textContent = 'Capturing...'; }
+      html2canvas(el, { scale: 2, useCORS: true, backgroundColor: '#ffffff' }).then(function(canvas) {
+        var a = document.createElement('a');
+        a.download = 'chatgpt-ads-preview-preview.png';
+        a.href = canvas.toDataURL('image/png');
+        a.click();
+        if (btn) { btn.disabled = false; btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download as PNG'; }
+      }).catch(function(e) {
+        if (btn) { btn.disabled = false; btn.textContent = 'Download as PNG'; }
+      });
+    }
   </script>
 </body>
 </html>
