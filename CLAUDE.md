@@ -87,3 +87,4 @@ Each slug exists in two forms: a directory (`/slug/index.html`) and a flat file 
 | `/social-media-followers-tracking-report-template` | `/linkedin/personal-brand-report-template/` |
 | `/tiktok-ads-prompt-library` | `/tiktok-ads/` |
 | `/tiktok-ads-report-template` | `/tiktok-ads/report-template/` |
+| `/utm-builder` | `/campaign-utm-builder/` |

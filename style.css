@@ -1971,7 +1971,8 @@ a.course-icon:hover {
 .floating-btn svg { flex-shrink: 0; }
 
 .floating-btn--booking    { background: var(--primary); }
-.floating-btn--whatsapp  { background: #25d366; }
+.floating-btn--download  { background: var(--primary); }
+.floating-btn--download:hover { background: var(--primary-dark); }
 .floating-btn--youtube   { background: #ff0000; }
 .floating-btn--newsletter { background: var(--secondary); color: var(--dark) !important; }
 .floating-btn--newsletter:hover { color: var(--dark) !important; }
