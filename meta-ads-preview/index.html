@@ -320,6 +320,10 @@
     /* ---- PNG DOWNLOAD BTN ---- */
     .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
     .png-download-btn:hover { background: var(--primary-dark); }
+    /* ---- IMAGE UPLOAD ---- */
+    .img-upload-label { display: flex; align-items: center; justify-content: center; gap: .5rem; border: 2px dashed var(--border); border-radius: 8px; padding: .75rem 1rem; cursor: pointer; font-size: .85rem; color: var(--mid); transition: border-color .15s, color .15s; margin-top: .3rem; }
+    .img-upload-label:hover { border-color: var(--primary); color: var(--primary); }
+    .img-upload-input { display: none; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -439,17 +443,17 @@
 
           <div class="field-group">
             <label>Ad image</label>
-            <div class="img-placeholder">1200 × 628 - image placeholder</div>
+            <label for="meta-img-upload" class="img-upload-label">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Upload ad image
+            </label>
+            <input type="file" id="meta-img-upload" class="img-upload-input" accept="image/*" />
           </div>
         </div>
 
         <!-- PREVIEW -->
         <div class="preview-panel">
           <h2>Preview</h2>
-          <button class="png-download-btn" id="btn-png-dl" onclick="downloadPreviewPng()">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Download as PNG
-          </button>
 
           <div class="placement-tabs">
             <button class="tab-btn active" data-tab="fb-feed">Facebook Feed</button>
@@ -468,7 +472,7 @@
                 </div>
               </div>
               <div class="fb-primary-text" id="fb-primary-text"><span class="placeholder-text">Your primary text will appear here…</span></div>
-              <div class="fb-image">1200 × 628</div>
+              <div class="fb-image" id="fb-img">1200 × 628</div>
               <div class="fb-card-footer">
                 <div class="fb-footer-left">
                   <div class="fb-domain">xyzlab.com</div>
@@ -488,7 +492,7 @@
                 <div class="ig-username" id="ig-username"><span class="placeholder-text">yourbrand</span></div>
                 <div class="ig-sponsored">Sponsored</div>
               </div>
-              <div class="ig-image">1080 × 1080</div>
+              <div class="ig-image" id="ig-img">1080 × 1080</div>
               <div class="ig-cta-bar">
                 <button class="ig-cta-full" id="ig-cta">Learn More</button>
               </div>
@@ -501,7 +505,7 @@
 
           <!-- FB STORY -->
           <div class="placement-mock" id="mock-fb-story">
-            <div class="story-card">
+            <div class="story-card" id="story-card">
               <div class="story-top">
                 <div class="story-avatar"></div>
                 <div class="story-label">
@@ -513,6 +517,11 @@
               <button class="story-cta" id="story-cta">Learn More</button>
             </div>
           </div>
+
+          <button class="png-download-btn" id="btn-png-dl" onclick="downloadPreviewPng()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download as PNG
+          </button>
 
         </div>
       </div>
@@ -809,6 +818,48 @@
     });
     document.getElementById('cta-select').addEventListener('change', updatePreview);
     updatePreview();
+
+    // ── IMAGE UPLOAD ──
+    document.getElementById('meta-img-upload').addEventListener('change', function(e) {
+      var file = e.target.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function(ev) {
+        var url = ev.target.result;
+        ['fb-img', 'ig-img'].forEach(function(id) {
+          var el = document.getElementById(id);
+          if (!el) return;
+          el.style.backgroundImage = 'url(' + url + ')';
+          el.style.backgroundSize = 'cover';
+          el.style.backgroundPosition = 'center';
+          el.textContent = '';
+        });
+        var story = document.getElementById('story-card');
+        if (story) {
+          story.style.backgroundImage = 'url(' + url + ')';
+          story.style.backgroundSize = 'cover';
+          story.style.backgroundPosition = 'center';
+        }
+      };
+      reader.readAsDataURL(file);
+    });
+
+    // ── PNG DOWNLOAD ──
+    function downloadPreviewPng() {
+      var active = document.querySelector('.placement-mock.active');
+      if (!active) return;
+      var btn = document.getElementById('btn-png-dl');
+      if (btn) { btn.disabled = true; btn.textContent = 'Capturing...'; }
+      html2canvas(active, { scale: 2, useCORS: true, backgroundColor: '#ffffff' }).then(function(canvas) {
+        var a = document.createElement('a');
+        a.download = 'meta-ads-preview.png';
+        a.href = canvas.toDataURL('image/png');
+        a.click();
+        if (btn) { btn.disabled = false; btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download as PNG'; }
+      }).catch(function() {
+        if (btn) { btn.disabled = false; btn.textContent = 'Download as PNG'; }
+      });
+    }
 
     // ── TAB SWITCHING ──
     document.querySelectorAll('.tab-btn').forEach(function(btn) {

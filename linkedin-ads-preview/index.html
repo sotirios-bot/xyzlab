@@ -444,6 +444,10 @@
     /* ---- PNG DOWNLOAD BTN ---- */
     .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
     .png-download-btn:hover { background: var(--primary-dark); }
+    /* ---- IMAGE UPLOAD ---- */
+    .img-upload-label { display: flex; align-items: center; justify-content: center; gap: .5rem; border: 2px dashed var(--border); border-radius: 8px; padding: .75rem 1rem; cursor: pointer; font-size: .85rem; color: var(--mid); transition: border-color .15s, color .15s; }
+    .img-upload-label:hover { border-color: var(--primary); color: var(--primary); }
+    .img-upload-input { display: none; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -554,6 +558,15 @@
               <option>Try for free</option>
             </select>
           </div>
+
+          <div class="field-group">
+            <label>Ad image</label>
+            <label for="li-img-upload" class="img-upload-label">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Upload ad image
+            </label>
+            <input type="file" id="li-img-upload" class="img-upload-input" accept="image/*" />
+          </div>
         </div>
 
         <!-- PREVIEW PANEL -->
@@ -568,7 +581,7 @@
               </div>
             </div>
             <div class="li-intro" id="prev-intro"><span style="color:#999;">Your intro text will appear here…</span></div>
-            <div class="li-image-placeholder">1200 × 627 - your image</div>
+            <div class="li-image-placeholder" id="li-img-slot">1200 × 627 - your image</div>
             <div class="li-card-footer">
               <div class="li-card-copy">
                 <div class="li-headline" id="prev-headline" style="color:#999;">Your headline</div>
@@ -582,6 +595,10 @@
               <span>↗ Share</span>
             </div>
           </div>
+          <button class="png-download-btn" id="btn-png-dl" onclick="downloadPreviewPng()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download as PNG
+          </button>
         </div>
 
       </div>
@@ -855,6 +872,22 @@
     });
     document.getElementById('li-cta').addEventListener('change', updatePreview);
     updatePreview();
+
+    // ── IMAGE UPLOAD ──
+    document.getElementById('li-img-upload').addEventListener('change', function(e) {
+      var file = e.target.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function(ev) {
+        var el = document.getElementById('li-img-slot');
+        if (!el) return;
+        el.style.backgroundImage = 'url(' + ev.target.result + ')';
+        el.style.backgroundSize = 'cover';
+        el.style.backgroundPosition = 'center';
+        el.textContent = '';
+      };
+      reader.readAsDataURL(file);
+    });
   </script>
   <script>
     function downloadPreviewPng() {

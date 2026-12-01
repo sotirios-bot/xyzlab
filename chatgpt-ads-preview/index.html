@@ -454,6 +454,13 @@
     /* ---- PNG DOWNLOAD BTN ---- */
     .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
     .png-download-btn:hover { background: var(--primary-dark); }
+    /* ---- IMAGE UPLOAD ---- */
+    .img-upload-label { display: flex; align-items: center; justify-content: center; gap: .5rem; border: 2px dashed #555; border-radius: 8px; padding: .75rem 1rem; cursor: pointer; font-size: .85rem; color: #aaa; transition: border-color .15s, color .15s; }
+    .img-upload-label:hover { border-color: var(--primary); color: var(--primary); }
+    .img-upload-input { display: none; }
+    /* ---- SPONSORED LOGO ---- */
+    .sponsored-meta-row { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: 6px; }
+    .sponsored-logo { width: 40px; height: 40px; background: #3d3d3d; border-radius: 6px; flex-shrink: 0; background-size: cover; background-position: center; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -566,6 +573,15 @@
             <span class="char-count" id="cnt-cta">0/25</span>
           </div>
         </div>
+
+        <div class="field-group">
+          <label>Brand logo / image</label>
+          <label for="chatgpt-img-upload" class="img-upload-label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Upload image
+          </label>
+          <input type="file" id="chatgpt-img-upload" class="img-upload-input" accept="image/*" />
+        </div>
       </div>
 
       <!-- PREVIEW PANEL -->
@@ -583,7 +599,10 @@
           <div class="sponsored-card">
             <div class="sponsored-label">Sponsored</div>
             <hr class="sponsored-divider" />
-            <div class="sponsored-meta" id="prev-meta">Your Brand &nbsp;·&nbsp; yourbrand.com</div>
+            <div class="sponsored-meta-row">
+              <div class="sponsored-meta" id="prev-meta">Your Brand &nbsp;·&nbsp; yourbrand.com</div>
+              <div class="sponsored-logo" id="sponsored-logo"></div>
+            </div>
             <div class="sponsored-headline" id="prev-headline">Your headline will appear here</div>
             <div class="sponsored-body" id="prev-body">Your body text will appear here - keep it concise and relevant to the user's intent.</div>
             <div class="sponsored-footer">
@@ -598,6 +617,10 @@
             <div class="mock-response-line"></div>
           </div>
         </div>
+        <button class="png-download-btn" id="btn-png-dl" onclick="downloadPreviewPng()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download as PNG
+        </button>
       </div>
 
     </div>
@@ -870,6 +893,19 @@
     ['inp-brand','inp-domain','inp-headline','inp-body','inp-cta'].forEach(function(id) {
       var el = document.getElementById(id);
       if (el) el.addEventListener('input', updatePreview);
+    });
+
+    // ── IMAGE UPLOAD ──
+    document.getElementById('chatgpt-img-upload').addEventListener('change', function(e) {
+      var file = e.target.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function(ev) {
+        var el = document.getElementById('sponsored-logo');
+        if (!el) return;
+        el.style.backgroundImage = 'url(' + ev.target.result + ')';
+      };
+      reader.readAsDataURL(file);
     });
   </script>
   <script>
