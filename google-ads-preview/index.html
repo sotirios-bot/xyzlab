@@ -401,6 +401,8 @@
     /* ---- PNG DOWNLOAD BTN ---- */
     .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
     .png-download-btn:hover { background: var(--primary-dark); }
+    .share-link-btn { display: flex; align-items: center; gap: .5rem; background: #fff; color: var(--primary); border: 1.5px solid var(--primary); border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .5rem; transition: background .2s, color .2s; }
+    .share-link-btn:hover { background: var(--primary); color: #fff; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -560,6 +562,10 @@
           <button class="png-download-btn" id="btn-png-dl" onclick="downloadPreviewPng()">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download as PNG
+          </button>
+          <button class="share-link-btn" id="btn-share" onclick="sharePreviewLink()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            Share preview
           </button>
         </div>
 
@@ -753,6 +759,7 @@
           <li><a href="/#contact">Contact</a></li>
           <li><a href="mailto:hello@xyzlab.com">hello@xyzlab.com</a></li>
           <li><a href="/terms/">Terms &amp; Conditions</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
         </ul>
       </div>
     </div>
@@ -847,6 +854,31 @@
       var el = document.getElementById(c[0]);
       el.addEventListener('input', function() { updateCounter(c[0], c[1], c[2]); });
     });
+
+    // ── SHARE LINK ──
+    function sharePreviewLink() {
+      var p = new URLSearchParams();
+      var fields = ['f-url','f-display','f-path1','f-path2','f-h1','f-h2','f-h3','f-d1','f-d2'];
+      var keys   = ['url','disp','p1','p2','h1','h2','h3','d1','d2'];
+      fields.forEach(function(id, i) {
+        var v = document.getElementById(id).value;
+        if (v) p.set(keys[i], v);
+      });
+      var url = location.origin + location.pathname + (p.toString() ? '?' + p.toString() : '');
+      var btn = document.getElementById('btn-share');
+      navigator.clipboard.writeText(url).then(function() {
+        if (btn) { var o = btn.innerHTML; btn.textContent = 'Link copied!'; setTimeout(function() { btn.innerHTML = o; }, 2000); }
+      }).catch(function() { window.prompt('Copy this link:', url); });
+    }
+
+    // ── PRE-FILL FROM URL ──
+    (function() {
+      var p = new URLSearchParams(location.search);
+      var map = {url:'f-url',disp:'f-display',p1:'f-path1',p2:'f-path2',h1:'f-h1',h2:'f-h2',h3:'f-h3',d1:'f-d1',d2:'f-d2'};
+      var any = false;
+      Object.keys(map).forEach(function(k) { if (p.has(k)) { document.getElementById(map[k]).value = p.get(k); any = true; } });
+      if (any) updatePreview();
+    })();
   </script>
 </body>
 </html>

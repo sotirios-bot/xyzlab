@@ -444,6 +444,8 @@
     /* ---- PNG DOWNLOAD BTN ---- */
     .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
     .png-download-btn:hover { background: var(--primary-dark); }
+    .share-link-btn { display: flex; align-items: center; gap: .5rem; background: #fff; color: var(--primary); border: 1.5px solid var(--primary); border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .5rem; transition: background .2s, color .2s; }
+    .share-link-btn:hover { background: var(--primary); color: #fff; }
     /* ---- IMAGE UPLOAD ---- */
     .img-upload-label { display: flex; align-items: center; justify-content: center; gap: .5rem; border: 2px dashed var(--border); border-radius: 8px; padding: .75rem 1rem; cursor: pointer; font-size: .85rem; color: var(--mid); transition: border-color .15s, color .15s; }
     .img-upload-label:hover { border-color: var(--primary); color: var(--primary); }
@@ -598,6 +600,10 @@
           <button class="png-download-btn" id="btn-png-dl" onclick="downloadPreviewPng()">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download as PNG
+          </button>
+          <button class="share-link-btn" id="btn-share" onclick="sharePreviewLink()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            Share preview
           </button>
         </div>
 
@@ -780,6 +786,7 @@
           <li><a href="/#contact">Contact</a></li>
           <li><a href="mailto:hello@xyzlab.com">hello@xyzlab.com</a></li>
           <li><a href="/terms/">Terms &amp; Conditions</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
         </ul>
       </div>
     </div>
@@ -872,6 +879,37 @@
     });
     document.getElementById('li-cta').addEventListener('change', updatePreview);
     updatePreview();
+
+    // ── SHARE LINK ──
+    function sharePreviewLink() {
+      var p = new URLSearchParams();
+      var co    = document.getElementById('li-company').value;
+      var intro = document.getElementById('li-intro').value;
+      var hl    = document.getElementById('li-headline').value;
+      var desc  = document.getElementById('li-desc').value;
+      var cta   = document.getElementById('li-cta').value;
+      if (co)    p.set('co', co);
+      if (intro) p.set('intro', intro);
+      if (hl)    p.set('hl', hl);
+      if (desc)  p.set('desc', desc);
+      if (cta)   p.set('cta', cta);
+      var url = location.origin + location.pathname + (p.toString() ? '?' + p.toString() : '');
+      var btn = document.getElementById('btn-share');
+      navigator.clipboard.writeText(url).then(function() {
+        if (btn) { var o = btn.innerHTML; btn.textContent = 'Link copied!'; setTimeout(function() { btn.innerHTML = o; }, 2000); }
+      }).catch(function() { window.prompt('Copy this link:', url); });
+    }
+
+    // ── PRE-FILL FROM URL ──
+    (function() {
+      var p = new URLSearchParams(location.search);
+      if (p.has('co'))    document.getElementById('li-company').value  = p.get('co');
+      if (p.has('intro')) document.getElementById('li-intro').value    = p.get('intro');
+      if (p.has('hl'))    document.getElementById('li-headline').value = p.get('hl');
+      if (p.has('desc'))  document.getElementById('li-desc').value     = p.get('desc');
+      if (p.has('cta'))   document.getElementById('li-cta').value      = p.get('cta');
+      if (p.toString()) updatePreview();
+    })();
 
     // ── IMAGE UPLOAD ──
     document.getElementById('li-img-upload').addEventListener('change', function(e) {

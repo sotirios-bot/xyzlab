@@ -271,6 +271,22 @@
       background: var(--primary);
       color: #fff;
     }
+    .share-link-btn {
+      display: none;
+      width: 100%;
+      background: #fff;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+      border-radius: 8px;
+      padding: .8rem 1.5rem;
+      font-size: 1rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all .2s;
+      margin-bottom: .5rem;
+    }
+    .share-link-btn:hover { background: var(--primary); color: #fff; }
 
     /* ── CONTENT SECTIONS ── */
     .content-section {
@@ -532,6 +548,9 @@
       <button class="download-btn" id="download-btn" type="button" onclick="downloadQR()">
         ↓ Download PNG
       </button>
+      <button class="share-link-btn" id="share-btn" type="button" onclick="shareQrLink()">
+        ↗ Share QR link
+      </button>
     </div>
 
     <!-- TIPS -->
@@ -707,6 +726,7 @@
           <li><a href="/#contact">Contact</a></li>
           <li><a href="mailto:hello@xyzlab.com">hello@xyzlab.com</a></li>
           <li><a href="/terms/">Terms &amp; Conditions</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
         </ul>
       </div>
     </div>
@@ -781,10 +801,39 @@
       placeholder.style.display = 'none';
       box.classList.add('has-qr');
       document.getElementById('download-btn').style.display = 'block';
+      document.getElementById('share-btn').style.display = 'block';
 
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: 'tool_use', tool: 'qr-code-generator' });
     }
+
+    function shareQrLink() {
+      var qrUrl = document.getElementById('qr-url').value.trim();
+      var size  = document.querySelector('.size-btn.active').dataset.size;
+      var p = new URLSearchParams();
+      if (qrUrl) p.set('url', qrUrl);
+      if (size && size !== '300') p.set('size', size);
+      var shareUrl = location.origin + location.pathname + (p.toString() ? '?' + p.toString() : '');
+      var btn = document.getElementById('share-btn');
+      navigator.clipboard.writeText(shareUrl).then(function() {
+        if (btn) { var o = btn.textContent; btn.textContent = 'Link copied!'; setTimeout(function() { btn.textContent = o; }, 2000); }
+      }).catch(function() { window.prompt('Copy this link:', shareUrl); });
+    }
+
+    // ── PRE-FILL FROM URL ──
+    (function() {
+      var p = new URLSearchParams(location.search);
+      if (p.has('url')) {
+        document.getElementById('qr-url').value = p.get('url');
+        if (p.has('size')) {
+          var size = p.get('size');
+          document.querySelectorAll('.size-btn').forEach(function(btn) {
+            btn.classList.toggle('active', btn.dataset.size === size);
+          });
+        }
+        generateQR();
+      }
+    })();
 
     function downloadQR() {
       var canvas = document.querySelector('#qr-output canvas');
