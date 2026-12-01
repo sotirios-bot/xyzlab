@@ -195,7 +195,7 @@
     .author-info h3 { font-size: 1rem; font-weight: 800; color: var(--dark); margin-bottom: .2rem; }
     .author-title { font-size: .82rem; color: var(--primary); font-weight: 600; margin-bottom: .6rem; }
     .author-bullets { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .3rem; }
-    .author-bullets li { font-size: .88rem; color: var(--mid); line-height: 1.5; padding-left: 1rem; position: relative; }
+    .author-bullets li { font-size: .88rem; color: var(--mid); line-height: 1.5; display: flex; align-items: flex-start; gap: .6rem; }
     .author-bullets li::before { content: '·'; position: absolute; left: 0; color: var(--primary); font-weight: 700; }
 
     /* FAQ */
@@ -544,19 +544,23 @@
       <p><strong>Organic social (LinkedIn, Instagram, etc.):</strong> source=<code>linkedin</code> &middot; medium=<code>organic-social</code> &middot; campaign=<code>post-topic</code></p>
     </section>
 
-    <!-- AUTHOR -->
-    <p class="author-label">Creator of Campaign UTM Builder</p>
+        <!-- AUTHOR -->
+    <section class="content-section" aria-label="About the author">
+      <h2>Creator of Campaign UTM Builder</h2>
+    </section>
     <div class="author-section">
-      <img src="/instructor.png" alt="Sotirios Seridis" class="author-avatar" />
+      <a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">
+        <img src="/instructor.png" alt="Sotirios Seridis" class="author-avatar" />
+      </a>
       <div class="author-info">
         <h3><a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">Sotirios Seridis</a></h3>
-        <div class="author-title">Founder, XYZ Lab</div>
+        <div class="author-title">Founder &amp; Head of Product Marketing, XYZ Lab</div>
         <ul class="author-bullets">
-          <li>Digital Marketing veteran (15+ years)</li>
+          <li>Digital marketing veteran, 15+ years</li>
           <li>Ex-WPP, Ex-HAVAS, Ex-Omnicom</li>
-          <li>Founder &amp; CEO, XYZ Lab</li>
-          <li>Digital Marketing Trainer &amp; Consultant</li>
-          <li>Based in Singapore</li>
+          <li>Founder &amp; Head of Product Marketing</li>
+          <li>Lead Digital Marketing Trainer &amp; Consultant</li>
+        
         </ul>
       </div>
     </div>

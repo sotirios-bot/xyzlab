@@ -302,8 +302,8 @@
     /* ---- AUTHOR LABEL + BULLETS ---- */
     .author-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: .5rem; }
     .author-bullets { list-style: none; padding: 0; margin: 0; }
-    .author-bullets li { font-size: .88rem; color: var(--mid); line-height: 1.6; padding: .15rem 0; }
-    .author-bullets li::before { content: '\2713 '; color: var(--primary); font-weight: 700; }
+    .author-bullets li { font-size: .88rem; color: var(--mid); line-height: 1.5; display: flex; align-items: flex-start; gap: .6rem; }
+    .author-bullets li::before { content: '✓ '; color: var(--primary); font-weight: 700; }
     /* ---- TEMPLATES GRID ---- */
     .templates-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.1rem; }
     .tmpl-card { background: var(--light); border: 1px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; text-decoration: none; display: block; transition: border-color .2s; }
@@ -590,19 +590,23 @@
       </div>
     </section>
 
-    <!-- AUTHOR -->
-    <p class="author-label">Creator of Meta Ads Preview Tool</p>
+        <!-- AUTHOR -->
+    <section class="content-section" aria-label="About the author">
+      <h2>Creator of Meta Ads Preview Tool</h2>
+    </section>
     <div class="author-section">
-      <img src="/instructor.png" alt="Sotirios Seridis" class="author-avatar" />
+      <a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">
+        <img src="/instructor.png" alt="Sotirios Seridis" class="author-avatar" />
+      </a>
       <div class="author-info">
         <h3><a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">Sotirios Seridis</a></h3>
-        <div class="author-title">Founder, XYZ Lab</div>
+        <div class="author-title">Founder &amp; Head of Product Marketing, XYZ Lab</div>
                 <ul class="author-bullets">
           <li>Digital marketing veteran, 15+ years</li>
           <li>Ex-WPP, Ex-HAVAS, Ex-Omnicom</li>
-          <li>Founder &amp; CEO, XYZ Lab</li>
-          <li>Digital Marketing Trainer &amp; Consultant</li>
-          <li>Based in Singapore</li>
+          <li>Founder &amp; Head of Product Marketing</li>
+          <li>Lead Digital Marketing Trainer &amp; Consultant</li>
+        
         </ul>
       
       </div>
