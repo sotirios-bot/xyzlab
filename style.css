@@ -1970,10 +1970,10 @@ a.course-icon:hover {
 }
 .floating-btn svg { flex-shrink: 0; }
 
-.floating-btn--booking    { background: var(--secondary); color: var(--dark) !important; }
-.floating-btn--booking:hover { background: #f0b84a; color: var(--dark) !important; }
-.floating-btn--download  { background: var(--primary); }
-.floating-btn--download:hover { background: var(--primary-dark); }
+.floating-btn--booking    { background: var(--primary); color: #fff !important; }
+.floating-btn--booking:hover { background: var(--primary-dark); color: #fff !important; }
+.floating-btn--download  { background: var(--dark); color: #fff; }
+.floating-btn--download:hover { background: #162436; color: #fff; }
 .floating-btn--youtube   { background: #ff0000; }
 .floating-btn--newsletter { background: var(--secondary); color: var(--dark) !important; }
 .floating-btn--newsletter:hover { color: var(--dark) !important; }
