@@ -930,11 +930,7 @@
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: 'template_download', template: 'linkedin-personal-branding', email: email });
 
-      fetch(ZAPIER, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: 'email=' + encodeURIComponent(email) + '&template=linkedin-personal-branding'
-      }).catch(function() {});
+      new Image().src = ZAPIER + '?email=' + encodeURIComponent(email) + '&template=linkedin-personal-branding';
 
       document.getElementById('modal-inbox-btn').href = 'https://mail.google.com/mail/u/0/#search/from:xyzlab.com';
       document.getElementById('modal').classList.add('open');
