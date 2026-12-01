@@ -910,7 +910,6 @@
 
       fetch(ZAPIER, {
         method: 'POST',
-        mode: 'no-cors',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: email, template: 'google-ads-report' })
       }).catch(function() {});
