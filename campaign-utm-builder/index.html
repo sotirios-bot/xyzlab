@@ -77,7 +77,7 @@
       { "@type": "Question", "name": "What is the difference between utm_source and utm_medium?", "acceptedAnswer": { "@type": "Answer", "text": "utm_source is the specific origin of traffic (e.g. google, meta, your-newsletter-name). utm_medium is the category of channel (e.g. cpc, email, organic-social). GA4 uses utm_medium to map sessions to default channel groups." } },
       { "@type": "Question", "name": "How do I track UTM traffic in GA4?", "acceptedAnswer": { "@type": "Answer", "text": "In GA4, go to Reports > Acquisition > Traffic acquisition. Change the dimension to Session source/medium or Session campaign." } },
       { "@type": "Question", "name": "Is this UTM builder free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The UTM builder is completely free and requires no sign-up. Your last 10 generated URLs are saved in your browser's local storage for quick reference." } },
-      { "@type": "Question", "name": "What are UTM naming convention best practices?", "acceptedAnswer": { "@type": "Answer", "text": "Following a consistent UTM naming convention is essential for clean reporting in Google Analytics 4. Best practices: (1) Use lowercase only — GA4 is case-sensitive. (2) Use hyphens not spaces. (3) Keep values short and consistent — e.g. 'google' not 'Google Ads / Google Search'. (4) Document your UTM best practices in a shared naming guide. Standard values: utm_medium = cpc, email, social, organic; utm_source = google, facebook, linkedin, newsletter." } },
+      { "@type": "Question", "name": "What are UTM naming convention best practices?", "acceptedAnswer": { "@type": "Answer", "text": "Following a consistent UTM naming convention is essential for clean reporting in Google Analytics 4. Best practices: (1) Use lowercase only , GA4 is case-sensitive. (2) Use hyphens not spaces. (3) Keep values short and consistent , e.g. 'google' not 'Google Ads / Google Search'. (4) Document your UTM best practices in a shared naming guide. Standard values: utm_medium = cpc, email, social, organic; utm_source = google, facebook, linkedin, newsletter." } },
       { "@type": "Question", "name": "How do I track paid campaign performance with UTM parameters?", "acceptedAnswer": { "@type": "Answer", "text": "For paid campaign tracking with UTMs, set utm_medium=cpc for all paid campaigns, and use utm_source for the platform (google, facebook, linkedin, tiktok). Use utm_campaign for campaign names, utm_content for ad creative variants, and utm_term for keywords in paid search. This lets Google Analytics 4 correctly attribute sessions to the Paid Search, Paid Social or other paid channels in GA4 channel grouping. Without correct UTM tagging, paid traffic may fall into Unassigned or be misattributed to Referral." } }
     ]
   }
@@ -228,8 +228,6 @@
       <a href="/" class="logo"><img src="/xyz-lab-logo.png" alt="XYZ Lab" class="logo-img" /></a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <ul class="nav-links">
-        <li><a href="/newsletter/">Newsletter</a></li>
-        <li><a href="/request-tutorial/">Request Tutorial</a></li>
         <li class="nav-has-dropdown">
           <a href="#" onclick="return false;" style="cursor:default;">Templates <span class="nav-caret">▾</span></a>
           <ul class="nav-dropdown">
@@ -386,7 +384,7 @@
     <!-- WHAT ARE UTM PARAMETERS -->
     <section class="content-section">
       <h2>What Are UTM Parameters?</h2>
-      <p><strong>UTM parameters</strong> are tags you add to a URL to tell Google Analytics 4 where a visitor came from. When someone clicks a tagged link, GA4 reads the <strong>UTM parameters</strong> and records them against the session, so you can see exactly which campaign, channel and source drove each visit, conversion and sale. This is the foundation of <strong>campaign attribution</strong> — knowing which marketing activity generated each session, conversion and sale.</p>
+      <p><strong>UTM parameters</strong> are tags you add to a URL to tell Google Analytics 4 where a visitor came from. When someone clicks a tagged link, GA4 reads the <strong>UTM parameters</strong> and records them against the session, so you can see exactly which campaign, channel and source drove each visit, conversion and sale. This is the foundation of <strong>campaign attribution</strong> , knowing which marketing activity generated each session, conversion and sale.</p>
       <p>Without UTM parameters, traffic from paid campaigns, emails and social posts can appear as Direct or Referral in GA4, making it impossible to calculate ROAS or cost per acquisition accurately.</p>
       <p>For the full reference on how GA4 uses UTM values, see Google's <a href="https://support.google.com/analytics/answer/10917952" target="_blank" rel="noopener">campaign parameters documentation</a>.</p>
     </section>
@@ -586,39 +584,39 @@
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is a UTM parameter?<span class="faq-icon">+</span></div>
           <div class="faq-a">A UTM parameter is a tag added to a URL that tells <strong>Google Analytics 4 where a visitor came from</strong>. The five parameters are utm_source, utm_medium, utm_campaign, utm_term and utm_content. When someone clicks a tagged link, GA4 records the values against their session.</div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item open">
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What are the five UTM parameters?<span class="faq-icon">+</span></div>
           <div class="faq-a"><strong>utm_source</strong> (where traffic comes from), <strong>utm_medium</strong> (the channel type), utm_campaign (the campaign name), utm_term (the paid search keyword) and utm_content (the ad variant). Only the first three are required.</div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item open">
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Do UTM parameters affect SEO?<span class="faq-icon">+</span></div>
           <div class="faq-a">UTM parameters do not directly affect your search rankings, but <strong>they do affect how Google sees your URLs</strong>. If UTM-tagged pages are indexed, it can create duplicate content. Add a canonical tag pointing to the clean URL to prevent this.</div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item open">
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Should UTM values be lowercase?<span class="faq-icon">+</span></div>
           <div class="faq-a">Yes. <strong>UTM parameter values are case-sensitive in Google Analytics 4.</strong> "Google" and "google" are recorded as two separate sources. Always use lowercase and hyphens for readability.</div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item open">
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I use UTM parameters on internal links?<span class="faq-icon">+</span></div>
           <div class="faq-a">No. <strong>Adding UTM parameters to links within your own website resets the session source in GA4</strong>, overwriting the original acquisition data. Only use UTMs on external links.</div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item open">
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is the difference between utm_source and utm_medium?<span class="faq-icon">+</span></div>
           <div class="faq-a"><strong>utm_source</strong> is the specific origin of traffic (e.g. google, meta, your-newsletter-name). <strong>utm_medium</strong> is the category of channel (e.g. cpc, email, organic-social). GA4 uses utm_medium to map sessions to default channel groups like Paid Search and Email.</div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item open">
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How do I track UTM traffic in GA4?<span class="faq-icon">+</span></div>
           <div class="faq-a">In GA4, go to <strong>Reports &gt; Acquisition &gt; Traffic acquisition</strong>. Change the dimension to Session source/medium or Session campaign. All sessions from UTM-tagged links appear here, broken down by the values you used.</div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item open">
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is this UTM builder free?<span class="faq-icon">+</span></div>
           <div class="faq-a">Yes. <strong>The UTM builder is completely free and requires no sign-up.</strong> Your last 10 generated URLs are saved in your browser's local storage for quick reference.</div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item open">
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What are UTM naming convention best practices?<span class="faq-icon">+</span></div>
-          <div class="faq-a">Following a consistent <strong>UTM naming convention</strong> is essential for clean reporting in <strong>Google Analytics 4</strong>. Best practices: (1) Use lowercase only — GA4 is case-sensitive, so 'Facebook' and 'facebook' are tracked as different sources. (2) Use hyphens not spaces — spaces get encoded as %20 in URLs. (3) Keep values short and consistent — e.g. <code>google</code> not <code>Google Ads / Google Search</code>. (4) Document your <strong>UTM best practices</strong> in a shared naming guide. Standard values: utm_medium = cpc, email, social, organic; utm_source = google, facebook, linkedin, newsletter.</div>
+          <div class="faq-a">Following a consistent <strong>UTM naming convention</strong> is essential for clean reporting in <strong>Google Analytics 4</strong>. Best practices: (1) Use lowercase only , GA4 is case-sensitive, so 'Facebook' and 'facebook' are tracked as different sources. (2) Use hyphens not spaces , spaces get encoded as %20 in URLs. (3) Keep values short and consistent , e.g. <code>google</code> not <code>Google Ads / Google Search</code>. (4) Document your <strong>UTM best practices</strong> in a shared naming guide. Standard values: utm_medium = cpc, email, social, organic; utm_source = google, facebook, linkedin, newsletter.</div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item open">
           <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How do I track paid campaign performance with UTM parameters?<span class="faq-icon">+</span></div>
           <div class="faq-a">For <strong>paid campaign tracking</strong> with UTMs, set utm_medium=cpc for all paid campaigns, and use utm_source for the platform (google, facebook, linkedin, tiktok). Use utm_campaign for campaign names, utm_content for ad creative variants, and utm_term for keywords in paid search. This lets <strong>Google Analytics 4</strong> correctly attribute sessions to the <strong>Paid Search</strong>, <strong>Paid Social</strong> or other paid channels in <strong>GA4 channel grouping</strong>. Without correct UTM tagging, paid traffic may fall into 'Unassigned' or be misattributed to Referral.</div>
         </div>
