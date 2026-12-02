@@ -310,3 +310,90 @@
 
 ### Startup Accelerators & Incubators by Country
 
+## Translated Pages
+
+
+### Spanish (es)
+
+- [Google Ads Report Template](https://xyzlab.com/es/google-ads-report-template/): Spanish translation of the Google Ads Report Template page.
+- [ChatGPT Ads Report Template](https://xyzlab.com/es/chatgpt-ads-report-template/): Spanish translation of the ChatGPT Ads Report Template page.
+- [Meta Ads Report Template](https://xyzlab.com/es/meta-ads-report-template/): Spanish translation of the Meta Ads Report Template page.
+- [LinkedIn Ads Report Template](https://xyzlab.com/es/linkedin-ads-report-template/): Spanish translation of the LinkedIn Ads Report Template page.
+- [LinkedIn Personal Branding Report Template](https://xyzlab.com/es/linkedin-personal-branding-report-template/): Spanish translation of the LinkedIn Personal Branding Report Template page.
+- [Google Analytics Report Template](https://xyzlab.com/es/google-analytics-report-template/): Spanish translation of the Google Analytics Report Template page.
+- [AI Search Visibility Audit Template](https://xyzlab.com/es/ai-search-visibility-audit-template/): Spanish translation of the AI Search Visibility Audit Template page.
+- [AI Traffic Tracking Template](https://xyzlab.com/es/ai-traffic-tracking-template/): Spanish translation of the AI Traffic Tracking Template page.
+- [Campaign UTM Builder](https://xyzlab.com/es/campaign-utm-builder/): Spanish translation of the Campaign UTM Builder page.
+- [QR Code Generator](https://xyzlab.com/es/qr-code-generator/): Spanish translation of the QR Code Generator page.
+- [Google Ads Preview Tool](https://xyzlab.com/es/google-ads-preview/): Spanish translation of the Google Ads Preview Tool page.
+- [Meta Ads Preview Tool](https://xyzlab.com/es/meta-ads-preview/): Spanish translation of the Meta Ads Preview Tool page.
+- [LinkedIn Ads Preview Tool](https://xyzlab.com/es/linkedin-ads-preview/): Spanish translation of the LinkedIn Ads Preview Tool page.
+- [ChatGPT Ads Preview Tool](https://xyzlab.com/es/chatgpt-ads-preview/): Spanish translation of the ChatGPT Ads Preview Tool page.
+
+### Portuguese (pt)
+
+- [Google Ads Report Template](https://xyzlab.com/pt/google-ads-report-template/): Portuguese translation of the Google Ads Report Template page.
+- [ChatGPT Ads Report Template](https://xyzlab.com/pt/chatgpt-ads-report-template/): Portuguese translation of the ChatGPT Ads Report Template page.
+- [Meta Ads Report Template](https://xyzlab.com/pt/meta-ads-report-template/): Portuguese translation of the Meta Ads Report Template page.
+- [LinkedIn Ads Report Template](https://xyzlab.com/pt/linkedin-ads-report-template/): Portuguese translation of the LinkedIn Ads Report Template page.
+- [LinkedIn Personal Branding Report Template](https://xyzlab.com/pt/linkedin-personal-branding-report-template/): Portuguese translation of the LinkedIn Personal Branding Report Template page.
+- [Google Analytics Report Template](https://xyzlab.com/pt/google-analytics-report-template/): Portuguese translation of the Google Analytics Report Template page.
+- [AI Search Visibility Audit Template](https://xyzlab.com/pt/ai-search-visibility-audit-template/): Portuguese translation of the AI Search Visibility Audit Template page.
+- [AI Traffic Tracking Template](https://xyzlab.com/pt/ai-traffic-tracking-template/): Portuguese translation of the AI Traffic Tracking Template page.
+- [Campaign UTM Builder](https://xyzlab.com/pt/campaign-utm-builder/): Portuguese translation of the Campaign UTM Builder page.
+- [QR Code Generator](https://xyzlab.com/pt/qr-code-generator/): Portuguese translation of the QR Code Generator page.
+- [Google Ads Preview Tool](https://xyzlab.com/pt/google-ads-preview/): Portuguese translation of the Google Ads Preview Tool page.
+- [Meta Ads Preview Tool](https://xyzlab.com/pt/meta-ads-preview/): Portuguese translation of the Meta Ads Preview Tool page.
+- [LinkedIn Ads Preview Tool](https://xyzlab.com/pt/linkedin-ads-preview/): Portuguese translation of the LinkedIn Ads Preview Tool page.
+- [ChatGPT Ads Preview Tool](https://xyzlab.com/pt/chatgpt-ads-preview/): Portuguese translation of the ChatGPT Ads Preview Tool page.
+
+### French (fr)
+
+- [Google Ads Report Template](https://xyzlab.com/fr/google-ads-report-template/): French translation of the Google Ads Report Template page.
+- [ChatGPT Ads Report Template](https://xyzlab.com/fr/chatgpt-ads-report-template/): French translation of the ChatGPT Ads Report Template page.
+- [Meta Ads Report Template](https://xyzlab.com/fr/meta-ads-report-template/): French translation of the Meta Ads Report Template page.
+- [LinkedIn Ads Report Template](https://xyzlab.com/fr/linkedin-ads-report-template/): French translation of the LinkedIn Ads Report Template page.
+- [LinkedIn Personal Branding Report Template](https://xyzlab.com/fr/linkedin-personal-branding-report-template/): French translation of the LinkedIn Personal Branding Report Template page.
+- [Google Analytics Report Template](https://xyzlab.com/fr/google-analytics-report-template/): French translation of the Google Analytics Report Template page.
+- [AI Search Visibility Audit Template](https://xyzlab.com/fr/ai-search-visibility-audit-template/): French translation of the AI Search Visibility Audit Template page.
+- [AI Traffic Tracking Template](https://xyzlab.com/fr/ai-traffic-tracking-template/): French translation of the AI Traffic Tracking Template page.
+- [Campaign UTM Builder](https://xyzlab.com/fr/campaign-utm-builder/): French translation of the Campaign UTM Builder page.
+- [QR Code Generator](https://xyzlab.com/fr/qr-code-generator/): French translation of the QR Code Generator page.
+- [Google Ads Preview Tool](https://xyzlab.com/fr/google-ads-preview/): French translation of the Google Ads Preview Tool page.
+- [Meta Ads Preview Tool](https://xyzlab.com/fr/meta-ads-preview/): French translation of the Meta Ads Preview Tool page.
+- [LinkedIn Ads Preview Tool](https://xyzlab.com/fr/linkedin-ads-preview/): French translation of the LinkedIn Ads Preview Tool page.
+- [ChatGPT Ads Preview Tool](https://xyzlab.com/fr/chatgpt-ads-preview/): French translation of the ChatGPT Ads Preview Tool page.
+
+### German (de)
+
+- [Google Ads Report Template](https://xyzlab.com/de/google-ads-report-template/): German translation of the Google Ads Report Template page.
+- [ChatGPT Ads Report Template](https://xyzlab.com/de/chatgpt-ads-report-template/): German translation of the ChatGPT Ads Report Template page.
+- [Meta Ads Report Template](https://xyzlab.com/de/meta-ads-report-template/): German translation of the Meta Ads Report Template page.
+- [LinkedIn Ads Report Template](https://xyzlab.com/de/linkedin-ads-report-template/): German translation of the LinkedIn Ads Report Template page.
+- [LinkedIn Personal Branding Report Template](https://xyzlab.com/de/linkedin-personal-branding-report-template/): German translation of the LinkedIn Personal Branding Report Template page.
+- [Google Analytics Report Template](https://xyzlab.com/de/google-analytics-report-template/): German translation of the Google Analytics Report Template page.
+- [AI Search Visibility Audit Template](https://xyzlab.com/de/ai-search-visibility-audit-template/): German translation of the AI Search Visibility Audit Template page.
+- [AI Traffic Tracking Template](https://xyzlab.com/de/ai-traffic-tracking-template/): German translation of the AI Traffic Tracking Template page.
+- [Campaign UTM Builder](https://xyzlab.com/de/campaign-utm-builder/): German translation of the Campaign UTM Builder page.
+- [QR Code Generator](https://xyzlab.com/de/qr-code-generator/): German translation of the QR Code Generator page.
+- [Google Ads Preview Tool](https://xyzlab.com/de/google-ads-preview/): German translation of the Google Ads Preview Tool page.
+- [Meta Ads Preview Tool](https://xyzlab.com/de/meta-ads-preview/): German translation of the Meta Ads Preview Tool page.
+- [LinkedIn Ads Preview Tool](https://xyzlab.com/de/linkedin-ads-preview/): German translation of the LinkedIn Ads Preview Tool page.
+- [ChatGPT Ads Preview Tool](https://xyzlab.com/de/chatgpt-ads-preview/): German translation of the ChatGPT Ads Preview Tool page.
+
+### Russian (ru)
+
+- [Google Ads Report Template](https://xyzlab.com/ru/google-ads-report-template/): Russian translation of the Google Ads Report Template page.
+- [ChatGPT Ads Report Template](https://xyzlab.com/ru/chatgpt-ads-report-template/): Russian translation of the ChatGPT Ads Report Template page.
+- [Meta Ads Report Template](https://xyzlab.com/ru/meta-ads-report-template/): Russian translation of the Meta Ads Report Template page.
+- [LinkedIn Ads Report Template](https://xyzlab.com/ru/linkedin-ads-report-template/): Russian translation of the LinkedIn Ads Report Template page.
+- [LinkedIn Personal Branding Report Template](https://xyzlab.com/ru/linkedin-personal-branding-report-template/): Russian translation of the LinkedIn Personal Branding Report Template page.
+- [Google Analytics Report Template](https://xyzlab.com/ru/google-analytics-report-template/): Russian translation of the Google Analytics Report Template page.
+- [AI Search Visibility Audit Template](https://xyzlab.com/ru/ai-search-visibility-audit-template/): Russian translation of the AI Search Visibility Audit Template page.
+- [AI Traffic Tracking Template](https://xyzlab.com/ru/ai-traffic-tracking-template/): Russian translation of the AI Traffic Tracking Template page.
+- [Campaign UTM Builder](https://xyzlab.com/ru/campaign-utm-builder/): Russian translation of the Campaign UTM Builder page.
+- [QR Code Generator](https://xyzlab.com/ru/qr-code-generator/): Russian translation of the QR Code Generator page.
+- [Google Ads Preview Tool](https://xyzlab.com/ru/google-ads-preview/): Russian translation of the Google Ads Preview Tool page.
+- [Meta Ads Preview Tool](https://xyzlab.com/ru/meta-ads-preview/): Russian translation of the Meta Ads Preview Tool page.
+- [LinkedIn Ads Preview Tool](https://xyzlab.com/ru/linkedin-ads-preview/): Russian translation of the LinkedIn Ads Preview Tool page.
+- [ChatGPT Ads Preview Tool](https://xyzlab.com/ru/chatgpt-ads-preview/): Russian translation of the ChatGPT Ads Preview Tool page.
