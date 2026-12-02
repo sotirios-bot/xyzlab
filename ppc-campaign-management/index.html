@@ -312,11 +312,6 @@
       .why-grid { grid-template-columns: 1fr; }
     }
 
-    /* Feature highlight buttons */
-    .feature-btns { display: flex; gap: .6rem; flex-wrap: wrap; margin: .9rem 0 .6rem; }
-    .feature-btn { display: inline-flex; align-items: center; gap: .4rem; background: rgba(8,191,173,.07); border: 1.5px solid rgba(8,191,173,.35); border-radius: 100px; padding: .4rem 1rem; font-size: .84rem; font-weight: 600; color: var(--primary-dark); cursor: pointer; transition: background .15s, border-color .15s; font-family: inherit; }
-    .feature-btn:hover { background: rgba(8,191,173,.14); border-color: var(--primary); }
-    .feature-btn.active { background: rgba(8,191,173,.2); border-color: var(--primary); box-shadow: 0 0 0 3px rgba(8,191,173,.12); }
 
     /* Industry tags */
     .industry-tags { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
@@ -341,8 +336,6 @@
         <li class="nav-has-dropdown">
           <a href="#" onclick="return false;" style="cursor:default;">Services <span class="nav-caret">▾</span></a>
           <ul class="nav-dropdown">
-            <li><a href="/ppc-campaign-management/">PPC Campaign Management</a></li>
-            <li><a href="/seo-aeo-management/">SEO &amp; AEO Management</a></li>
           </ul>
         </li>
         <li class="nav-has-dropdown">
@@ -391,7 +384,7 @@
     <section class="svc-hero">
       <div class="badge">PPC Campaign Management</div>
       <h1>PPC <span class="highlight">Campaign Management</span></h1>
-      <p class="sub">Full-service PPC campaign management across ALL performance marketing channels. Optimise your accounts and grow your business with confidence.</p>
+      <p class="sub"><strong>Full-service PPC campaign management across ALL performance marketing channels.</strong> Optimise your accounts and grow your business with confidence.</p>
       <div class="hero-actions">
         <a href="#package-builder" class="btn-svc-primary">Build your package →</a>
         <a href="https://wa.me/6594260742" target="_blank" rel="noopener" class="btn-svc-secondary">Contact us</a>
@@ -412,10 +405,6 @@
       <h2>Build Your <span class="highlight">Performance Marketing Package</span></h2>
       <p>Select the ad channels and add-ons you need. Your estimated monthly investment updates in real time.</p>
 
-      <div class="feature-btns">
-        <button type="button" class="feature-btn" id="btn-creative">&#127912; Creative Adaptation</button>
-        <button type="button" class="feature-btn" id="btn-strategic">&#129504; Strategic Consultation</button>
-      </div>
       <div class="industry-tags">
         <span class="industry-label">Industries we work with:</span>
         <span class="industry-tag">SaaS</span>
@@ -820,6 +809,11 @@
         <p>Performance marketing training and campaign management. 15+ years of experience in PPC, SEO, Analytics and everything in-between! Check our free digital marketing tutorials on our <a href="https://www.youtube.com/@xyzl" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">YouTube channel</a>!</p>
       </div>
       <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+        </ul>
+      </div>
+      <div class="footer-col">
         <h4>Templates</h4>
         <ul>
           <li><a href="/google-ads-report-template/">Google Ads Report</a></li>
@@ -844,8 +838,6 @@
       <div class="footer-col">
         <h4>Company</h4>
         <ul>
-          <li><a href="/ppc-campaign-management/">PPC Campaign Management</a></li>
-          <li><a href="/seo-aeo-management/">SEO &amp; AEO Management</a></li>
           <li><a href="/#contact">Contact</a></li>
           <li><a href="mailto:hello@xyzlab.com">hello@xyzlab.com</a></li>
           <li><a href="/terms/">Terms &amp; Conditions</a></li>
@@ -926,20 +918,6 @@
     if (y) y.textContent = new Date().getFullYear();
   
     // Feature-btn → toggle add-on checkbox
-    function setupFeatureBtn(btnId, addonName) {
-      var btn = document.getElementById(btnId);
-      if (!btn) return;
-      btn.addEventListener('click', function() {
-        var cb = document.querySelector('.svc-checkbox[data-name="' + addonName + '"]');
-        if (!cb) return;
-        cb.checked = !cb.checked;
-        cb.closest('.service-check').classList.toggle('selected', cb.checked);
-        btn.classList.toggle('active', cb.checked);
-        updateSummary();
-      });
-    }
-    setupFeatureBtn('btn-creative', 'Creative Adaptation');
-    setupFeatureBtn('btn-strategic', 'Strategic Consultation');
 </script>
 </body>
 </html>
