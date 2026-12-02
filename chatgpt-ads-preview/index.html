@@ -216,10 +216,11 @@
 
     /* ── CHATGPT MOCK ── */
     .chatgpt-mock {
-      background: #212121;
+      background: #f7f7f8;
       border-radius: 12px;
       padding: 20px;
       font-family: 'Inter', sans-serif;
+      border: 1px solid #e5e7eb;
     }
     .mock-header {
       display: flex;
@@ -227,99 +228,140 @@
       gap: .5rem;
       margin-bottom: 16px;
       padding-bottom: 12px;
-      border-bottom: 1px solid #333;
+      border-bottom: 1px solid #e5e7eb;
     }
     .mock-header-logo {
       width: 24px;
       height: 24px;
-      background: #fff;
+      background: #10a37f;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 12px;
       font-weight: 800;
-      color: #212121;
+      color: #fff;
       flex-shrink: 0;
     }
     .mock-header-title {
       font-size: .82rem;
-      color: #aaa;
+      color: #343541;
+      font-weight: 600;
     }
     .mock-query {
       font-size: .88rem;
-      color: #fff;
-      background: #2d2d2d;
+      color: #343541;
+      background: #fff;
+      border: 1px solid #e5e7eb;
       border-radius: 18px;
       padding: 10px 14px;
       display: inline-block;
       margin-bottom: 16px;
       max-width: 90%;
     }
-    /* Sponsored card */
-    .sponsored-card {
-      background: #2d2d2d;
-      border: 1px solid #444;
-      border-radius: 8px;
-      padding: 14px 16px;
-      margin-bottom: 14px;
-    }
-    .sponsored-label {
-      font-size: 11px;
-      text-transform: uppercase;
-      color: #aaa;
-      letter-spacing: .05em;
-      margin-bottom: 6px;
-    }
-    .sponsored-divider {
-      border: none;
-      border-top: 1px solid #444;
-      margin-bottom: 8px;
-    }
-    .sponsored-meta {
-      font-size: 13px;
-      color: #aaa;
-      margin-bottom: 6px;
-    }
-    .sponsored-headline {
-      font-size: 16px;
-      font-weight: 700;
-      color: #fff;
-      line-height: 1.35;
-      margin-bottom: 6px;
-    }
-    .sponsored-body {
-      font-size: 14px;
-      color: #ccc;
-      line-height: 1.5;
-      margin-bottom: 10px;
-    }
-    .sponsored-footer {
-      display: flex;
-      justify-content: flex-end;
-    }
-    .sponsored-cta {
-      background: #fff;
-      color: #212121;
-      border: none;
-      border-radius: 6px;
-      padding: 6px 14px;
-      font-size: 13px;
-      font-weight: 600;
-      font-family: inherit;
-      cursor: default;
-    }
-    /* Mock response text */
+    /* Mock AI response text */
     .mock-response {
-      padding-top: 4px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #e5e7eb;
+      margin-bottom: 14px;
     }
     .mock-response-line {
       height: 10px;
-      background: #333;
+      background: #d1d5db;
       border-radius: 5px;
       margin-bottom: 8px;
     }
-    .mock-response-line:last-child { width: 60%; }
+    .mock-response-line:last-child { width: 60%; margin-bottom: 0; }
+    /* ChatGPT ad card */
+    .chatgpt-ad-card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+    }
+    .chatgpt-ad-image {
+      width: 96px;
+      min-height: 96px;
+      background: #e9ecef;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #9ca3af;
+      font-size: .68rem;
+      text-align: center;
+      background-size: cover;
+      background-position: center;
+    }
+    .chatgpt-ad-content {
+      flex: 1;
+      padding: 10px 12px;
+      min-width: 0;
+    }
+    .chatgpt-ad-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 5px;
+    }
+    .chatgpt-ad-brand-icon {
+      width: 18px;
+      height: 18px;
+      background: var(--primary);
+      border-radius: 50%;
+      flex-shrink: 0;
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .6rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .chatgpt-ad-brand-name {
+      font-size: .75rem;
+      color: #343541;
+      font-weight: 500;
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .chatgpt-ad-badge {
+      font-size: .65rem;
+      color: #6b7280;
+      border: 1px solid #d1d5db;
+      border-radius: 3px;
+      padding: 1px 4px;
+      flex-shrink: 0;
+      line-height: 1.4;
+    }
+    .chatgpt-ad-dots {
+      font-size: .78rem;
+      color: #9ca3af;
+      flex-shrink: 0;
+      letter-spacing: .15em;
+    }
+    .chatgpt-ad-headline {
+      font-size: .88rem;
+      font-weight: 700;
+      color: #343541;
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+    .chatgpt-ad-desc {
+      font-size: .78rem;
+      color: #6b7280;
+      line-height: 1.45;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
 
     /* ── CONTENT SECTIONS ── */
     .content-section {
@@ -402,9 +444,10 @@
     .author-info p { font-size: .88rem; color: var(--mid); line-height: 1.6; margin: 0; }
 
     /* ── FAQ ── */
-    .faq-list { display: flex; flex-direction: column; gap: 0; margin-top: 1.1rem; }
-    .faq-item { border-bottom: 1px solid var(--border); padding: 1.1rem 0; }
-    .faq-item:last-child { border-bottom: none; }
+    .faq-list { display: flex; flex-direction: column; gap: .5rem; margin-top: 1.1rem; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color .15s; }
+    .faq-item:hover { border-color: #c7d3e0; }
+    .faq-item.open { border-color: var(--primary); }
     .faq-q { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: .5rem; }
     .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; }
 
@@ -446,23 +489,22 @@
     .tmpl-card h3 { font-size: .9rem; font-weight: 700; color: var(--dark); margin-bottom: .3rem; }
     .tmpl-card p { font-size: .8rem; color: var(--mid); line-height: 1.5; margin: 0; }
     /* ---- FAQ ACCORDION ---- */
-    .faq-a { display: none; padding-top: .5rem; }
+    .faq-a { display: none; padding: 0 1.1rem 1rem; }
     .faq-item.open .faq-a { display: block; }
-    .faq-q { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; margin-bottom: 0; }
-    .faq-toggle { font-size: 1.3rem; color: var(--primary); font-weight: 300; flex-shrink: 0; margin-left: .5rem; transition: transform .2s; }
-    .faq-item.open .faq-toggle { transform: rotate(45deg); }
+    .faq-q { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.1rem; margin-bottom: 0; gap: .75rem; }
+    .faq-toggle { width: 24px; height: 24px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background .15s; }
+    .faq-toggle svg { width: 11px; height: 11px; stroke: #fff; stroke-width: 2.5; transition: transform .2s; fill: none; }
+    .faq-item.open .faq-toggle { background: var(--primary-dark); }
+    .faq-item.open .faq-toggle svg { transform: rotate(180deg); }
     /* ---- PNG DOWNLOAD BTN ---- */
     .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
     .png-download-btn:hover { background: var(--primary-dark); }
     .share-link-btn { display: flex; align-items: center; gap: .5rem; background: #fff; color: var(--primary); border: 1.5px solid var(--primary); border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .5rem; transition: background .2s, color .2s; }
     .share-link-btn:hover { background: var(--primary); color: #fff; }
     /* ---- IMAGE UPLOAD ---- */
-    .img-upload-label { display: flex; align-items: center; justify-content: center; gap: .5rem; border: 2px dashed #555; border-radius: 8px; padding: .75rem 1rem; cursor: pointer; font-size: .85rem; color: #aaa; transition: border-color .15s, color .15s; }
+    .img-upload-label { display: flex; align-items: center; justify-content: center; gap: .5rem; border: 2px dashed var(--border); border-radius: 8px; padding: .75rem 1rem; cursor: pointer; font-size: .85rem; color: var(--mid); transition: border-color .15s, color .15s; }
     .img-upload-label:hover { border-color: var(--primary); color: var(--primary); }
     .img-upload-input { display: none; }
-    /* ---- SPONSORED LOGO ---- */
-    .sponsored-meta-row { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: 6px; }
-    .sponsored-logo { width: 40px; height: 40px; background: #3d3d3d; border-radius: 6px; flex-shrink: 0; background-size: cover; background-position: center; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -487,6 +529,7 @@
           <ul class="nav-dropdown">
             <li><a href="/ppc-campaign-management/">PPC Campaign Management</a></li>
             <li><a href="/seo-aeo-management/">SEO &amp; AEO Management</a></li>
+            <li><a href="/performance-marketing-training/">Performance Marketing Training</a></li>
           </ul>
         </li>
         <li class="nav-has-dropdown">
@@ -580,16 +623,7 @@
         </div>
 
         <div class="field-group">
-          <label for="inp-cta">CTA label</label>
-          <input type="text" id="inp-cta" placeholder="Learn more" maxlength="25" />
-          <div class="char-row">
-            <span class="char-hint">Max 25 chars</span>
-            <span class="char-count" id="cnt-cta">0/25</span>
-          </div>
-        </div>
-
-        <div class="field-group">
-          <label>Brand logo / image</label>
+          <label>Product image</label>
           <label for="chatgpt-img-upload" class="img-upload-label">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Upload image
@@ -609,26 +643,26 @@
           </div>
           <!-- Simulated user query -->
           <div class="mock-query">What's the best tool for managing Google Ads campaigns?</div>
-          <!-- Sponsored card -->
-          <div class="sponsored-card">
-            <div class="sponsored-label">Sponsored</div>
-            <hr class="sponsored-divider" />
-            <div class="sponsored-meta-row">
-              <div class="sponsored-meta" id="prev-meta">Your Brand &nbsp;·&nbsp; yourbrand.com</div>
-              <div class="sponsored-logo" id="sponsored-logo"></div>
-            </div>
-            <div class="sponsored-headline" id="prev-headline">Your headline will appear here</div>
-            <div class="sponsored-body" id="prev-body">Your body text will appear here - keep it concise and relevant to the user's intent.</div>
-            <div class="sponsored-footer">
-              <button class="sponsored-cta" id="prev-cta">Learn more</button>
-            </div>
-          </div>
-          <!-- Simulated ChatGPT response -->
+          <!-- Simulated ChatGPT response (appears first, then ad below) -->
           <div class="mock-response">
             <div class="mock-response-line" style="width:95%"></div>
             <div class="mock-response-line" style="width:88%"></div>
             <div class="mock-response-line" style="width:92%"></div>
-            <div class="mock-response-line"></div>
+            <div class="mock-response-line" style="width:60%"></div>
+          </div>
+          <!-- Ad card below response -->
+          <div class="chatgpt-ad-card">
+            <div class="chatgpt-ad-image" id="chatgpt-ad-image">Image</div>
+            <div class="chatgpt-ad-content">
+              <div class="chatgpt-ad-meta-row">
+                <div class="chatgpt-ad-brand-icon" id="chatgpt-brand-icon"></div>
+                <span class="chatgpt-ad-brand-name" id="prev-brand">Your Brand</span>
+                <span class="chatgpt-ad-badge">Ad</span>
+                <span class="chatgpt-ad-dots">···</span>
+              </div>
+              <div class="chatgpt-ad-headline" id="prev-headline">Your headline will appear here</div>
+              <div class="chatgpt-ad-desc" id="prev-body">Your body text will appear here — keep it concise and relevant to the user's intent.</div>
+            </div>
           </div>
         </div>
         <button class="png-download-btn" id="btn-png-dl" onclick="downloadPreviewPng()">
@@ -746,31 +780,31 @@
       <h2>Frequently asked questions</h2>
       <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What are the official ChatGPT Ads specs? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What are the official ChatGPT Ads specs? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">OpenAI has not published full technical specifications for ChatGPT Ads publicly. <strong>This tool uses specs based on publicly reported information</strong> and may be updated as more details become available.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Who can run ChatGPT Ads? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Who can run ChatGPT Ads? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">ChatGPT Ads is currently in limited rollout. <strong>Access is being granted to select advertisers</strong> through OpenAI's early access programme. Check openai.com for the latest availability updates.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What makes a good ChatGPT sponsored placement? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What makes a good ChatGPT sponsored placement? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Focus on <strong>relevance to the user's query</strong>. Unlike social ads, users in ChatGPT are actively seeking information - match your ad to their intent and lead with a clear, specific benefit.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I download my ChatGPT Ads preview as an image? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I download my ChatGPT Ads preview as an image? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes.</strong> Use the "Download as PNG" button above the preview to save a screenshot of your sponsored placement. Useful for sharing with stakeholders.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How should I track ChatGPT Ads performance? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How should I track ChatGPT Ads performance? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Use <strong>UTM parameters</strong> on your destination URL to track ChatGPT Ads traffic in Google Analytics 4. Set utm_source=chatgpt and utm_medium=cpc. Use our <a href="/campaign-utm-builder/">UTM Builder</a> to generate tagged URLs in seconds.</span>
           </div>
@@ -894,7 +928,6 @@
     updateCount('inp-brand', 'cnt-brand', 40);
     updateCount('inp-headline', 'cnt-headline', 60);
     updateCount('inp-body', 'cnt-body', 150);
-    updateCount('inp-cta', 'cnt-cta', 25);
 
     function getVal(id, fallback) {
       var v = document.getElementById(id).value.trim();
@@ -903,18 +936,19 @@
 
     function updatePreview() {
       var brand = getVal('inp-brand', 'Your Brand');
-      var domain = getVal('inp-domain', 'yourbrand.com');
       var headline = getVal('inp-headline', 'Your headline will appear here');
-      var body = getVal('inp-body', 'Your body text will appear here - keep it concise and relevant to the user\'s intent.');
-      var cta = getVal('inp-cta', 'Learn more');
+      var body = getVal('inp-body', 'Your body text will appear here — keep it concise and relevant to the user\'s intent.');
 
-      document.getElementById('prev-meta').textContent = brand + ' · ' + domain;
+      var brandEl = document.getElementById('prev-brand');
+      if (brandEl) brandEl.textContent = brand;
       document.getElementById('prev-headline').textContent = headline;
       document.getElementById('prev-body').textContent = body;
-      document.getElementById('prev-cta').textContent = cta;
+
+      var iconEl = document.getElementById('chatgpt-brand-icon');
+      if (iconEl && !iconEl._hasImage) iconEl.textContent = brand.charAt(0).toUpperCase() || 'B';
     }
 
-    ['inp-brand','inp-domain','inp-headline','inp-body','inp-cta'].forEach(function(id) {
+    ['inp-brand','inp-domain','inp-headline','inp-body'].forEach(function(id) {
       var el = document.getElementById(id);
       if (el) el.addEventListener('input', updatePreview);
     });
@@ -926,12 +960,10 @@
       var domain = document.getElementById('inp-domain').value;
       var hl     = document.getElementById('inp-headline').value;
       var body   = document.getElementById('inp-body').value;
-      var cta    = document.getElementById('inp-cta').value;
       if (brand)  p.set('brand', brand);
       if (domain) p.set('domain', domain);
       if (hl)     p.set('hl', hl);
       if (body)   p.set('body', body);
-      if (cta)    p.set('cta', cta);
       var url = location.origin + location.pathname + (p.toString() ? '?' + p.toString() : '');
       var btn = document.getElementById('btn-share');
       navigator.clipboard.writeText(url).then(function() {
@@ -946,7 +978,6 @@
       if (p.has('domain')) document.getElementById('inp-domain').value   = p.get('domain');
       if (p.has('hl'))     document.getElementById('inp-headline').value = p.get('hl');
       if (p.has('body'))   document.getElementById('inp-body').value     = p.get('body');
-      if (p.has('cta'))    document.getElementById('inp-cta').value      = p.get('cta');
       if (p.toString()) updatePreview();
     })();
 
@@ -956,16 +987,18 @@
       if (!file) return;
       var reader = new FileReader();
       reader.onload = function(ev) {
-        var el = document.getElementById('sponsored-logo');
-        if (!el) return;
-        el.style.backgroundImage = 'url(' + ev.target.result + ')';
+        var url = ev.target.result;
+        var imgEl = document.getElementById('chatgpt-ad-image');
+        if (imgEl) { imgEl.style.backgroundImage = 'url(' + url + ')'; imgEl.textContent = ''; }
+        var iconEl = document.getElementById('chatgpt-brand-icon');
+        if (iconEl) { iconEl.style.backgroundImage = 'url(' + url + ')'; iconEl.textContent = ''; iconEl._hasImage = true; }
       };
       reader.readAsDataURL(file);
     });
   </script>
   <script>
     function downloadPreviewPng() {
-      var el = document.querySelector('.sponsored-card');
+      var el = document.querySelector('.chatgpt-ad-card');
       if (!el) return;
       var btn = document.getElementById('btn-png-dl');
       if (btn) { btn.disabled = true; btn.textContent = 'Capturing...'; }

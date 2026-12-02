@@ -390,9 +390,10 @@
     .author-info p { font-size: .88rem; color: var(--mid); line-height: 1.6; margin: 0; }
 
     /* ── FAQ ── */
-    .faq-list { display: flex; flex-direction: column; gap: 0; margin-top: 1.1rem; }
-    .faq-item { border-bottom: 1px solid var(--border); padding: 1.1rem 0; }
-    .faq-item:last-child { border-bottom: none; }
+    .faq-list { display: flex; flex-direction: column; gap: .5rem; margin-top: 1.1rem; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color .15s; }
+    .faq-item:hover { border-color: #c7d3e0; }
+    .faq-item.open { border-color: var(--primary); }
     .faq-q { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: .5rem; }
     .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; }
 
@@ -436,11 +437,13 @@
     .tmpl-card h3 { font-size: .9rem; font-weight: 700; color: var(--dark); margin-bottom: .3rem; }
     .tmpl-card p { font-size: .8rem; color: var(--mid); line-height: 1.5; margin: 0; }
     /* ---- FAQ ACCORDION ---- */
-    .faq-a { display: none; padding-top: .5rem; }
+    .faq-a { display: none; padding: 0 1.1rem 1rem; }
     .faq-item.open .faq-a { display: block; }
-    .faq-q { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; margin-bottom: 0; }
-    .faq-toggle { font-size: 1.3rem; color: var(--primary); font-weight: 300; flex-shrink: 0; margin-left: .5rem; transition: transform .2s; }
-    .faq-item.open .faq-toggle { transform: rotate(45deg); }
+    .faq-q { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.1rem; margin-bottom: 0; gap: .75rem; }
+    .faq-toggle { width: 24px; height: 24px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background .15s; }
+    .faq-toggle svg { width: 11px; height: 11px; stroke: #fff; stroke-width: 2.5; transition: transform .2s; fill: none; }
+    .faq-item.open .faq-toggle { background: var(--primary-dark); }
+    .faq-item.open .faq-toggle svg { transform: rotate(180deg); }
     /* ---- PNG DOWNLOAD BTN ---- */
     .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
     .png-download-btn:hover { background: var(--primary-dark); }
@@ -474,6 +477,7 @@
           <ul class="nav-dropdown">
             <li><a href="/ppc-campaign-management/">PPC Campaign Management</a></li>
             <li><a href="/seo-aeo-management/">SEO &amp; AEO Management</a></li>
+            <li><a href="/performance-marketing-training/">Performance Marketing Training</a></li>
           </ul>
         </li>
         <li class="nav-has-dropdown">
@@ -720,31 +724,31 @@
       <h2>Frequently asked questions</h2>
       <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What character limits apply to LinkedIn Sponsored Content? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What character limits apply to LinkedIn Sponsored Content? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Intro text: <strong>150 chars</strong> before truncation. Headline: <strong>70 chars</strong>. Description: <strong>100 chars</strong>. Stay within limits to ensure nothing is cut off across all placements and devices.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What image size should I use for LinkedIn Sponsored Content? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What image size should I use for LinkedIn Sponsored Content? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>1200 × 627 pixels (1.91:1 ratio)</strong> is the recommended size for LinkedIn single image ads. File size should be under 5MB. PNG or JPG format.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I preview Message Ads or Text Ads here? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I preview Message Ads or Text Ads here? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>This tool previews Single Image Sponsored Content only</strong> - the most common LinkedIn ad format. Message Ads and Text Ads have different formats not covered here.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I download my LinkedIn Ads preview as an image? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I download my LinkedIn Ads preview as an image? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes.</strong> Use the "Download as PNG" button above the preview to save a screenshot of your ad. Useful for client approvals and internal sign-off.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What is a good CTR for LinkedIn Sponsored Content? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What is a good CTR for LinkedIn Sponsored Content? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">The average LinkedIn Sponsored Content CTR is around <strong>0.4-0.6%</strong>. <strong>B2B advertising</strong> with a strong value proposition and audience match can reach 0.8-1.2%. Test different headlines and CTAs to improve performance.</span>
           </div>
