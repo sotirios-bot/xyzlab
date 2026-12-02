@@ -26,6 +26,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <style>
+  h1 .highlight::after{display:none}
+  h1 .highlight{text-decoration:underline;text-decoration-color:rgba(254,197,92,.6);text-decoration-thickness:5px;text-underline-offset:5px;-webkit-text-decoration-color:rgba(254,197,92,.6)}
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -133,6 +137,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </button>
       <ul class="nav-links">
         <li class="nav-has-dropdown">
+          <a href="#" onclick="return false;" style="cursor:default;">Services <span class="nav-caret">▾</span></a>
+          <ul class="nav-dropdown">
+            <li><a href="/ppc-campaign-management/">PPC Campaign Management</a></li>
+          </ul>
+        </li>
+        <li class="nav-has-dropdown">
           <a href="#" onclick="return false;" style="cursor:default;">Templates <span class="nav-caret">▾</span></a>
           <ul class="nav-dropdown">
             <li><a href="/google-ads-report-template/">Google Ads Report</a></li>
@@ -161,7 +171,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li><a href="/qr-code-generator/">QR Code Generator</a></li>
           </ul>
         </li>
-        <li><a href="/ppc-campaign-management/">Services</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="#contact" class="btn btn-primary btn-sm">Start Now</a></li>
       </ul>

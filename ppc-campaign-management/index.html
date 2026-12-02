@@ -17,11 +17,11 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xyzlab.com/ppc-campaign-management/" />
   <meta property="og:title" content="PPC Campaign Management Services | XYZ Lab" />
-  <meta property="og:description" content="Hands-on paid advertising management across Google, ChatGPT, Meta, LinkedIn and TikTok Ads — from strategy and setup to daily optimisation and reporting." />
+  <meta property="og:description" content="Hands-on paid advertising management across Google, ChatGPT, Meta, LinkedIn and TikTok Ads , from strategy and setup to daily optimisation and reporting." />
   <meta property="og:image" content="https://xyzlab.com/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="PPC Campaign Management Services | XYZ Lab" />
-  <meta name="twitter:description" content="Hands-on paid advertising management across Google, ChatGPT, Meta, LinkedIn and TikTok Ads — from strategy and setup to daily optimisation and reporting." />
+  <meta name="twitter:description" content="Hands-on paid advertising management across Google, ChatGPT, Meta, LinkedIn and TikTok Ads , from strategy and setup to daily optimisation and reporting." />
   <meta name="twitter:image" content="https://xyzlab.com/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -273,15 +273,15 @@
     .why-card p { font-size: .83rem; color: var(--mid); line-height: 1.6; margin: 0; }
 
     /* ── FAQ ── */
-    .faq-list { display: flex; flex-direction: column; gap: 0; margin-top: 1.1rem; }
-    .faq-item { border-bottom: 1px solid var(--border); padding: 1.1rem 0; }
-    .faq-item:last-child { border-bottom: none; }
-    .faq-q { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: 0; }
-    .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; display: none; padding-top: .5rem; }
+    .faq-list { display: flex; flex-direction: column; gap: .55rem; margin-top: 1.1rem; }
+    .faq-item { border: 1.5px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color .15s; }
+    .faq-item.open { border-color: rgba(8,191,173,.4); }
+    .faq-q { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: 0; padding: 1.05rem 1.2rem; cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: flex-start; gap: .75rem; }
+    .faq-item.open .faq-q { color: var(--primary); }
+    .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; display: none; padding: 0 1.2rem 1.05rem; }
     .faq-item.open .faq-a { display: block; }
-    .faq-q { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; }
-    .faq-toggle { font-size: 1.3rem; color: var(--primary); font-weight: 300; flex-shrink: 0; margin-left: .5rem; transition: transform .2s; }
-    .faq-item.open .faq-toggle { transform: rotate(45deg); }
+    .faq-toggle { font-size: 1.3rem; color: var(--mid); font-weight: 300; flex-shrink: 0; margin-top: -.05rem; transition: transform .2s, color .2s; }
+    .faq-item.open .faq-toggle { transform: rotate(45deg); color: var(--primary); }
 
     /* ── BOTTOM CTA ── */
     .bottom-cta { background: var(--dark); color: #fff; padding: 4rem 1.25rem; text-align: center; }
@@ -297,7 +297,7 @@
     .author-title { font-size: .82rem; color: var(--mid); margin-bottom: .4rem; }
     .author-bullets { list-style: none; padding: 0; }
     .author-bullets li { font-size: .82rem; color: var(--mid); padding: .15rem 0; padding-left: 1rem; position: relative; }
-    .author-bullets li::before { content: '—'; position: absolute; left: 0; opacity: .4; }
+    .author-bullets li::before { content: ','; position: absolute; left: 0; opacity: .4; }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 720px) {
@@ -328,6 +328,12 @@
       </button>
       <ul class="nav-links">
         <li class="nav-has-dropdown">
+          <a href="#" onclick="return false;" style="cursor:default;">Services <span class="nav-caret">▾</span></a>
+          <ul class="nav-dropdown">
+            <li><a href="/ppc-campaign-management/">PPC Campaign Management</a></li>
+          </ul>
+        </li>
+        <li class="nav-has-dropdown">
           <a href="#" onclick="return false;" style="cursor:default;">Templates <span class="nav-caret">▾</span></a>
           <ul class="nav-dropdown">
             <li><a href="/google-ads-report-template/">Google Ads Report</a></li>
@@ -356,8 +362,6 @@
             <li><a href="/qr-code-generator/">QR Code Generator</a></li>
           </ul>
         </li>
-        <li><a href="/ppc-campaign-management/">Services</a></li>
-        <li><a href="/ppc-campaign-management/">Services</a></li>
         <li><a href="/#contact">Contact</a></li>
         <li><a href="/#contact" class="btn btn-primary btn-sm">Start Now</a></li>
       </ul>
@@ -375,10 +379,10 @@
     <section class="svc-hero">
       <div class="badge">Campaign Management</div>
       <h1>PPC <span class="highlight">Campaign Management</span></h1>
-      <p class="sub">Full-service paid advertising management across Google, ChatGPT, Meta, LinkedIn and TikTok Ads — from strategy and account setup to daily bid optimisation, A/B testing and performance reporting.</p>
+      <p class="sub">Full-service paid advertising management across Google, ChatGPT, Meta, LinkedIn and TikTok Ads. From strategy and account setup to optimisation and reporting.</p>
       <div class="hero-actions">
         <a href="#package-builder" class="btn-svc-primary">Build your package →</a>
-        <a href="/#contact" class="btn-svc-secondary">Book a free call</a>
+        <a href="https://wa.me/6594260742" target="_blank" rel="noopener" class="btn-svc-secondary">Contact us</a>
       </div>
       <div class="channel-pills">
         <span class="channel-pill"><span class="pill-icon">&#128270;</span> Google Ads</span>
@@ -393,7 +397,7 @@
 
     <!-- PACKAGE BUILDER -->
     <section class="content-section" id="package-builder" aria-label="Package builder">
-      <h2>Build Your <span class="highlight">Package</span></h2>
+      <h2>Build Your <span class="highlight">Performance Marketing Package</span></h2>
       <p>Select the ad channels and add-ons you need. Your estimated monthly investment updates in real time.</p>
 
       <div class="builder-wrap">
@@ -405,59 +409,59 @@
             <div class="builder-group">
               <div class="builder-group-label">Ad Channels</div>
 
-              <label class="service-check" data-price="800">
-                <input type="checkbox" class="svc-checkbox" data-name="Google Ads" data-price="800" />
+              <label class="service-check" data-price="450">
+                <input type="checkbox" class="svc-checkbox" data-name="Google Ads" data-price="450" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128270;</span>
                 <span class="svc-label">
                   <span class="svc-name">Google Ads</span>
                   <span class="svc-desc">Search, Performance Max &amp; Shopping campaigns</span>
                 </span>
-                <span class="svc-price">$800<small>/mo</small></span>
+                <span class="svc-price">$450 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="650">
-                <input type="checkbox" class="svc-checkbox" data-name="ChatGPT Ads" data-price="650" />
+              <label class="service-check" data-price="450">
+                <input type="checkbox" class="svc-checkbox" data-name="ChatGPT Ads" data-price="450" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128640;</span>
                 <span class="svc-label">
                   <span class="svc-name">ChatGPT Ads</span>
                   <span class="svc-desc">Sponsored placements in OpenAI&#8217;s ChatGPT</span>
                 </span>
-                <span class="svc-price">$650<small>/mo</small></span>
+                <span class="svc-price">$450 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="800">
-                <input type="checkbox" class="svc-checkbox" data-name="Meta Ads" data-price="800" />
+              <label class="service-check" data-price="450">
+                <input type="checkbox" class="svc-checkbox" data-name="Meta Ads" data-price="450" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#127919;</span>
                 <span class="svc-label">
                   <span class="svc-name">Meta Ads</span>
                   <span class="svc-desc">Facebook &amp; Instagram paid campaigns</span>
                 </span>
-                <span class="svc-price">$800<small>/mo</small></span>
+                <span class="svc-price">$450 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="950">
-                <input type="checkbox" class="svc-checkbox" data-name="LinkedIn Ads" data-price="950" />
+              <label class="service-check" data-price="450">
+                <input type="checkbox" class="svc-checkbox" data-name="LinkedIn Ads" data-price="450" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128188;</span>
                 <span class="svc-label">
                   <span class="svc-name">LinkedIn Ads</span>
                   <span class="svc-desc">Sponsored Content, Lead Gen &amp; Message Ads</span>
                 </span>
-                <span class="svc-price">$950<small>/mo</small></span>
+                <span class="svc-price">$450 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="700">
-                <input type="checkbox" class="svc-checkbox" data-name="TikTok Ads" data-price="700" />
+              <label class="service-check" data-price="450">
+                <input type="checkbox" class="svc-checkbox" data-name="TikTok Ads" data-price="450" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#127926;</span>
                 <span class="svc-label">
                   <span class="svc-name">TikTok Ads</span>
                   <span class="svc-desc">In-Feed Video, TopView &amp; Spark Ads</span>
                 </span>
-                <span class="svc-price">$700<small>/mo</small></span>
+                <span class="svc-price">$450 USD<small>/mo</small></span>
               </label>
             </div>
 
@@ -465,26 +469,37 @@
             <div class="builder-group">
               <div class="builder-group-label">Add-ons</div>
 
-              <label class="service-check" data-price="450">
-                <input type="checkbox" class="svc-checkbox" data-name="Analytics &amp; GA4 Setup" data-price="450" />
+              <label class="service-check" data-price="100">
+                <input type="checkbox" class="svc-checkbox" data-name="Marketing Analytics &amp; Event Tracking" data-price="100" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128202;</span>
                 <span class="svc-label">
-                  <span class="svc-name">Analytics &amp; GA4 Setup</span>
-                  <span class="svc-desc">GA4 property setup, dashboards &amp; custom reports</span>
+                  <span class="svc-name">Marketing Analytics &amp; Event Tracking</span>
+                  <span class="svc-desc">GA4, GTM setup, pixel implementation &amp; goal tracking</span>
                 </span>
-                <span class="svc-price">$450<small>/mo</small></span>
+                <span class="svc-price">$100 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="350">
-                <input type="checkbox" class="svc-checkbox" data-name="Event &amp; Conversion Tracking" data-price="350" />
+              <label class="service-check" data-price="100">
+                <input type="checkbox" class="svc-checkbox" data-name="Creative Adaptation" data-price="100" />
                 <span class="check-box"></span>
-                <span class="svc-icon">&#128278;</span>
+                <span class="svc-icon">&#127912;</span>
                 <span class="svc-label">
-                  <span class="svc-name">Event &amp; Conversion Tracking</span>
-                  <span class="svc-desc">GTM setup, pixel implementation &amp; goal tracking</span>
+                  <span class="svc-name">Creative Adaptation</span>
+                  <span class="svc-desc">Ad creative resizing, reformatting &amp; localisation</span>
                 </span>
-                <span class="svc-price">$350<small>/mo</small></span>
+                <span class="svc-price">$100 USD<small>/mo</small></span>
+              </label>
+
+              <label class="service-check" data-price="100">
+                <input type="checkbox" class="svc-checkbox" data-name="Strategic Consultation" data-price="100" />
+                <span class="check-box"></span>
+                <span class="svc-icon">&#129504;</span>
+                <span class="svc-label">
+                  <span class="svc-name">Strategic Consultation</span>
+                  <span class="svc-desc">Dedicated strategy sessions &amp; growth planning</span>
+                </span>
+                <span class="svc-price">$100 USD<small>/mo</small></span>
               </label>
             </div>
 
@@ -504,14 +519,14 @@
               </label>
 
               <label class="call-radio" id="radio-weekly">
-                <input type="radio" name="calls" class="call-radio-input" data-name="Weekly check-in calls" data-price="400" />
+                <input type="radio" name="calls" class="call-radio-input" data-name="Weekly check-in calls" data-price="100" />
                 <span class="radio-dot"></span>
                 <span class="svc-icon">&#128222;</span>
                 <span class="svc-label">
                   <span class="svc-name">Weekly check-in calls</span>
                   <span class="svc-desc">30-min weekly sync for fast-moving campaigns</span>
                 </span>
-                <span class="svc-price">+$400<small>/mo</small></span>
+                <span class="svc-price">+$100 USD<small>/mo</small></span>
               </label>
             </div>
           </div>
@@ -532,7 +547,8 @@
                 <div class="summary-total-amount" id="summary-total">$0</div>
               </div>
               <div class="summary-note">Management fee only. Ad spend billed directly by each platform. Final pricing on request.</div>
-              <a href="/#contact" class="summary-cta" id="summary-cta">Get started →</a>
+              <a href="https://wa.me/6594260742" target="_blank" rel="noopener" class="summary-cta" id="summary-cta">Contact us →</a>
+              <div style="text-align:center;margin-top:.65rem;font-size:.82rem;color:var(--mid);">or email <a href="mailto:hello@xyzlab.com" style="color:var(--primary);">hello@xyzlab.com</a></div>
             </div>
           </div>
 
@@ -628,7 +644,7 @@
           <div class="step-num">1</div>
           <div class="step-body">
             <h3>Discovery &amp; Audit</h3>
-            <p>We start with a full audit of your existing ad accounts, analytics setup and conversion tracking. We review historical performance, identify wasted spend, and define the KPIs that actually matter for your business — ROAS, CPA, CPL or revenue targets.</p>
+            <p>We start with a full audit of your existing ad accounts, analytics setup and conversion tracking. We review historical performance, identify wasted spend, and define the KPIs that actually matter for your business , ROAS, CPA, CPL or revenue targets.</p>
           </div>
         </div>
         <div class="step-item">
@@ -642,7 +658,7 @@
           <div class="step-num">3</div>
           <div class="step-body">
             <h3>Launch &amp; Optimise</h3>
-            <p>Campaigns go live with continuous daily management — bid adjustments, negative keyword mining, A/B testing of ads and landing pages, budget pacing and audience refinement. We move fast and document every change with its impact.</p>
+            <p>Campaigns go live with continuous daily management , bid adjustments, negative keyword mining, A/B testing of ads and landing pages, budget pacing and audience refinement. We move fast and document every change with its impact.</p>
           </div>
         </div>
         <div class="step-item">
@@ -672,7 +688,7 @@
         <div class="why-card">
           <div class="why-icon">&#128270;</div>
           <h3>Full Transparency</h3>
-          <p>You own your ad accounts and data at all times. No black-box dashboards — just clean, honest reporting.</p>
+          <p>You own your ad accounts and data at all times. No black-box dashboards , just clean, honest reporting.</p>
         </div>
         <div class="why-card">
           <div class="why-icon">&#128222;</div>
@@ -687,7 +703,7 @@
         <div class="why-card">
           <div class="why-icon">&#127758;</div>
           <h3>Multi-Channel Expertise</h3>
-          <p>From Google Search to ChatGPT Ads and TikTok — we manage every paid channel under one coherent strategy.</p>
+          <p>From Google Search to ChatGPT Ads and TikTok , we manage every paid channel under one coherent strategy.</p>
         </div>
       </div>
     </section>
@@ -724,45 +740,45 @@
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
           <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What ad budget do I need to get started? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text">We recommend a <strong>minimum monthly ad spend of $1,500 per channel</strong> to generate statistically meaningful data for optimisation. Smaller budgets are possible but will slow the learning process. Ad spend is billed directly by the platform (Google, Meta, etc.) — it is separate from the management fee.</span>
+            <span itemprop="text">We recommend a <strong>minimum monthly ad spend of $1,500 per channel</strong> to generate statistically meaningful data for optimisation. Smaller budgets are possible but will slow the learning process. Ad spend is billed directly by the platform (Google, Meta, etc.) , it is separate from the management fee.</span>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
           <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How long does onboarding take? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">For existing accounts, we typically complete the audit and restructure within <strong>5–7 business days</strong>. New account builds (including tracking setup) take 7–10 business days before campaigns go live. We share a detailed onboarding checklist after the initial call so you know exactly what to expect.</span>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
           <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Will I keep access to my own ad accounts? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text"><strong>Yes, always.</strong> We work inside your existing ad accounts as managers — we never create accounts on your behalf and then hold them. You retain full ownership and admin access at all times. If we ever part ways, all your campaign history, audiences and assets stay with you.</span>
+            <span itemprop="text"><strong>Yes, always.</strong> We work inside your existing ad accounts as managers , we never create accounts on your behalf and then hold them. You retain full ownership and admin access at all times. If we ever part ways, all your campaign history, audiences and assets stay with you.</span>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
           <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How do you report on campaign performance? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Every client receives a <strong>monthly performance report</strong> in Looker Studio, covering spend, impressions, clicks, CTR, conversions, conversion rate, CPA and ROAS broken down by channel and campaign. Reports are shared before the monthly strategy call so we can focus the conversation on decisions, not data review.</span>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
           <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Do you also create ad creatives and copy? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text">Yes. <strong>Ad copy is included</strong> for all channels — headlines, descriptions and call-to-actions written and tested on an ongoing basis. For video-heavy platforms like TikTok and Meta, we provide detailed creative briefs and scripts. Final video production can be handled by your team or through our network of creative partners.</span>
+            <span itemprop="text">Yes. <strong>Ad copy is included</strong> for all channels , headlines, descriptions and call-to-actions written and tested on an ongoing basis. For video-heavy platforms like TikTok and Meta, we provide detailed creative briefs and scripts. Final video production can be handled by your team or through our network of creative partners.</span>
           </div>
         </div>
 
-        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
           <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What is the difference between a management fee and ad spend? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text">The <strong>management fee</strong> covers strategy, campaign setup, daily optimisation, reporting and calls — the work we do to make your ad spend as effective as possible. <strong>Ad spend</strong> is the budget that goes directly to Google, Meta, LinkedIn etc. and is billed by those platforms on your credit card. The two are entirely separate.</span>
+            <span itemprop="text">The <strong>management fee</strong> covers strategy, campaign setup, daily optimisation, reporting and calls , the work we do to make your ad spend as effective as possible. <strong>Ad spend</strong> is the budget that goes directly to Google, Meta, LinkedIn etc. and is billed by those platforms on your credit card. The two are entirely separate.</span>
           </div>
         </div>
 
@@ -770,15 +786,6 @@
     </section>
 
   </div><!-- /page-wrap -->
-
-  <!-- BOTTOM CTA -->
-  <section class="bottom-cta" id="contact">
-    <div class="page-wrap">
-      <h2>Ready to scale your paid ads?</h2>
-      <p>Build your package above or book a free 30-minute discovery call. No commitment required.</p>
-      <a href="/#contact" class="cta-btn">Book a free call →</a>
-    </div>
-  </section>
 
   <!-- FOOTER -->
   <footer class="footer">
@@ -811,9 +818,7 @@
       <div class="footer-col">
         <h4>Company</h4>
         <ul>
-          <li><a href="/ppc-campaign-management/">Services</a></li>
-          <li><a href="/ppc-campaign-management/">Services</a></li>
-          <li><a href="/#contact">Contact</a></li>
+              <li><a href="/#contact">Contact</a></li>
           <li><a href="mailto:hello@xyzlab.com">hello@xyzlab.com</a></li>
           <li><a href="/terms/">Terms &amp; Conditions</a></li>
           <li><a href="/sitemap.xml">Sitemap</a></li>
@@ -868,13 +873,6 @@
 
       document.getElementById('summary-total').textContent = '$' + total.toLocaleString();
 
-      // CTA label
-      var cta = document.getElementById('summary-cta');
-      if (total > 0) {
-        cta.textContent = 'Get started — $' + total.toLocaleString() + '/mo →';
-      } else {
-        cta.textContent = 'Get started →';
-      }
     }
 
     // Checkbox toggle
