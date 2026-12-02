@@ -298,12 +298,12 @@
       <a href="/">Inicio</a><span>&#x203A;</span>Generador UTM de Campaña
     </nav>
     <div class="lang-switcher">
-      <a href="/campaign-utm-builder/" class="lang-btn" hreflang="en">EN</a>
-      <a href="/es/campaign-utm-builder/" class="lang-btn active" hreflang="es">ES</a>
-      <a href="/pt/campaign-utm-builder/" class="lang-btn" hreflang="pt">PT</a>
-      <a href="/fr/campaign-utm-builder/" class="lang-btn" hreflang="fr">FR</a>
-      <a href="/de/campaign-utm-builder/" class="lang-btn" hreflang="de">DE</a>
-      <a href="/ru/campaign-utm-builder/" class="lang-btn" hreflang="ru">RU</a>
+      <a href="/campaign-utm-builder/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
+      <a href="/es/campaign-utm-builder/" class="lang-btn active" hreflang="es">🇪🇸 ES</a>
+      <a href="/pt/campaign-utm-builder/" class="lang-btn" hreflang="pt">🇧🇷 PT</a>
+      <a href="/fr/campaign-utm-builder/" class="lang-btn" hreflang="fr">🇫🇷 FR</a>
+      <a href="/de/campaign-utm-builder/" class="lang-btn" hreflang="de">🇩🇪 DE</a>
+      <a href="/ru/campaign-utm-builder/" class="lang-btn" hreflang="ru">🇷🇺 RU</a>
     </div>
 
     <section class="tool-hero">
@@ -315,7 +315,7 @@
       <form id="utm-form" novalidate>
         <div class="utm-grid">
           <div class="utm-field full">
-            <label for="utm-url">Landing page URL <span class="req">*</span></label>
+            <label for="utm-url">URL de la página de destino <span class="req">*</span></label>
             <input type="url" id="utm-url" placeholder="https://yoursite.com/page" autocomplete="off" />
             <span class="hint">The page you are sending traffic to.</span>
           </div>
@@ -352,7 +352,7 @@
         </div>
 
         <div class="utm-actions">
-          <button type="submit" class="btn-build">Build UTM URL &#x2192;</button>
+          <button type="submit" class="btn-build">Crear URL UTM &#x2192;</button>
           <button type="button" class="btn-clear" id="btn-clear-form">Clear</button>
         </div>
         <datalist id="source-list">
@@ -388,7 +388,7 @@
         <div class="output-label">Your UTM URL</div>
         <div class="output-url" id="output-url"></div>
         <div class="copy-row">
-          <button class="btn-copy" id="btn-copy">Copy URL</button>
+          <button class="btn-copy" id="btn-copy">Copiar URL</button>
           <span class="copy-confirm" id="copy-confirm">Copied to clipboard!</span>
         </div>
       </div>
@@ -396,7 +396,7 @@
       <div class="history-section" id="history-section" style="display:none;">
         <div class="history-header">
           <h3>Recent URLs</h3>
-          <button class="btn-clear-history" id="btn-clear-history">Clear history</button>
+          <button class="btn-clear-history" id="btn-clear-history">Borrar historial</button>
         </div>
         <ul class="history-list" id="history-list"></ul>
       </div>
@@ -404,7 +404,7 @@
 
     <!-- UTM PARAMETERS REFERENCE -->
     <section class="content-section">
-      <h2>UTM Parameters Reference</h2>
+      <h2>Referencia de parámetros UTM</h2>
       <table class="utm-params-table" aria-label="UTM parameters reference">
         <thead>
           <tr>
@@ -426,7 +426,7 @@
 
     <!-- WHAT ARE UTM PARAMETERS -->
     <section class="content-section">
-      <h2>What Are UTM Parameters?</h2>
+      <h2>¿Qué son los parámetros UTM?</h2>
       <p><strong>UTM parameters</strong> are tags you add to a URL to tell Google Analytics 4 where a visitor came from. When someone clicks a tagged link, GA4 reads the <strong>UTM parameters</strong> and records them against the session, so you can see exactly which campaign, channel and source drove each visit, conversion and sale. This is the foundation of <strong>campaign attribution</strong> , knowing which marketing activity generated each session, conversion and sale.</p>
       <p>Without UTM parameters, traffic from paid campaigns, emails and social posts can appear as Direct or Referral in GA4, making it impossible to calculate ROAS or cost per acquisition accurately.</p>
       <p>For the full reference on how GA4 uses UTM values, see Google's <a href="https://support.google.com/analytics/answer/10917952" target="_blank" rel="noopener">campaign parameters documentation</a>.</p>
@@ -434,7 +434,7 @@
 
     <!-- CHANNEL GROUPING FOR GA4 -->
     <section class="content-section">
-      <h2>GA4 Channel Grouping Reference</h2>
+      <h2>Referencia de agrupación de canales de GA4</h2>
       <p>GA4 assigns each session to a default channel group based on the UTM values you pass. If your medium or source does not match the expected pattern, traffic will fall into <strong>Unassigned</strong>. Use this table to set your UTM values correctly from the start.</p>
       <p>For the full list of sources GA4 recognises per category, see <a href="https://support.google.com/analytics/answer/9756891?hl=en#list" target="_blank" rel="noopener">Google Analytics' list of sources and categories</a>.</p>
       <div style="overflow-x:auto;">
@@ -569,7 +569,7 @@
 
     <!-- UTM BEST PRACTICES -->
     <section class="content-section">
-      <h2>UTM Best Practices</h2>
+      <h2>Mejores prácticas de UTM</h2>
       <div class="includes-grid">
         <div class="include-card"><div class="ic-icon">&#x1F521;</div><h3>Use lowercase only</h3><p>UTM values are case-sensitive in GA4. <code>Google</code> and <code>google</code> appear as two separate sources.</p></div>
         <div class="include-card"><div class="ic-icon">&#x1F517;</div><h3>Use hyphens, not spaces</h3><p>Hyphens keep URLs readable. Spaces become <code>%20</code> and underscores are harder to scan at a glance.</p></div>
@@ -580,7 +580,7 @@
 
     <!-- COMMON SETUPS -->
     <section class="content-section">
-      <h2>Common UTM Setups by Channel</h2>
+      <h2>Configuraciones UTM comunes por canal</h2>
       <p><strong>Google Search Ads:</strong> source=<code>google</code> &middot; medium=<code>cpc</code> &middot; campaign=<code>your-campaign-name</code> &middot; term=<code>{keyword}</code></p>
       <p><strong>Meta Ads (Facebook &amp; Instagram):</strong> source=<code>meta</code> &middot; medium=<code>paid-social</code> &middot; campaign=<code>your-campaign-name</code> &middot; content=<code>ad-variant-name</code></p>
       <p><strong>Email newsletter:</strong> source=<code>newsletter</code> &middot; medium=<code>email</code> &middot; campaign=<code>november-2025</code> &middot; content=<code>cta-top</code></p>
@@ -589,7 +589,7 @@
 
         <!-- AUTHOR -->
     <section class="content-section" aria-label="About the author">
-      <h2>Creator of Campaign UTM Builder</h2>
+      <h2>Creador del generador de UTM de campaña</h2>
     </section>
     <div class="author-section">
       <a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">
@@ -610,7 +610,7 @@
 
     <!-- BROWSE TEMPLATES -->
     <section class="content-section" aria-label="Related templates">
-      <h2>Download our Free Digital Marketing Templates</h2>
+      <h2>Descarga nuestras plantillas gratuitas de marketing digital</h2>
       <div class="includes-grid">
         <div class="include-card"><div class="ic-icon">&#x1F4CA;</div><h3><a href="/google-ads-report-template/">Google Ads Report</a></h3><p>Track campaign performance, spend, conversions and ROAS across campaigns and ad groups.</p></div>
         <div class="include-card"><div class="ic-icon">&#x1F916;</div><h3><a href="/chatgpt-ads-report-template/">ChatGPT Ads Report</a></h3><p>Track ChatGPT sponsored placement performance including impressions, clicks and CPR.</p></div>
@@ -626,7 +626,7 @@
 
     <!-- OUR SERVICES -->
     <section class="content-section" aria-label="Our performance marketing services">
-      <h2>Our Performance Marketing Services</h2>
+      <h2>Nuestros servicios de marketing de rendimiento</h2>
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
@@ -648,46 +648,46 @@
 
     <!-- FAQ -->
     <section class="content-section" aria-label="FAQ">
-      <h2>Frequently asked questions on UTM tags</h2>
+      <h2>Preguntas frecuentes sobre etiquetas UTM</h2>
       <div class="faq-list">
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is a UTM parameter?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Qué es un parámetro UTM?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a">A UTM parameter is a tag added to a URL that tells <strong>Google Analytics 4 where a visitor came from</strong>. The five parameters are utm_source, utm_medium, utm_campaign, utm_term and utm_content. When someone clicks a tagged link, GA4 records the values against their session.</div>
         </div>
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What are the five UTM parameters?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Cuáles son los cinco parámetros UTM?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a"><strong>utm_source</strong> (where traffic comes from), <strong>utm_medium</strong> (the channel type), utm_campaign (the campaign name), utm_term (the paid search keyword) and utm_content (the ad variant). Only the first three are required.</div>
         </div>
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Do UTM parameters affect SEO?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Los parámetros UTM afectan al SEO?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a">UTM parameters do not directly affect your search rankings, but <strong>they do affect how Google sees your URLs</strong>. If UTM-tagged pages are indexed, it can create duplicate content. Add a canonical tag pointing to the clean URL to prevent this.</div>
         </div>
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Should UTM values be lowercase?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Los valores UTM deben estar en minúsculas?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a">Yes. <strong>UTM parameter values are case-sensitive in Google Analytics 4.</strong> "Google" and "google" are recorded as two separate sources. Always use lowercase and hyphens for readability.</div>
         </div>
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I use UTM parameters on internal links?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Puedo usar parámetros UTM en enlaces internos?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a">No. <strong>Adding UTM parameters to links within your own website resets the session source in GA4</strong>, overwriting the original acquisition data. Only use UTMs on external links.</div>
         </div>
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is the difference between utm_source and utm_medium?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Cuál es la diferencia entre utm_source y utm_medium?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a"><strong>utm_source</strong> is the specific origin of traffic (e.g. google, meta, your-newsletter-name). <strong>utm_medium</strong> is the category of channel (e.g. cpc, email, organic-social). GA4 uses utm_medium to map sessions to default channel groups like Paid Search and Email.</div>
         </div>
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How do I track UTM traffic in GA4?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Cómo rastreo el tráfico UTM en GA4?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a">In GA4, go to <strong>Reports &gt; Acquisition &gt; Traffic acquisition</strong>. Change the dimension to Session source/medium or Session campaign. All sessions from UTM-tagged links appear here, broken down by the values you used.</div>
         </div>
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is this UTM builder free?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Este generador de UTM es gratuito?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a">Yes. <strong>The UTM builder is completely free and requires no sign-up.</strong> Your last 10 generated URLs are saved in your browser's local storage for quick reference.</div>
         </div>
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What are UTM naming convention best practices?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Cuáles son las mejores prácticas de nomenclatura UTM?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a">Following a consistent <strong>UTM naming convention</strong> is essential for clean reporting in <strong>Google Analytics 4</strong>. Best practices: (1) Use lowercase only , GA4 is case-sensitive, so 'Facebook' and 'facebook' are tracked as different sources. (2) Use hyphens not spaces , spaces get encoded as %20 in URLs. (3) Keep values short and consistent , e.g. <code>google</code> not <code>Google Ads / Google Search</code>. (4) Document your <strong>UTM best practices</strong> in a shared naming guide. Standard values: utm_medium = cpc, email, social, organic; utm_source = google, facebook, linkedin, newsletter.</div>
         </div>
         <div class="faq-item open">
-          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How do I track paid campaign performance with UTM parameters?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">¿Cómo rastreo el rendimiento de campañas de pago con parámetros UTM?<span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a">For <strong>paid campaign tracking</strong> with UTMs, set utm_medium=cpc for all paid campaigns, and use utm_source for the platform (google, facebook, linkedin, tiktok). Use utm_campaign for campaign names, utm_content for ad creative variants, and utm_term for keywords in paid search. This lets <strong>Google Analytics 4</strong> correctly attribute sessions to the <strong>Paid Search</strong>, <strong>Paid Social</strong> or other paid channels in <strong>GA4 channel grouping</strong>. Without correct UTM tagging, paid traffic may fall into 'Unassigned' or be misattributed to Referral.</div>
         </div>
       </div>

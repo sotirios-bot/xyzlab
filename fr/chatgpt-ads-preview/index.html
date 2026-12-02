@@ -519,6 +519,12 @@
     .slc-icon { font-size: 1.5rem; margin-bottom: .4rem; }
     .slc-name { font-size: .92rem; color: var(--dark); margin-bottom: .25rem; }
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
+  
+  /* Language switcher */
+  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
+  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
+  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
+  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -587,6 +593,15 @@
     </nav>
   </div>
 
+    <div class="lang-switcher">
+    <a href="/chatgpt-ads-preview/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
+    <a href="/es/chatgpt-ads-preview/" class="lang-btn" hreflang="es">🇪🇸 ES</a>
+    <a href="/pt/chatgpt-ads-preview/" class="lang-btn" hreflang="pt">🇧🇷 PT</a>
+    <a href="/fr/chatgpt-ads-preview/" class="lang-btn active" hreflang="fr">🇫🇷 FR</a>
+    <a href="/de/chatgpt-ads-preview/" class="lang-btn" hreflang="de">🇩🇪 DE</a>
+    <a href="/ru/chatgpt-ads-preview/" class="lang-btn" hreflang="ru">🇷🇺 RU</a>
+  </div>
+
   <!-- HERO -->
   <div class="page-wrap">
     <section class="tmpl-hero">
@@ -602,7 +617,7 @@
 
       <!-- INPUT PANEL -->
       <div class="input-panel">
-        <h2>Your ad copy</h2>
+        <h2>Votre texte d'annonce</h2>
 
         <div class="field-group">
           <label for="inp-brand">Brand / Company name</label>
@@ -648,7 +663,7 @@
 
       <!-- PREVIEW PANEL -->
       <div class="preview-panel">
-        <h2>Live preview</h2>
+        <h2>Aperçu en direct</h2>
         <div class="chatgpt-mock">
           <!-- Mock header -->
           <div class="mock-header">
@@ -701,7 +716,7 @@
 
     <!-- TIPS -->
     <section class="content-section" aria-label="Tips">
-      <h2>Tips for ChatGPT sponsored placements</h2>
+      <h2>Conseils pour les placements sponsorisés ChatGPT</h2>
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">🎯</div>
@@ -722,7 +737,7 @@
     </section>
 
     <section class="content-section" aria-label="Digital marketing templates">
-      <h2>Download our Free Digital Marketing Templates</h2>
+      <h2>Téléchargez nos modèles gratuits de marketing digital</h2>
       <div class="templates-grid">
         <a href="/google-ads-report-template/" class="tmpl-card">
           <span class="tmpl-card-icon">&#x1F4CA;</span>
@@ -769,7 +784,7 @@
 
         <!-- AUTHOR -->
     <section class="content-section" aria-label="About the author">
-      <h2>Creator of ChatGPT Ads Preview Tool</h2>
+      <h2>Créateur de l'outil d'aperçu ChatGPT Ads</h2>
     </section>
     <div class="author-section">
       <a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">
@@ -792,7 +807,7 @@
 
     <!-- OUR SERVICES -->
     <section class="content-section" aria-label="Our performance marketing services">
-      <h2>Our Performance Marketing Services</h2>
+      <h2>Nos services de marketing à la performance</h2>
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
@@ -814,34 +829,34 @@
 
     <!-- FAQ -->
     <section class="content-section" aria-label="FAQ">
-      <h2>Frequently asked questions</h2>
+      <h2>Questions fréquemment posées</h2>
       <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What are the official ChatGPT Ads specs? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Quelles sont les spécifications officielles des ChatGPT Ads ? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">OpenAI has not published full technical specifications for ChatGPT Ads publicly. <strong>This tool uses specs based on publicly reported information</strong> and may be updated as more details become available.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Who can run ChatGPT Ads? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Qui peut diffuser des ChatGPT Ads ? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">ChatGPT Ads is currently in limited rollout. <strong>Access is being granted to select advertisers</strong> through OpenAI's early access programme. Check openai.com for the latest availability updates.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What makes a good ChatGPT sponsored placement? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Qu'est-ce qui fait un bon placement sponsorisé ChatGPT ? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Focus on <strong>relevance to the user's query</strong>. Unlike social ads, users in ChatGPT are actively seeking information - match your ad to their intent and lead with a clear, specific benefit.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I download my ChatGPT Ads preview as an image? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Puis-je télécharger mon aperçu ChatGPT Ads en tant qu'image ? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes.</strong> Use the "Download as PNG" button above the preview to save a screenshot of your sponsored placement. Useful for sharing with stakeholders.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How should I track ChatGPT Ads performance? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Comment dois-je suivre les performances des ChatGPT Ads ? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Use <strong>UTM parameters</strong> on your destination URL to track ChatGPT Ads traffic in Google Analytics 4. Set utm_source=chatgpt and utm_medium=cpc. Use our <a href="/campaign-utm-builder/">UTM Builder</a> to generate tagged URLs in seconds.</span>
           </div>
@@ -851,7 +866,7 @@
 
     <!-- RELATED TOOLS -->
     <section class="content-section" aria-label="Related tools">
-      <h2>More free tools</h2>
+      <h2>Plus d'outils gratuits</h2>
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">🔗</div>
