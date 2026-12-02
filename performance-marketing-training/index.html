@@ -127,6 +127,19 @@
     .summary-total-per { font-size: .78rem; opacity: .55; }
     .summary-sessions { font-size: .8rem; opacity: .55; margin-top: .3rem; }
     .summary-note { font-size: .75rem; opacity: .5; margin-top: .6rem; line-height: 1.5; }
+    /* Duration selector */
+    .duration-options { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 1.5rem; }
+    .duration-option { border: 2px solid var(--border); border-radius: 12px; padding: 1rem 1.1rem; cursor: pointer; transition: border-color .15s, background .15s; background: #fff; user-select: none; }
+    .duration-option.selected { border-color: var(--primary); background: rgba(8,191,173,.05); }
+    .duration-option input[type="radio"] { display: none; }
+    .duration-hours { font-size: 1.15rem; font-weight: 800; color: var(--dark); }
+    .duration-price { font-size: 1rem; font-weight: 700; color: var(--primary); margin-top: .15rem; }
+    .duration-desc { font-size: .78rem; color: var(--mid); margin-top: .2rem; }
+    .topic-counter { display: inline; font-size: .8rem; font-weight: 600; color: var(--mid); text-transform: none; letter-spacing: 0; }
+    .topic-counter .count-num { color: var(--primary); }
+    .service-check.maxed { opacity: .4; cursor: not-allowed; pointer-events: none; }
+    .ready-made-link { display: inline-block; margin-top: 1.1rem; font-size: .88rem; color: var(--primary); font-weight: 600; text-decoration: none; }
+    .ready-made-link:hover { text-decoration: underline; }
     .summary-cta { display: block; margin-top: 1.2rem; background: var(--primary); color: #fff; text-align: center; font-weight: 700; font-size: .95rem; padding: .75rem 1rem; border-radius: 8px; text-decoration: none; transition: background .2s; }
     .summary-cta:hover { background: var(--primary-dark); text-decoration: none; }
 
@@ -269,7 +282,6 @@
       </div>
       <div class="session-pills">
         <span class="session-pill">&#128337; 3 hours per session</span>
-        <span class="session-pill">&#128176; $400 USD per session</span>
         <span class="session-pill">&#127908; Presentation provided</span>
         <span class="session-pill">&#127909; Recording provided</span>
         <span class="session-pill">&#127760; Online or in-person</span>
@@ -279,103 +291,115 @@
     <!-- COURSE BUILDER -->
     <section class="content-section" id="course-builder" aria-label="Course builder">
       <h2>Build Your <span class="highlight">Training Programme</span></h2>
-      <p>Select the topics you need. Each session runs for 3 hours with a full slide deck and recording provided. Your total updates in real time.</p>
+      <p>Choose your session duration, then select up to 5 topics. All sessions include a full slide deck and recording. Or scroll down to book a ready-made single-topic session.</p>
 
       <div class="builder-wrap">
         <div class="builder-layout">
 
-          <!-- LEFT: Course selectors -->
+          <!-- LEFT: Duration + Topics -->
           <div>
             <div class="builder-group">
-              <div class="builder-group-label">Choose your topics</div>
+              <div class="builder-group-label">1 &middot; Choose your duration</div>
+              <div class="duration-options">
+                <label class="duration-option" id="dur-3h">
+                  <input type="radio" name="duration" value="400" data-hours="3" />
+                  <div class="duration-hours">3 hours</div>
+                  <div class="duration-price">$400</div>
+                  <div class="duration-desc">1 focused session &middot; up to 5 topics</div>
+                </label>
+                <label class="duration-option" id="dur-6h">
+                  <input type="radio" name="duration" value="800" data-hours="6" />
+                  <div class="duration-hours">6 hours</div>
+                  <div class="duration-price">$800</div>
+                  <div class="duration-desc">2 sessions &middot; up to 5 topics</div>
+                </label>
+              </div>
+            </div>
+
+            <div class="builder-group">
+              <div class="builder-group-label">2 &middot; Select topics &nbsp;<span class="topic-counter" id="topic-counter">(0 / 5 selected)</span></div>
 
               <label class="service-check">
-                <input type="checkbox" class="course-checkbox" data-name="Google Ads Campaign Optimisation" data-price="400" />
+                <input type="checkbox" class="course-checkbox" data-name="Google Ads Campaign Optimisation" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128269;</span>
                 <span class="svc-label">
                   <span class="svc-name">Google Ads Campaign Optimisation</span>
                   <span class="svc-desc">Search, Performance Max, bidding strategy &amp; conversion tracking</span>
                 </span>
-                <span class="svc-price">$400 USD</span>
               </label>
 
               <label class="service-check">
-                <input type="checkbox" class="course-checkbox" data-name="ChatGPT Ads Campaign Optimisation" data-price="400" />
+                <input type="checkbox" class="course-checkbox" data-name="ChatGPT Ads Campaign Optimisation" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#129302;</span>
                 <span class="svc-label">
                   <span class="svc-name">ChatGPT Ads Campaign Optimisation</span>
                   <span class="svc-desc">Sponsored search on ChatGPT, targeting, creatives &amp; measurement</span>
                 </span>
-                <span class="svc-price">$400 USD</span>
               </label>
 
               <label class="service-check">
-                <input type="checkbox" class="course-checkbox" data-name="Meta Ads Campaign Optimisation" data-price="400" />
+                <input type="checkbox" class="course-checkbox" data-name="Meta Ads Campaign Optimisation" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128081;</span>
                 <span class="svc-label">
                   <span class="svc-name">Meta Ads Campaign Optimisation</span>
                   <span class="svc-desc">Facebook &amp; Instagram Ads, Advantage+, audience strategy &amp; creative testing</span>
                 </span>
-                <span class="svc-price">$400 USD</span>
               </label>
 
               <label class="service-check">
-                <input type="checkbox" class="course-checkbox" data-name="LinkedIn Ads Campaign Optimisation" data-price="400" />
+                <input type="checkbox" class="course-checkbox" data-name="LinkedIn Ads Campaign Optimisation" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128188;</span>
                 <span class="svc-label">
                   <span class="svc-name">LinkedIn Ads Campaign Optimisation</span>
                   <span class="svc-desc">Sponsored Content, Lead Gen Forms, B2B targeting &amp; bidding</span>
                 </span>
-                <span class="svc-price">$400 USD</span>
               </label>
 
               <label class="service-check">
-                <input type="checkbox" class="course-checkbox" data-name="Google Analytics &amp; Tag Manager Crash Course" data-price="400" />
+                <input type="checkbox" class="course-checkbox" data-name="Google Analytics &amp; Tag Manager Crash Course" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128202;</span>
                 <span class="svc-label">
                   <span class="svc-name">Google Analytics &amp; Tag Manager Crash Course</span>
                   <span class="svc-desc">GA4 setup, event tracking, GTM implementation &amp; custom reports</span>
                 </span>
-                <span class="svc-price">$400 USD</span>
               </label>
 
               <label class="service-check">
-                <input type="checkbox" class="course-checkbox" data-name="SEO &amp; AEO Crash Course" data-price="400" />
+                <input type="checkbox" class="course-checkbox" data-name="SEO &amp; AEO Crash Course" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128270;</span>
                 <span class="svc-label">
                   <span class="svc-name">SEO &amp; AEO Crash Course</span>
                   <span class="svc-desc">Technical SEO, on-page, link building &amp; AI search optimisation</span>
                 </span>
-                <span class="svc-price">$400 USD</span>
               </label>
 
               <label class="service-check">
-                <input type="checkbox" class="course-checkbox" data-name="Data Storytelling &amp; Reporting" data-price="400" />
+                <input type="checkbox" class="course-checkbox" data-name="Data Storytelling &amp; Reporting" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128200;</span>
                 <span class="svc-label">
                   <span class="svc-name">Data Storytelling &amp; Reporting</span>
                   <span class="svc-desc">Build dashboards in Data Studio, present insights &amp; drive decisions</span>
                 </span>
-                <span class="svc-price">$400 USD</span>
               </label>
 
               <label class="service-check">
-                <input type="checkbox" class="course-checkbox" data-name="Vibe Coding: Launch Websites &amp; Web Tools with AI" data-price="400" />
+                <input type="checkbox" class="course-checkbox" data-name="Vibe Coding: Launch Websites &amp; Web Tools with AI" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#129302;</span>
                 <span class="svc-label">
                   <span class="svc-name">Vibe Coding: Launch Websites &amp; Web Tools with AI</span>
                   <span class="svc-desc">Build landing pages, tools &amp; mini-apps with AI, no coding required</span>
                 </span>
-                <span class="svc-price">$400 USD</span>
               </label>
+
+              <a href="#ready-made-courses" class="ready-made-link">Or book a ready-made single-topic session &#8595;</a>
             </div>
           </div>
 
@@ -384,18 +408,18 @@
             <div class="summary-card">
               <div class="summary-title">Your Programme</div>
               <div class="summary-lines" id="summary-lines">
-                <div class="summary-empty">Select topics on the left to build your programme.</div>
+                <div class="summary-empty">Choose a duration above, then select your topics.</div>
               </div>
               <hr class="summary-divider" />
               <div class="summary-total-row">
                 <div>
                   <div class="summary-total-label">Total</div>
-                  <div class="summary-total-per">3 hrs &middot; $400 per session</div>
+                  <div class="summary-total-per" id="summary-per">3 hrs &middot; $400 &nbsp;or&nbsp; 6 hrs &middot; $800</div>
                 </div>
                 <div class="summary-total-amount" id="summary-total">$0</div>
               </div>
               <div class="summary-sessions" id="summary-sessions"></div>
-              <div class="summary-note">Sessions can be scheduled across multiple days. Final scheduling on confirmation.</div>
+              <div class="summary-note">Can be scheduled across multiple days. All sessions include full slide deck &amp; recording.</div>
               <a href="https://wa.me/6594260742" target="_blank" rel="noopener" class="summary-cta" id="summary-cta">Contact us &#8594;</a>
               <div style="text-align:center;margin-top:.65rem;font-size:.82rem;color:rgba(255,255,255,.55);">or email <a href="mailto:hello@xyzlab.com" style="color:var(--secondary);">hello@xyzlab.com</a></div>
             </div>
@@ -443,8 +467,8 @@
     </section>
 
     <!-- COURSES DETAIL -->
-    <section class="content-section" aria-label="Course topics">
-      <h2>What You&#8217;ll Learn in <span class="highlight">Each Topic</span></h2>
+    <section class="content-section" id="ready-made-courses" aria-label="Course topics">
+      <h2>Ready-Made <span class="highlight">Courses</span></h2>
       <div class="courses-grid">
         <div class="course-overview-card">
           <div class="co-icon">&#128269;</div>
@@ -611,7 +635,7 @@
 
     <!-- TRAINER -->
     <section class="content-section" aria-label="About the trainer">
-      <h2>Your Trainer</h2>
+      <h2>Your Performance Marketing <span class="highlight">Instructor</span></h2>
       <p><strong>You will train directly with me at every session:</strong> I bring examples and demos from active client campaigns, not case studies from five years ago. I am the only trainer, so the depth and quality are consistent across every topic.</p>
     </section>
     <div class="author-section">
@@ -739,33 +763,58 @@
   <script src="/main.js"></script>
   <script>
     var checkboxes = document.querySelectorAll('.course-checkbox');
+    var durationRadios = document.querySelectorAll('input[name="duration"]');
+    var MAX_TOPICS = 5;
+
+    function getSelectedDuration() {
+      var sel = document.querySelector('input[name="duration"]:checked');
+      if (!sel) return null;
+      return { price: parseInt(sel.value, 10), hours: parseInt(sel.dataset.hours, 10) };
+    }
+
+    function updateTopicLock() {
+      var checked = Array.from(checkboxes).filter(function(cb) { return cb.checked; }).length;
+      var counter = document.getElementById('topic-counter');
+      if (counter) counter.innerHTML = '(' + checked + ' / ' + MAX_TOPICS + ' selected)';
+      checkboxes.forEach(function(cb) {
+        var label = cb.closest('.service-check');
+        if (!cb.checked && checked >= MAX_TOPICS) {
+          label.classList.add('maxed');
+        } else {
+          label.classList.remove('maxed');
+        }
+      });
+    }
 
     function updateSummary() {
+      var dur = getSelectedDuration();
       var lines = [];
-      var total = 0;
-
       checkboxes.forEach(function(cb) {
-        if (cb.checked) {
-          var price = parseInt(cb.dataset.price, 10);
-          total += price;
-          lines.push({ name: cb.dataset.name, price: price });
-        }
+        if (cb.checked) lines.push(cb.dataset.name);
       });
 
       var container = document.getElementById('summary-lines');
-      if (lines.length === 0) {
-        container.innerHTML = '<div class="summary-empty">Select topics on the left to build your programme.</div>';
+      if (!dur && lines.length === 0) {
+        container.innerHTML = '<div class="summary-empty">Choose a duration above, then select your topics.</div>';
+      } else if (!dur) {
+        container.innerHTML = '<div class="summary-empty">Choose a duration above to see your total.</div>';
+      } else if (lines.length === 0) {
+        container.innerHTML = '<div class="summary-empty">Select topics on the left.</div>';
       } else {
-        container.innerHTML = lines.map(function(l) {
-          return '<div class="summary-line"><span>' + l.name + '</span><span>$' + l.price.toLocaleString() + '</span></div>';
+        container.innerHTML = lines.map(function(name) {
+          return '<div class="summary-line"><span>' + name + '</span></div>';
         }).join('');
       }
 
-      document.getElementById('summary-total').textContent = '$' + total.toLocaleString();
+      var total = dur ? dur.price : 0;
+      document.getElementById('summary-total').textContent = dur ? '$' + total.toLocaleString() : '$0';
+
+      var perEl = document.getElementById('summary-per');
+      if (perEl) perEl.textContent = dur ? dur.hours + ' hrs · $' + total.toLocaleString() + ' total' : '3 hrs · $400  or  6 hrs · $800';
 
       var sessionsEl = document.getElementById('summary-sessions');
-      if (lines.length > 0) {
-        sessionsEl.textContent = lines.length + ' session' + (lines.length > 1 ? 's' : '') + ' · ' + (lines.length * 3) + ' hours total';
+      if (dur && lines.length > 0) {
+        sessionsEl.textContent = lines.length + ' topic' + (lines.length > 1 ? 's' : '') + ' · ' + dur.hours + ' hours';
       } else {
         sessionsEl.textContent = '';
       }
@@ -774,6 +823,15 @@
     checkboxes.forEach(function(cb) {
       cb.addEventListener('change', function() {
         this.closest('.service-check').classList.toggle('selected', this.checked);
+        updateTopicLock();
+        updateSummary();
+      });
+    });
+
+    durationRadios.forEach(function(r) {
+      r.addEventListener('change', function() {
+        document.querySelectorAll('.duration-option').forEach(function(o) { o.classList.remove('selected'); });
+        this.closest('.duration-option').classList.add('selected');
         updateSummary();
       });
     });
