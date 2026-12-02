@@ -174,8 +174,10 @@
     .faq-item.open .faq-q { color: var(--primary); }
     .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; display: none; padding: 0 1.2rem 1.05rem; }
     .faq-item.open .faq-a { display: block; }
-    .faq-toggle { font-size: 1.3rem; color: var(--mid); font-weight: 300; flex-shrink: 0; margin-top: -.05rem; transition: transform .2s, color .2s; }
-    .faq-item.open .faq-toggle { transform: rotate(45deg); color: var(--primary); }
+    .faq-toggle { width: 24px; height: 24px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background .15s; }
+    .faq-toggle svg { width: 11px; height: 11px; stroke: #fff; stroke-width: 2.5; transition: transform .2s; fill: none; }
+    .faq-item.open .faq-toggle { background: var(--primary-dark); transform: none; }
+    .faq-item.open .faq-toggle svg { transform: rotate(180deg); }
 
     /* ── AUTHOR ── */
     .author-section { display: flex; gap: 1.25rem; align-items: flex-start; margin-top: .5rem; }
@@ -611,49 +613,49 @@
       <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What is AEO and how is it different from SEO? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What is AEO and how is it different from SEO? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>SEO (Search Engine Optimisation)</strong> focuses on ranking in traditional search results on Google and Bing. <strong>AEO (Answer Engine Optimisation)</strong> focuses on getting your brand cited and surfaced by AI tools like ChatGPT, Perplexity and Google AI Overviews when users ask questions. The two disciplines overlap heavily in content quality and technical foundation, but AEO requires additional work on structured content, entity building and answer-formatted writing that LLMs prefer.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How long does SEO take to show results? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How long does SEO take to show results? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Most clients see measurable improvements in <strong>3 to 6 months</strong>, depending on the site's current authority, the competitive landscape and how quickly technical changes can be implemented. Quick wins (fixing crawlability issues, optimising high-impression pages) often show up in 4 to 8 weeks. Sustainable ranking growth for competitive terms typically takes 6 to 12 months. We set realistic timelines at the outset and report progress monthly.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Do you create content, or do I need to provide it? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Do you create content, or do I need to provide it? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Both options work. We provide <strong>detailed content briefs</strong> for every piece, covering target keywords, structure, word count, internal links and E-E-A-T signals. Your team can write from those briefs, or we can produce the content directly (Content Creation add-on). For AEO specifically, we write and optimise FAQ sections, answer-formatted pages and structured content your team may not have time for.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How do you optimise for ChatGPT, Perplexity and other AI tools? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How do you optimise for ChatGPT, Perplexity and other AI tools? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">AEO optimisation involves several overlapping strategies: <strong>structured content</strong> that directly answers common questions, <strong>entity building</strong> (ensuring your brand and product are well-defined across the web), <strong>knowledge graph signals</strong> via schema markup, earning <strong>high-authority citations</strong> that LLMs are trained on, and <strong>E-E-A-T signals</strong> that signal trustworthiness to AI ranking systems. We track AI search visibility monthly using our own AI Traffic Tracking template and third-party tools.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Will I keep access to my Google Search Console and Analytics accounts? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Will I keep access to my Google Search Console and Analytics accounts? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes, always.</strong> We work inside your existing Search Console, Analytics, and any SEO tools you use as managers, never as sole owners. All your data, rankings history and backlinks remain yours if we ever part ways. We will never create accounts on your behalf that we then hold.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What does the monthly reporting cover? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What does the monthly reporting cover? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Every client receives a <strong>monthly report in Data Studio</strong> covering organic sessions, keyword rankings (top movers and losers), backlink changes, Core Web Vitals, conversions from organic and, for AEO clients, AI search visibility metrics. Reports are shared ahead of the monthly strategy call so we focus the conversation on decisions and next steps.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Do you require a minimum contract length? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Do you require a minimum contract length? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">No. All engagements are <strong>month-to-month</strong> with 30 days notice to cancel. That said, SEO is a compounding discipline and typically needs 90 to 180 days to exit the early phase and generate reliable data, so we recommend committing to at least that window for meaningful results.</span>
           </div>

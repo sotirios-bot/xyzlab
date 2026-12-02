@@ -375,28 +375,17 @@
     }
 
     /* ── FAQ ── */
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-      margin-top: 1.1rem;
-    }
-    .faq-item {
-      border-bottom: 1px solid var(--border);
-      padding: 1.1rem 0;
-    }
-    .faq-item:last-child { border-bottom: none; }
-    .faq-q {
-      font-size: .97rem;
-      font-weight: 700;
-      color: var(--dark);
-      margin-bottom: .5rem;
-    }
-    .faq-a {
-      font-size: .92rem;
-      color: var(--mid);
-      line-height: 1.65;
-    }
+    .faq-list { display: flex; flex-direction: column; gap: .5rem; margin-top: 1.1rem; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color .15s; }
+    .faq-item:hover { border-color: #c7d3e0; }
+    .faq-item.open { border-color: var(--primary); }
+    .faq-q { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: 0; cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.1rem; gap: .75rem; }
+    .faq-toggle { width: 24px; height: 24px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background .15s; }
+    .faq-toggle svg { width: 11px; height: 11px; stroke: #fff; stroke-width: 2.5; transition: transform .2s; fill: none; }
+    .faq-item.open .faq-toggle { background: var(--primary-dark); }
+    .faq-item.open .faq-toggle svg { transform: rotate(180deg); }
+    .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; display: none; padding: 0 1.1rem 1rem; }
+    .faq-item.open .faq-a { display: block; }
 
     /* ── BOTTOM CTA ── */
     .bottom-cta {
@@ -444,12 +433,7 @@
     .tmpl-card-icon { font-size: 1.5rem; display: block; margin-bottom: .4rem; }
     .tmpl-card h3 { font-size: .9rem; font-weight: 700; color: var(--dark); margin-bottom: .3rem; }
     .tmpl-card p { font-size: .8rem; color: var(--mid); line-height: 1.5; margin: 0; }
-    /* ---- FAQ ACCORDION ---- */
-    .faq-a { display: none; padding-top: .5rem; }
-    .faq-item.open .faq-a { display: block; }
-    .faq-q { cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; margin-bottom: 0; }
-    .faq-toggle { font-size: 1.3rem; color: var(--primary); font-weight: 300; flex-shrink: 0; margin-left: .5rem; transition: transform .2s; }
-    .faq-item.open .faq-toggle { transform: rotate(45deg); }
+
     /* ---- PNG DOWNLOAD BTN ---- */
     .png-download-btn { display: flex; align-items: center; gap: .5rem; background: var(--primary); color: #fff; border: none; border-radius: 7px; padding: .5rem 1rem; font-size: .85rem; font-weight: 600; font-family: inherit; cursor: pointer; margin-top: .75rem; transition: background .2s; }
     .png-download-btn:hover { background: var(--primary-dark); }
@@ -656,36 +640,59 @@
       </div>
     </div>
 
+
+    <!-- OUR SERVICES -->
+    <section class="content-section" aria-label="Our services">
+      <h2>Our Services</h2>
+      <div class="services-links-grid">
+        <a href="/ppc-campaign-management/" class="service-link-card">
+          <div class="slc-icon">&#127919;</div>
+          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
+          <div class="slc-desc">Full-service PPC campaign management</div>
+        </a>
+        <a href="/seo-aeo-management/" class="service-link-card">
+          <div class="slc-icon">&#128269;</div>
+          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
+          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+        </a>
+        <a href="/performance-marketing-training/" class="service-link-card">
+          <div class="slc-icon">&#127891;</div>
+          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
+          <div class="slc-desc">Live training sessions for teams and marketers</div>
+        </a>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section class="content-section" aria-label="FAQ">
       <h2>Frequently asked questions</h2>
       <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Is this QR code generator really free? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Is this QR code generator really free? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes - completely free.</strong> No sign-up, no watermark, no limit on how many you generate.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What URL formats work? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What URL formats work? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Any URL works</strong> - including https://, http://, and deep links. For best results, use a full URL starting with https://. You can also encode plain text, phone numbers or email addresses.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What file format is the download? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What file format is the download? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>PNG</strong> - a lossless image format that works for digital use and print. For high-resolution print materials, use the Large size (400px) and export at high DPI in your design tool.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I use QR codes for UTM-tagged URLs? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I use QR codes for UTM-tagged URLs? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes - this is a best practice.</strong> Generate a UTM-tagged URL with our <a href="/campaign-utm-builder/">Campaign UTM Builder</a>, then paste it into the QR generator. You'll be able to track scans in Google Analytics 4 as a distinct source/medium.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How do I make my QR code more scannable? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How do I make my QR code more scannable? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Keep the destination URL as short as possible to reduce code density. Use <strong>high contrast</strong> (dark on light). Ensure adequate quiet zone (white space) around the code. Avoid printing below 2.5 × 2.5cm.</span>
           </div>
@@ -696,13 +703,7 @@
   </div><!-- /page-wrap -->
 
   <!-- BOTTOM CTA -->
-  <section class="bottom-cta">
-    <div class="page-wrap">
-      <h2>More free tools</h2>
-      <p>Check the full XYZ Lab toolkit.</p>
-      <a href="/campaign-utm-builder/" class="cta-btn">View all tools →</a>
-    </div>
-  </section>
+
 
   <!-- FOOTER -->
   <footer class="footer">

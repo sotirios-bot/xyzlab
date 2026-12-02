@@ -70,7 +70,7 @@
     "mainEntity": [
       {"@type": "Question", "name": "What's the primary text character limit on Meta Ads?", "acceptedAnswer": {"@type": "Answer", "text": "125 characters are shown before See more on most placements. You can write more, but only the first 125 show without a click."}},
       {"@type": "Question", "name": "Do all placements show the headline?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. Facebook Feed and Instagram Feed show the headline below the image. Stories show only the CTA button overlay. Always check each placement."}},
-      {"@type": "Question", "name": "What image size should I use?", "acceptedAnswer": {"@type": "Answer", "text": "1200 x 628 pixels (1.91:1) for Facebook Feed and 1080 x 1080 (1:1) for Instagram Feed. Stories use 1080 x 1920 (9:16). Using a square image (1:1) works across most placements."}},
+      {"@type": "Question", "name": "What image size should I use?", "acceptedAnswer": {"@type": "Answer", "text": "1440 x 1800 pixels (4:5) for Facebook Feed and Right hand side. Stories and Reels use 1080 x 1920 (9:16). For Feed ads, portrait format (4:5) now outperforms landscape on most placements."}},
       {"@type": "Question", "name": "Can I download my Meta Ads preview as an image?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use the Download as PNG button above the preview to save a screenshot of the active placement. Switch tabs to capture Facebook Feed, Instagram Feed or Stories."}},
       {"@type": "Question", "name": "How often should I refresh Meta Ads creative?", "acceptedAnswer": {"@type": "Answer", "text": "Most campaigns show creative fatigue after 2-4 weeks, signalled by rising CPM and falling CTR. Refresh your creative before frequency reaches 3+ on cold audiences."}}
     ]
@@ -169,7 +169,7 @@
       color: #65676b;
       font-weight: 500;
       margin-top: .3rem;
-      aspect-ratio: 1.91/1;
+      aspect-ratio: 4/5;
     }
 
     /* ── PREVIEW PANEL ── */
@@ -210,7 +210,7 @@
     .fb-page-name { font-size: 13px; font-weight: 700; color: #050505; line-height: 1.2; }
     .fb-sponsored { font-size: 12px; color: #65676b; display: flex; align-items: center; gap: 4px; }
     .fb-primary-text { padding: 0 16px 10px; font-size: 14px; color: #050505; line-height: 1.5; }
-    .fb-image { background: #e4e6eb; aspect-ratio: 1.91/1; display: flex; align-items: center; justify-content: center; font-size: .78rem; color: #65676b; }
+    .fb-image { background: #e4e6eb; aspect-ratio: 4/5; display: flex; align-items: center; justify-content: center; font-size: .78rem; color: #65676b; }
     .fb-card-footer { padding: 10px 16px; border-top: 1px solid #e4e6eb; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .fb-footer-left { flex: 1; min-width: 0; }
     .fb-domain { font-size: 11px; color: #65676b; text-transform: uppercase; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -329,6 +329,13 @@
     .img-upload-label { display: flex; align-items: center; justify-content: center; gap: .5rem; border: 2px dashed var(--border); border-radius: 8px; padding: .75rem 1rem; cursor: pointer; font-size: .85rem; color: var(--mid); transition: border-color .15s, color .15s; margin-top: .3rem; }
     .img-upload-label:hover { border-color: var(--primary); color: var(--primary); }
     .img-upload-input { display: none; }
+
+    .services-links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.1rem; }
+    .service-link-card { background: var(--light); border: 1.5px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; text-decoration: none; display: block; transition: border-color .2s; }
+    .service-link-card:hover { border-color: var(--primary); text-decoration: none; }
+    .slc-icon { font-size: 1.5rem; margin-bottom: .4rem; }
+    .slc-name { font-size: .92rem; color: var(--dark); margin-bottom: .25rem; }
+    .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -490,7 +497,7 @@
                 </div>
               </div>
               <div class="fb-primary-text" id="fb-primary-text"><span class="placeholder-text">Your primary text will appear here…</span></div>
-              <div class="fb-image" id="fb-img">1200 × 628</div>
+              <div class="fb-image" id="fb-img">1440 × 1800</div>
               <div class="fb-card-footer">
                 <div class="fb-footer-left">
                   <div class="fb-domain">xyzlab.com</div>
@@ -502,37 +509,31 @@
             </div>
           </div>
 
-          <!-- IG FEED -->
+          <!-- STORIES / REELS -->
           <div class="placement-mock" id="mock-ig-feed">
-            <div class="ig-card">
-              <div class="ig-card-header">
-                <div class="ig-avatar"></div>
-                <div class="ig-username" id="ig-username"><span class="placeholder-text">yourbrand</span></div>
-                <div class="ig-sponsored">Sponsored</div>
-              </div>
-              <div class="ig-image" id="ig-img">1080 × 1080</div>
-              <div class="ig-cta-bar">
-                <button class="ig-cta-full" id="ig-cta">Learn More</button>
-              </div>
-              <div class="ig-caption">
-                <div class="ig-caption-headline" id="ig-headline"><span class="placeholder-text">Your headline</span></div>
-                <div class="ig-caption-text" id="ig-primary-text"><span class="placeholder-text">Your primary text will appear here… <span class="ig-more">more</span></span></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- FB STORY -->
-          <div class="placement-mock" id="mock-fb-story">
-            <div class="story-card" id="story-card">
+            <div class="story-card" id="ig-story-card">
               <div class="story-top">
-                <div class="story-avatar"></div>
+                <div class="ig-story-avatar"></div>
                 <div class="story-label">
-                  <div class="story-brand" id="story-brand">Your Brand</div>
+                  <div class="story-brand" id="ig-username"><span class="placeholder-text">yourbrand</span></div>
                   <div class="story-spons">Sponsored</div>
                 </div>
               </div>
-              <div></div>
-              <button class="story-cta" id="story-cta">Learn More</button>
+              <div class="story-dim-label">1080 × 1920</div>
+              <button class="story-cta" id="ig-cta">Learn More</button>
+            </div>
+          </div>
+
+          <!-- RIGHT HAND SIDE -->
+          <div class="placement-mock" id="mock-fb-story">
+            <div class="rhs-card">
+              <div class="rhs-image" id="rhs-img">1440 × 1800</div>
+              <div class="rhs-content">
+                <div class="rhs-brand" id="rhs-brand"><span class="placeholder-text">Your Brand</span></div>
+                <div class="rhs-headline" id="rhs-headline"><span class="placeholder-text">Your headline</span></div>
+                <div class="rhs-desc" id="rhs-primary-text"><span class="placeholder-text">Primary text…</span></div>
+                <button class="rhs-cta-btn" id="rhs-cta">Learn More</button>
+              </div>
             </div>
           </div>
 
@@ -643,6 +644,29 @@
       </div>
     </div>
 
+
+    <!-- OUR SERVICES -->
+    <section class="content-section" aria-label="Our services">
+      <h2>Our Services</h2>
+      <div class="services-links-grid">
+        <a href="/ppc-campaign-management/" class="service-link-card">
+          <div class="slc-icon">&#127919;</div>
+          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
+          <div class="slc-desc">Full-service PPC campaign management</div>
+        </a>
+        <a href="/seo-aeo-management/" class="service-link-card">
+          <div class="slc-icon">&#128269;</div>
+          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
+          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+        </a>
+        <a href="/performance-marketing-training/" class="service-link-card">
+          <div class="slc-icon">&#127891;</div>
+          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
+          <div class="slc-desc">Live training sessions for teams and marketers</div>
+        </a>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section class="content-section" aria-label="FAQ">
       <h2>Frequently asked questions</h2>
@@ -662,7 +686,7 @@
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
           <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What image size should I use? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text"><strong>1200 × 628 pixels (1.91:1) for Facebook Feed</strong> and 1080 × 1080 (1:1) for Instagram Feed. Stories use 1080 × 1920 (9:16). Using a square image (1:1) works across most placements.</span>
+            <span itemprop="text"><strong>1440 × 1800 pixels (4:5) for Facebook Feed and Right hand side.</strong> Stories and Reels use 1080 × 1920 (9:16). For Feed ads, portrait format (4:5) now outperforms landscape on most placements.</span>
           </div>
         </div>
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
@@ -682,14 +706,7 @@
 
   </div><!-- /page-wrap -->
 
-  <!-- BOTTOM CTA -->
-  <section class="bottom-cta">
-    <div class="page-wrap">
-      <h2>More free tools</h2>
-      <p>Check the full XYZ Lab toolkit.</p>
-      <a href="/campaign-utm-builder/" class="btn-cta">View all tools →</a>
-    </div>
-  </section>
+
 
   <!-- FOOTER -->
   <footer class="footer">
@@ -817,7 +834,7 @@
       setText('fb-description', desc, 'Description');
       document.getElementById('fb-cta').textContent = cta;
 
-      // IG Feed
+      // Stories / Reels
       const igUser = document.getElementById('ig-username');
       if (brand) {
         igUser.textContent = brand.toLowerCase().replace(/\s+/g,'_');
@@ -825,20 +842,19 @@
       } else {
         igUser.innerHTML = '<span class="placeholder-text">yourbrand</span>';
       }
-      const igPrimary = document.getElementById('ig-primary-text');
-      if (primary) {
-        const shown = primary.slice(0, 90);
-        const rest  = primary.length > 90 ? '… <span class="ig-more">more</span>' : '';
-        igPrimary.innerHTML = shown + rest;
-      } else {
-        igPrimary.innerHTML = '<span class="placeholder-text">Your primary text will appear here… <span class="ig-more">more</span></span>';
-      }
-      setText('ig-headline', hl, 'Your headline');
       document.getElementById('ig-cta').textContent = cta;
 
-      // Story
-      setText('story-brand', brand, 'Your Brand');
-      document.getElementById('story-cta').textContent = cta;
+      // Right hand side
+      setText('rhs-brand', brand, 'Your Brand');
+      setText('rhs-headline', hl, 'Your headline');
+      const rhsPrimary = document.getElementById('rhs-primary-text');
+      if (primary) {
+        rhsPrimary.textContent = primary.slice(0, 90) + (primary.length > 90 ? '…' : '');
+        rhsPrimary.classList.remove('placeholder-text');
+      } else {
+        rhsPrimary.innerHTML = '<span class="placeholder-text">Primary text…</span>';
+      }
+      document.getElementById('rhs-cta').textContent = cta;
     }
 
     ['brand-name','primary-text','headline','description'].forEach(function(id) {
@@ -854,7 +870,7 @@
       var reader = new FileReader();
       reader.onload = function(ev) {
         var url = ev.target.result;
-        ['fb-img', 'ig-img'].forEach(function(id) {
+        ['fb-img', 'rhs-img'].forEach(function(id) {
           var el = document.getElementById(id);
           if (!el) return;
           el.style.backgroundImage = 'url(' + url + ')';
@@ -862,11 +878,11 @@
           el.style.backgroundPosition = 'center';
           el.textContent = '';
         });
-        var story = document.getElementById('story-card');
-        if (story) {
-          story.style.backgroundImage = 'url(' + url + ')';
-          story.style.backgroundSize = 'cover';
-          story.style.backgroundPosition = 'center';
+        var igStory = document.getElementById('ig-story-card');
+        if (igStory) {
+          igStory.style.backgroundImage = 'url(' + url + ')';
+          igStory.style.backgroundSize = 'cover';
+          igStory.style.backgroundPosition = 'center';
         }
       };
       reader.readAsDataURL(file);

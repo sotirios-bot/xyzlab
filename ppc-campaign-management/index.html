@@ -280,8 +280,10 @@
     .faq-item.open .faq-q { color: var(--primary); }
     .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; display: none; padding: 0 1.2rem 1.05rem; }
     .faq-item.open .faq-a { display: block; }
-    .faq-toggle { font-size: 1.3rem; color: var(--mid); font-weight: 300; flex-shrink: 0; margin-top: -.05rem; transition: transform .2s, color .2s; }
-    .faq-item.open .faq-toggle { transform: rotate(45deg); color: var(--primary); }
+    .faq-toggle { width: 24px; height: 24px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background .15s; }
+    .faq-toggle svg { width: 11px; height: 11px; stroke: #fff; stroke-width: 2.5; transition: transform .2s; fill: none; }
+    .faq-item.open .faq-toggle { background: var(--primary-dark); transform: none; }
+    .faq-item.open .faq-toggle svg { transform: rotate(180deg); }
 
     /* ── BOTTOM CTA ── */
     .bottom-cta { background: var(--dark); color: #fff; padding: 4rem 1.25rem; text-align: center; }
@@ -752,49 +754,49 @@
       <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Do you require a minimum contract length? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Do you require a minimum contract length? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">No. All engagements are <strong>month-to-month</strong> with 30 days&#8217; notice to cancel. We prefer to earn your business through results rather than lock-in clauses. That said, PPC campaigns typically need 60–90 days to exit the learning phase and generate reliable data, so we recommend committing to at least that window for the best outcome.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What ad budget do I need to get started? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What ad budget do I need to get started? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">We recommend a <strong>minimum monthly ad spend of $1,500 per channel</strong> to generate statistically meaningful data for optimisation. Smaller budgets are possible but will slow the learning process. Ad spend is billed directly by the platform (Google, Meta, etc.) , it is separate from the management fee.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How long does onboarding take? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How long does onboarding take? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">For existing accounts, we typically complete the audit and restructure within <strong>5–7 business days</strong>. New account builds (including tracking setup) take 7–10 business days before campaigns go live. We share a detailed onboarding checklist after the initial call so you know exactly what to expect.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Will I keep access to my own ad accounts? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Will I keep access to my own ad accounts? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes, always.</strong> We work inside your existing ad accounts as managers , we never create accounts on your behalf and then hold them. You retain full ownership and admin access at all times. If we ever part ways, all your campaign history, audiences and assets stay with you.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How do you report on campaign performance? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">How do you report on campaign performance? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Every client receives a <strong>monthly performance report</strong> in Data Studio, covering spend, impressions, clicks, CTR, conversions, conversion rate, CPA and ROAS broken down by channel and campaign. Reports are shared before the monthly strategy call so we can focus the conversation on decisions, not data review.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Do you also create ad creatives and copy? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Do you also create ad creatives and copy? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Yes. <strong>Ad copy is included</strong> for all channels , headlines, descriptions and call-to-actions written and tested on an ongoing basis. For video-heavy platforms like TikTok and Meta, we provide detailed creative briefs and scripts. Final video production can be handled by your team or through our network of creative partners.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What is the difference between a management fee and ad spend? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What is the difference between a management fee and ad spend? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">The <strong>management fee</strong> covers strategy, campaign setup, daily optimisation, reporting and calls , the work we do to make your ad spend as effective as possible. <strong>Ad spend</strong> is the budget that goes directly to Google, Meta, LinkedIn etc. and is billed by those platforms on your credit card. The two are entirely separate.</span>
           </div>

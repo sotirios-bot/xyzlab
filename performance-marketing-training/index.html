@@ -176,15 +176,17 @@
     .why-card p { font-size: .83rem; color: var(--mid); line-height: 1.6; margin: 0; }
 
     /* ── FAQ ── */
-    .faq-list { display: flex; flex-direction: column; gap: .55rem; margin-top: 1.1rem; }
-    .faq-item { border: 1.5px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color .15s; }
-    .faq-item.open { border-color: rgba(8,191,173,.4); }
-    .faq-q { font-size: .97rem; font-weight: 700; color: var(--dark); padding: 1.05rem 1.2rem; cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: flex-start; gap: .75rem; }
-    .faq-item.open .faq-q { color: var(--primary); }
-    .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; display: none; padding: 0 1.2rem 1.05rem; }
+    .faq-list { display: flex; flex-direction: column; gap: .5rem; margin-top: 1.1rem; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color .15s; }
+    .faq-item:hover { border-color: #c7d3e0; }
+    .faq-item.open { border-color: var(--primary); }
+    .faq-q { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: 0; cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.1rem; gap: .75rem; }
+    .faq-toggle { width: 24px; height: 24px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background .15s; }
+    .faq-toggle svg { width: 11px; height: 11px; stroke: #fff; stroke-width: 2.5; transition: transform .2s; fill: none; }
+    .faq-item.open .faq-toggle { background: var(--primary-dark); }
+    .faq-item.open .faq-toggle svg { transform: rotate(180deg); }
+    .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; display: none; padding: 0 1.1rem 1rem; }
     .faq-item.open .faq-a { display: block; }
-    .faq-toggle { font-size: 1.3rem; color: var(--mid); font-weight: 300; flex-shrink: 0; margin-top: -.05rem; transition: transform .2s, color .2s; }
-    .faq-item.open .faq-toggle { transform: rotate(45deg); color: var(--primary); }
 
     /* ── AUTHOR ── */
     .author-section { display: flex; gap: 1.25rem; align-items: flex-start; margin-top: .5rem; }
@@ -291,7 +293,7 @@
     <!-- COURSE BUILDER -->
     <section class="content-section" id="course-builder" aria-label="Course builder">
       <h2>Build Your <span class="highlight">Training Programme</span></h2>
-      <p>Choose your session duration, then select up to 5 topics. All sessions include a full slide deck and recording. Or scroll down to book a ready-made single-topic session.</p>
+      <p>Choose your session duration, then select your topics. All sessions include a full slide deck and recording. Or scroll down to book a ready-made single-topic session.</p>
 
       <div class="builder-wrap">
         <div class="builder-layout">
@@ -305,19 +307,19 @@
                   <input type="radio" name="duration" value="400" data-hours="3" />
                   <div class="duration-hours">3 hours</div>
                   <div class="duration-price">$400</div>
-                  <div class="duration-desc">1 focused session &middot; up to 5 topics</div>
+                  <div class="duration-desc">1 focused session &middot; 1 topic</div>
                 </label>
                 <label class="duration-option" id="dur-6h">
                   <input type="radio" name="duration" value="800" data-hours="6" />
                   <div class="duration-hours">6 hours</div>
                   <div class="duration-price">$800</div>
-                  <div class="duration-desc">2 sessions &middot; up to 5 topics</div>
+                  <div class="duration-desc">2 sessions &middot; up to 3 topics</div>
                 </label>
               </div>
             </div>
 
             <div class="builder-group">
-              <div class="builder-group-label">2 &middot; Select topics &nbsp;<span class="topic-counter" id="topic-counter">(0 / 5 selected)</span></div>
+              <div class="builder-group-label">2 &middot; Select topics &nbsp;<span class="topic-counter" id="topic-counter">(select a duration first)</span></div>
 
               <label class="service-check">
                 <input type="checkbox" class="course-checkbox" data-name="Google Ads Campaign Optimisation" />
@@ -660,42 +662,42 @@
       <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can we train a whole team in one session? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can we train a whole team in one session? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes.</strong> Sessions are priced per session, not per attendee. You can bring your entire marketing team, your agency team, or join solo. There is no additional charge per person. For larger groups (10+) we recommend splitting across two sessions to allow more interactive Q&amp;A time.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Are sessions online or can we do in-person? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Are sessions online or can we do in-person? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Both. <strong>Online sessions</strong> run via Zoom or Microsoft Teams and work for any location globally. <strong>In-person sessions</strong> are available in Singapore. Travel costs apply for in-person sessions outside Singapore. All sessions, online or in-person, include the full recording and slide deck.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I request a custom topic not on the list? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can I request a custom topic not on the list? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes.</strong> If you need training on a topic not listed, reach out via WhatsApp or email. Custom topics are assessed on a case-by-case basis. If your topic falls within performance marketing, analytics or AI marketing, there is a good chance we can build a custom session around your specific needs and tools.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can we split multiple sessions across different days? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Can we split multiple sessions across different days? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text"><strong>Yes, and we recommend it.</strong> Back-to-back training days rarely result in good retention. We typically suggest spacing sessions one or two weeks apart so your team has time to apply what they learned before the next topic. You set the pace and schedule.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What level is the training pitched at? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What level is the training pitched at? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Training is tailored to your team during the pre-session brief. <strong>Crash courses</strong> (Google Analytics, SEO &amp; AEO, Vibe Coding) are pitched at intermediate beginners with some tool familiarity. <strong>Campaign optimisation sessions</strong> are pitched at practitioners who are already running campaigns and want to improve results. We adjust depth and examples based on your brief.</span>
           </div>
         </div>
 
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Is there a discount for booking multiple sessions? <span class="faq-toggle">+</span></div>
+          <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">Is there a discount for booking multiple sessions? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
             <span itemprop="text">Pricing for 4 or more sessions is available on request. Reach out via WhatsApp or email with the topics you are considering and your team size, and we will put together a programme proposal.</span>
           </div>
@@ -764,7 +766,12 @@
   <script>
     var checkboxes = document.querySelectorAll('.course-checkbox');
     var durationRadios = document.querySelectorAll('input[name="duration"]');
-    var MAX_TOPICS = 5;
+
+    function getMaxTopics() {
+      var sel = document.querySelector('input[name="duration"]:checked');
+      if (!sel) return 0;
+      return parseInt(sel.dataset.hours, 10) === 3 ? 1 : 3;
+    }
 
     function getSelectedDuration() {
       var sel = document.querySelector('input[name="duration"]:checked');
@@ -773,12 +780,19 @@
     }
 
     function updateTopicLock() {
+      var maxTopics = getMaxTopics();
       var checked = Array.from(checkboxes).filter(function(cb) { return cb.checked; }).length;
       var counter = document.getElementById('topic-counter');
-      if (counter) counter.innerHTML = '(' + checked + ' / ' + MAX_TOPICS + ' selected)';
+      if (counter) {
+        if (maxTopics === 0) {
+          counter.innerHTML = '(select a duration first)';
+        } else {
+          counter.innerHTML = '(' + checked + ' / ' + maxTopics + ' selected)';
+        }
+      }
       checkboxes.forEach(function(cb) {
         var label = cb.closest('.service-check');
-        if (!cb.checked && checked >= MAX_TOPICS) {
+        if (maxTopics === 0 || (!cb.checked && checked >= maxTopics)) {
           label.classList.add('maxed');
         } else {
           label.classList.remove('maxed');
@@ -832,10 +846,20 @@
       r.addEventListener('change', function() {
         document.querySelectorAll('.duration-option').forEach(function(o) { o.classList.remove('selected'); });
         this.closest('.duration-option').classList.add('selected');
+        var maxTopics = parseInt(this.dataset.hours, 10) === 3 ? 1 : 3;
+        var checkedBoxes = Array.from(checkboxes).filter(function(cb) { return cb.checked; });
+        if (checkedBoxes.length > maxTopics) {
+          checkedBoxes.slice(maxTopics).forEach(function(cb) {
+            cb.checked = false;
+            cb.closest('.service-check').classList.remove('selected');
+          });
+        }
+        updateTopicLock();
         updateSummary();
       });
     });
 
+    updateTopicLock();
     var yearEl = document.getElementById('year');
     if (yearEl) yearEl.textContent = new Date().getFullYear();
   </script>

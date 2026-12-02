@@ -505,6 +505,13 @@
     .img-upload-label { display: flex; align-items: center; justify-content: center; gap: .5rem; border: 2px dashed var(--border); border-radius: 8px; padding: .75rem 1rem; cursor: pointer; font-size: .85rem; color: var(--mid); transition: border-color .15s, color .15s; }
     .img-upload-label:hover { border-color: var(--primary); color: var(--primary); }
     .img-upload-input { display: none; }
+
+    .services-links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.1rem; }
+    .service-link-card { background: var(--light); border: 1.5px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; text-decoration: none; display: block; transition: border-color .2s; }
+    .service-link-card:hover { border-color: var(--primary); text-decoration: none; }
+    .slc-icon { font-size: 1.5rem; margin-bottom: .4rem; }
+    .slc-name { font-size: .92rem; color: var(--dark); margin-bottom: .25rem; }
+    .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -775,6 +782,29 @@
       </div>
     </div>
 
+
+    <!-- OUR SERVICES -->
+    <section class="content-section" aria-label="Our services">
+      <h2>Our Services</h2>
+      <div class="services-links-grid">
+        <a href="/ppc-campaign-management/" class="service-link-card">
+          <div class="slc-icon">&#127919;</div>
+          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
+          <div class="slc-desc">Full-service PPC campaign management</div>
+        </a>
+        <a href="/seo-aeo-management/" class="service-link-card">
+          <div class="slc-icon">&#128269;</div>
+          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
+          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+        </a>
+        <a href="/performance-marketing-training/" class="service-link-card">
+          <div class="slc-icon">&#127891;</div>
+          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
+          <div class="slc-desc">Live training sessions for teams and marketers</div>
+        </a>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section class="content-section" aria-label="FAQ">
       <h2>Frequently asked questions</h2>
@@ -831,14 +861,7 @@
 
   </div><!-- /page-wrap -->
 
-  <!-- BOTTOM CTA -->
-  <section class="bottom-cta">
-    <div class="page-wrap">
-      <h2>More free tools</h2>
-      <p>Check the full XYZ Lab toolkit.</p>
-      <a href="/campaign-utm-builder/" class="cta-btn">View all tools →</a>
-    </div>
-  </section>
+
 
   <!-- FOOTER -->
   <footer class="footer">
