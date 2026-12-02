@@ -33,4 +33,76 @@
   <url><loc>https://xyzlab.com/terms/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 
 
+
+  <!-- Translated pages (es, pt, fr, de, ru) -->
+  <url><loc>https://xyzlab.com/es/google-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/chatgpt-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/meta-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/linkedin-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/linkedin-personal-branding-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/google-analytics-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/ai-search-visibility-audit-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/ai-traffic-tracking-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/campaign-utm-builder/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/qr-code-generator/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/google-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/meta-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/linkedin-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/es/chatgpt-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/google-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/chatgpt-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/meta-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/linkedin-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/linkedin-personal-branding-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/google-analytics-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/ai-search-visibility-audit-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/ai-traffic-tracking-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/campaign-utm-builder/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/qr-code-generator/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/google-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/meta-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/linkedin-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/pt/chatgpt-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/google-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/chatgpt-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/meta-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/linkedin-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/linkedin-personal-branding-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/google-analytics-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/ai-search-visibility-audit-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/ai-traffic-tracking-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/campaign-utm-builder/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/qr-code-generator/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/google-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/meta-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/linkedin-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/fr/chatgpt-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/google-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/chatgpt-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/meta-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/linkedin-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/linkedin-personal-branding-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/google-analytics-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/ai-search-visibility-audit-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/ai-traffic-tracking-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/campaign-utm-builder/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/qr-code-generator/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/google-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/meta-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/linkedin-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/de/chatgpt-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/google-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/chatgpt-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/meta-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/linkedin-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/linkedin-personal-branding-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/google-analytics-report-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/ai-search-visibility-audit-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/ai-traffic-tracking-template/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/campaign-utm-builder/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/qr-code-generator/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/google-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/meta-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/linkedin-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://xyzlab.com/ru/chatgpt-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>

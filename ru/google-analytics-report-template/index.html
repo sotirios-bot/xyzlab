@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-WXGTNNN');</script>
+  <!-- End Google Tag Manager -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Шаблон Отчёта GA4, Бесплатная Загрузка | XYZ Lab</title>
+  <meta name="description" content="Бесплатный шаблон отчёта Google Analytics 4 для Google Sheets. Отслеживайте ключевые события, сеансы, пользователей, показатель отказов и эффективность каналов на 3 вкладках. Скачать бесплатно." />
+  <link rel="canonical" href="https://xyzlab.com/ru/google-analytics-report-template/" />
+  <link rel="alternate" hreflang="x-default" href="https://xyzlab.com/google-analytics-report-template/" />
+  <link rel="alternate" hreflang="en" href="https://xyzlab.com/google-analytics-report-template/" />
+  <link rel="alternate" hreflang="es" href="https://xyzlab.com/es/google-analytics-report-template/" />
+  <link rel="alternate" hreflang="pt" href="https://xyzlab.com/pt/google-analytics-report-template/" />
+  <link rel="alternate" hreflang="fr" href="https://xyzlab.com/fr/google-analytics-report-template/" />
+  <link rel="alternate" hreflang="de" href="https://xyzlab.com/de/google-analytics-report-template/" />
+  <link rel="alternate" hreflang="ru" href="https://xyzlab.com/ru/google-analytics-report-template/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://xyzlab.com/ru/google-analytics-report-template/" />
+  <meta property="og:title" content="Google Analytics Report Template , Free Download | XYZ Lab" />
+  <meta property="og:description" content="Free GA4 report template for Google Sheets. Track key events, sessions, users, bounce rate and channel performance across 3 tabs." />
+  <meta property="og:image" content="https://xyzlab.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Google Analytics Report Template , Free Download | XYZ Lab" />
+  <meta name="twitter:description" content="Free GA4 report template for Google Sheets. Track key events, sessions, users, bounce rate and channel performance across 3 tabs." />
+  <meta name="twitter:image" content="https://xyzlab.com/og-image.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a GA4 reporting dashboard?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A GA4 reporting dashboard is a summary view of your Google Analytics 4 data. It aggregates traffic, engagement and conversion data into KPI tiles, channel breakdowns and trend charts , giving you a shareable report without manually building charts each month." }
+      },
+      {
+        "@type": "Question",
+        "name": "What GA4 metrics does the template cover?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The template covers key events, key event rate, sessions, total users, returning users, avg. engagement time on site and bounce rate , the seven core GA4 metrics , broken down across Monthly Performance, Channel Performance and Source/Medium Performance tabs." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between GA4 sessions and engaged sessions?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sessions is the total number of visits to your site. Engaged sessions is the subset that lasted more than 10 seconds, included a conversion event, or included 2 or more page views. Engaged sessions replaced bounce rate as the primary engagement metric in GA4." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I export data from GA4 for the template?",
+        "acceptedAnswer": { "@type": "Answer", "text": "In GA4, go to Reports → Acquisition → Traffic acquisition. Set your date range, then click the download icon and choose Download CSV. The template's Raw Data tab is formatted to match a standard GA4 traffic acquisition export." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I report on GA4 key events in the template?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Key events (what GA4 calls conversions) are one of the seven metrics tracked across all three tabs. The Channel Performance tab shows key events and key event rate by channel group, so you can see which channels drive the most valuable traffic." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the template include channel breakdowns?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Channel Performance tab breaks down all seven metrics by default channel group: Organic Search, Direct, Paid Search, Organic Social, Paid Social, Email, Referral and AI Assistants." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a good engagement rate in GA4?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A commonly cited benchmark is 50–70% engaged sessions, but it varies significantly by industry and traffic source. Compare your own channels against each other first rather than against an industry average." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use this template for client reporting?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The cover tab supports a client name and logo. Share view-only access via Google Sheets or export as PDF. The dashboard is designed to be sent directly to clients without additional formatting." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the template free?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes , completely free. Enter your email below to receive the free GA4 Google Sheets template." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between GA4 and Universal Analytics?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Universal Analytics (UA) was replaced by GA4 on 1 July 2023. GA4 uses an event-based data model instead of session-based, renames goals to key events, and uses a different attribution model. This template is built for GA4 from scratch and uses GA4-native metrics: key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Use the GA4 Report Template",
+    "description": "A step-by-step guide to setting up and using the GA4 reporting dashboard in Google Sheets.",
+    "totalTime": "PT5M",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Export your GA4 data", "text": "In GA4, go to Reports → Acquisition → Traffic acquisition and Source/Medium. Set your date range, then click the download icon and choose Download CSV for each report." },
+      { "@type": "HowToStep", "position": 2, "name": "Paste data into the tabs", "text": "Open the template in Google Sheets. Paste your monthly data into Monthly Performance, your channel data into Channel Performance and your source/medium data into Source/Medium Performance." },
+      { "@type": "HowToStep", "position": 3, "name": "Review the data", "text": "All three tabs are ready to present , key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate are shown for each view." },
+      { "@type": "HowToStep", "position": 4, "name": "Share or export", "text": "Share the Google Sheet with stakeholders via view-only link, or export as PDF for a clean monthly report." }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sotirios Seridis",
+    "jobTitle": "Founder & CEO",
+    "worksFor": { "@type": "Organization", "name": "XYZ Lab", "url": "https://xyzlab.com" },
+    "url": "https://xyzlab.com",
+    "sameAs": ["https://www.linkedin.com/in/seridis/"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://xyzlab.com/" },
+      { "@type": "ListItem", "position": 2, "name": "GA4 Report Template", "item": "https://xyzlab.com/google-analytics-report-template/" }
+    ]
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --primary: #08bfad; --primary-dark: #069e8e; --secondary: #fec55c; --dark: #0d1b2a; --mid: #4a5568; --border: #e2e8f0; --light: #f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: #fff; color: var(--dark); -webkit-font-smoothing: antialiased; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .page-wrap { max-width: 820px; margin: 0 auto; padding: 0 1.25rem; }
+    .breadcrumb { font-size: .78rem; color: var(--mid); padding: 1rem 0 .5rem; }
+    .breadcrumb a { color: var(--mid); }
+    .breadcrumb a:hover { color: var(--primary); text-decoration: none; }
+    .breadcrumb span { margin: 0 .4rem; opacity: .5; }
+    .tmpl-hero { padding: 2.5rem 0 3rem; border-bottom: 1px solid var(--border); text-align: center; }
+    .tmpl-hero h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; color: var(--dark); line-height: 1.15; margin-bottom: 1rem; }
+    .tmpl-hero h1 .highlight { color: var(--primary); }
+    .tmpl-answer { font-size: 1.15rem; color: var(--mid); line-height: 1.65; max-width: 640px; margin: 0 auto 1.75rem; }
+    .download-box { background: var(--light); border: 1px solid var(--border); border-radius: 14px; padding: 2rem 2.25rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .download-box h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: .2rem; color: var(--dark); }
+    .download-box .dl-sub { font-size: .85rem; color: var(--mid); margin-bottom: 1.1rem; }
+    .dl-field { display: flex; flex-direction: column; gap: .35rem; margin-bottom: .9rem; }
+    .dl-field label { font-size: .82rem; font-weight: 600; color: var(--dark); }
+    .dl-field input[type="email"] { padding: .65rem .9rem; border: 2px solid var(--secondary); border-radius: 8px; font-size: .95rem; font-family: inherit; outline: none; background: rgba(254,197,92,.06); color: var(--dark); transition: border-color .2s, box-shadow .2s; width: 100%; }
+    .dl-field input[type="email"]:focus { border-color: var(--secondary); box-shadow: 0 0 0 3px rgba(254,197,92,.22); }
+    .dl-check { display: flex; align-items: flex-start; gap: .6rem; margin-bottom: 1.1rem; }
+    .dl-check input[type="checkbox"] { margin-top: .15rem; width: 16px; height: 16px; flex-shrink: 0; accent-color: var(--primary); cursor: pointer; }
+    .dl-check label { font-size: .82rem; color: var(--mid); line-height: 1.5; cursor: pointer; }
+    .dl-check label a { color: var(--primary); }
+    .dl-btn { width: 100%; background: var(--primary); color: #fff; border: none; border-radius: 8px; padding: .8rem 1.5rem; font-size: 1rem; font-weight: 700; font-family: inherit; cursor: pointer; transition: background .2s; }
+    .dl-btn:hover { background: var(--primary-dark); }
+    .dl-btn:disabled { opacity: .6; cursor: default; }
+    .dl-note { font-size: .75rem; color: var(--mid); margin-top: .65rem; text-align: center; }
+    .takeaways { background: rgba(8,191,173,.07); border-left: 4px solid var(--primary); border-radius: 0 10px 10px 0; padding: 1.4rem 1.6rem; margin: 2.5rem 0; }
+    .takeaways h2 { font-size: 1.05rem; font-weight: 700; color: var(--primary); margin-bottom: .9rem; }
+    .takeaways ul { list-style: none; display: flex; flex-direction: column; gap: .55rem; }
+    .takeaways li { display: flex; align-items: flex-start; gap: .6rem; font-size: .95rem; color: var(--dark); line-height: 1.5; }
+    .takeaways li::before { content: '✓'; color: var(--primary); font-weight: 700; flex-shrink: 0; margin-top: .05rem; }
+    .content-section { padding: 2rem 0; border-bottom: 1px solid var(--border); }
+    .content-section:last-of-type { border-bottom: none; }
+    .content-section h2 { font-size: 1.3rem; font-weight: 800; color: var(--dark); margin-bottom: .9rem; line-height: 1.3; }
+    .content-section p { font-size: .97rem; color: var(--mid); line-height: 1.7; margin-bottom: .9rem; }
+    .content-section p:last-child { margin-bottom: 0; }
+    .content-section ul, .content-section ol { padding-left: 1.4rem; display: flex; flex-direction: column; gap: .5rem; margin-bottom: .9rem; }
+    .content-section li { font-size: .97rem; color: var(--mid); line-height: 1.6; }
+    .includes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 1.1rem; }
+    .include-card { background: var(--light); border: 1px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; }
+    .include-card .ic-icon { font-size: 1.5rem; margin-bottom: .5rem; }
+    .include-card h3 { font-size: .92rem; font-weight: 700; color: var(--dark); margin-bottom: .3rem; }
+    .include-card p { font-size: .82rem; color: var(--mid); line-height: 1.5; margin: 0; }
+    .steps-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.1rem; }
+    .step-card { background: var(--light); border: 1px solid var(--border); border-radius: 10px; padding: 1.2rem 1.3rem; }
+    .step-num { width: 32px; height: 32px; background: var(--primary); color: #fff; border-radius: 50%; font-size: .85rem; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: .75rem; }
+    .step-card h3 { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: .35rem; }
+    .step-card p { font-size: .88rem; color: var(--mid); line-height: 1.6; margin: 0; }
+    .author-section { background: var(--light); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; display: flex; gap: 1.25rem; align-items: flex-start; margin: 2.5rem 0; }
+    .author-avatar { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 2px solid var(--border); }
+    .author-info h3 { font-size: 1rem; font-weight: 700; color: var(--dark); margin-bottom: .2rem; }
+    .author-info .author-title { font-size: .82rem; color: var(--primary); font-weight: 600; margin-bottom: .5rem; }
+    .author-info p { font-size: .88rem; color: var(--mid); line-height: 1.6; margin: 0; }
+    .faq-list { display: flex; flex-direction: column; gap: .5rem; margin-top: 1.1rem; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color .15s; }
+    .faq-item:hover { border-color: #c7d3e0; }
+    .faq-item.open { border-color: var(--primary); }
+    .faq-q { font-size: .97rem; font-weight: 700; color: var(--dark); margin-bottom: 0; cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.1rem; gap: .75rem; }
+    .faq-toggle { width: 24px; height: 24px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background .15s; }
+    .faq-toggle svg { width: 11px; height: 11px; stroke: #fff; stroke-width: 2.5; transition: transform .2s; fill: none; }
+    .faq-item.open .faq-toggle { background: var(--primary-dark); }
+    .faq-item.open .faq-toggle svg { transform: rotate(180deg); }
+    .faq-a { font-size: .92rem; color: var(--mid); line-height: 1.65; display: none; padding: 0 1.1rem 1rem; }
+    .faq-item.open .faq-a { display: block; }
+    .modal-overlay { position: fixed; inset: 0; background: rgba(13,27,42,.7); display: flex; align-items: center; justify-content: center; z-index: 9999; opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; padding: 1rem; }
+    .modal-overlay.open { opacity: 1; visibility: visible; }
+    .modal { background: #fff; border-radius: 16px; padding: 2.5rem 2rem; max-width: 420px; width: 100%; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.2); position: relative; }
+    .modal-close { position: absolute; top: 1rem; right: 1rem; background: none; border: none; font-size: 1.4rem; cursor: pointer; color: var(--mid); line-height: 1; }
+    .modal-emoji { font-size: 2.5rem; margin-bottom: .75rem; }
+    .modal h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: .5rem; color: var(--dark); }
+    .modal p { font-size: .92rem; color: var(--mid); line-height: 1.6; margin-bottom: 1rem; }
+    .modal p strong { color: var(--dark); }
+    .modal-btn { display: inline-block; background: var(--primary); color: #fff; border-radius: 8px; padding: .7rem 1.5rem; font-size: .92rem; font-weight: 700; text-decoration: none; margin-bottom: .6rem; }
+    .modal-spam { font-size: .78rem; color: var(--mid); opacity: .7; }
+    @media (max-width: 540px) { .author-section { flex-direction: column; gap: .9rem; } .download-box { padding: 1.25rem; } .includes-grid { grid-template-columns: 1fr; } .steps-grid { grid-template-columns: 1fr; } }
+    /* ---- AUTHOR LABEL + BULLETS ---- */
+    .author-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: .5rem; }
+    .author-bullets { list-style: none; padding: 0; margin: 0; }
+    .author-bullets li { font-size: .88rem; color: var(--mid); line-height: 1.6; padding: .15rem 0; }
+    .author-bullets li::before { content: '✓ '; color: var(--primary); font-weight: 700; }
+    /* ---- TEMPLATES GRID ---- */
+    .templates-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.1rem; }
+    .tmpl-card { background: var(--light); border: 1px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; text-decoration: none; display: block; transition: border-color .2s; }
+    .tmpl-card:hover { border-color: var(--primary); text-decoration: none; }
+    .tmpl-card-icon { font-size: 1.5rem; display: block; margin-bottom: .4rem; }
+    .tmpl-card h3 { font-size: .9rem; font-weight: 700; color: var(--dark); margin-bottom: .3rem; }
+    .tmpl-card p { font-size: .8rem; color: var(--mid); line-height: 1.5; margin: 0; }
+    /* ---- DOWNLOAD FLOAT BTN ---- */
+    .floating-btn--download { background: var(--dark); color: #fff; }
+
+    .services-links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.1rem; }
+    .service-link-card { background: var(--light); border: 1.5px solid var(--border); border-radius: 10px; padding: 1.1rem 1.2rem; text-decoration: none; display: block; transition: border-color .2s; }
+    .service-link-card:hover { border-color: var(--primary); text-decoration: none; }
+    .slc-icon { font-size: 1.5rem; margin-bottom: .4rem; }
+    .slc-name { font-size: .92rem; color: var(--dark); margin-bottom: .25rem; }
+    .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
+
+  /* Language switcher */
+  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
+  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
+  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
+  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+  </style>
+</head>
+<body>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXGTNNN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <header class="nav-wrapper">
+    <nav class="nav container">
+      <a href="/" class="logo"><img src="/xyz-lab-logo.png" alt="XYZ Lab" class="logo-img" /></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li class="nav-has-dropdown">
+          <a href="#" onclick="return false;" style="cursor:default;">Services <span class="nav-caret">▾</span></a>
+          <ul class="nav-dropdown">
+            <li><a href="/ppc-campaign-management/">PPC Campaign Management</a></li>
+            <li><a href="/seo-aeo-management/">SEO &amp; AEO Management</a></li>
+            <li><a href="/performance-marketing-training/">Performance Marketing Training</a></li>
+          </ul>
+        </li>
+        <li class="nav-has-dropdown">
+          <a href="#" onclick="return false;" style="cursor:default;">Templates <span class="nav-caret">▾</span></a>
+          <ul class="nav-dropdown">
+            <li><a href="/google-ads-report-template/">Google Ads Report</a></li>
+            <li><a href="/chatgpt-ads-report-template/">ChatGPT Ads Report</a></li>
+            <li><a href="/meta-ads-report-template/">Meta Ads Report</a></li>
+            <li><a href="/linkedin-ads-report-template/">LinkedIn Ads Report</a></li>
+            <li><a href="/linkedin-personal-branding-report-template/">LinkedIn Personal Brand Report</a></li>
+            <li><a href="/google-analytics-report-template/">Google Analytics Report</a></li>
+            <li><a href="/ai-search-visibility-audit-template/">AI Visibility Audit</a></li>
+            <li><a href="/ai-traffic-tracking-template/">AI Traffic Tracking</a></li>
+          </ul>
+        </li>
+        <li class="nav-has-dropdown">
+          <a href="#" onclick="return false;" style="cursor:default;">Ad Preview Tools <span class="nav-caret">▾</span></a>
+          <ul class="nav-dropdown">
+            <li><a href="/google-ads-preview/">Google Ads Preview</a></li>
+            <li><a href="/chatgpt-ads-preview/">ChatGPT Ads Preview</a></li>
+            <li><a href="/meta-ads-preview/">Meta Ads Preview</a></li>
+            <li><a href="/linkedin-ads-preview/">LinkedIn Ads Preview</a></li>
+          </ul>
+        </li>
+        <li class="nav-has-dropdown">
+          <a href="#" onclick="return false;" style="cursor:default;">Tools <span class="nav-caret">▾</span></a>
+          <ul class="nav-dropdown">
+            <li><a href="/campaign-utm-builder/">UTM Builder</a></li>
+            <li><a href="/qr-code-generator/">QR Code Generator</a></li>
+          </ul>
+        </li>
+        <li><a href="/#contact">Contact</a></li>
+        <li><a href="/#contact" class="btn btn-primary btn-sm">Start Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Главная</a><span>›</span>Шаблон Отчёта GA4
+    </nav>
+    <div class="lang-switcher">
+      <a href="/google-analytics-report-template/" class="lang-btn" hreflang="en">EN</a>
+      <a href="/es/google-analytics-report-template/" class="lang-btn" hreflang="es">ES</a>
+      <a href="/pt/google-analytics-report-template/" class="lang-btn" hreflang="pt">PT</a>
+      <a href="/fr/google-analytics-report-template/" class="lang-btn" hreflang="fr">FR</a>
+      <a href="/de/google-analytics-report-template/" class="lang-btn" hreflang="de">DE</a>
+      <a href="/ru/google-analytics-report-template/" class="lang-btn active" hreflang="ru">RU</a>
+    </div>
+
+    <section class="tmpl-hero">
+      <h1>Google Analytics <span class="highlight">Дашборд</span> Шаблон</h1>
+      <p class="tmpl-answer"><strong>Простой в использовании, создан специалистами.</strong> Шаблон дашборда GA4. Скачайте, вставьте данные и поделитесь с клиентами за несколько минут.</p>
+
+      <div class="download-box" id="download-form">
+        <h2>Download the Google Analytics Dashboard Template</h2>
+        <p class="dl-sub">Google Sheets &amp; Excel compatible</p>
+        <form id="form-download" novalidate>
+          <div class="dl-field">
+            <label for="dl-email">Your Email:</label>
+            <input type="email" id="dl-email" placeholder="you@company.com" required autocomplete="email" />
+          </div>
+          <div class="dl-check">
+            <input type="checkbox" id="dl-terms" required />
+            <label for="dl-terms">I agree to the <a href="/terms/" target="_blank">Terms &amp; Conditions</a> from XYZ Lab</label>
+          </div>
+          <button type="submit" class="dl-btn" id="dl-submit">Download the Google Analytics Dashboard Template →</button>
+          <p class="dl-note">Get the Google Analytics Dashboard Template straight to your inbox</p>
+        </form>
+      </div>
+    </section>
+
+    <div class="takeaways">
+      <h2>What you'll love in the Google Analytics Dashboard Template</h2>
+      <ul>
+        <li><strong>Built specifically for GA4</strong>, tracks all key metrics</li>
+        <li><strong>Monthly, Channel and Source/Medium Performance</strong></li>
+        <li><strong>Free Google Sheets template</strong>, no extra tools required</li>
+      </ul>
+    </div>
+
+    <section class="content-section" aria-label="What's inside">
+      <h2>What's Inside the Template</h2>
+      <p>The <strong>Google Analytics 4</strong> report template gives digital marketers a structured way to track website traffic, <strong>key events</strong> and <strong>channel performance</strong> across three tabs. Export data from GA4 monthly, paste it into Google Sheets, and your reporting view is ready to share.</p>
+      <div class="includes-grid">
+        <div class="include-card"><div class="ic-icon">📈</div><h3>Monthly Performance</h3><p>Month-by-month view of key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate.</p></div>
+        <div class="include-card"><div class="ic-icon">📊</div><h3>Channel Performance</h3><p>Breakdown by default channel group , see which channels drive the most sessions, key events and best key event rates.</p></div>
+        <div class="include-card"><div class="ic-icon">🔍</div><h3>Source/Medium Performance</h3><p>Granular view by source and medium , drill into specific traffic sources to compare quality and key event performance.</p></div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>GA4 Metrics Explained</h2>
+      <p>The template tracks seven GA4-native metrics across all three tabs.</p>
+      <div class="includes-grid">
+        <div class="include-card">
+          <div class="ic-icon">🎯</div>
+          <h3>Conversion metrics</h3>
+          <p><strong>Key Events</strong> — what GA4 calls conversions: purchases, form submissions, sign-ups.<br><br><strong>Key Event Rate</strong> — key events ÷ sessions. How well your traffic converts.</p>
+        </div>
+        <div class="include-card">
+          <div class="ic-icon">👥</div>
+          <h3>Audience metrics</h3>
+          <p><strong>Total Users</strong> — unique users in the period, new and returning.<br><br><strong>Returning Users</strong> — users who visited before. A rising share signals retention and brand recall.</p>
+        </div>
+        <div class="include-card">
+          <div class="ic-icon">📈</div>
+          <h3>Traffic &amp; engagement metrics</h3>
+          <p><strong>Sessions</strong> — total visits, your baseline traffic metric.<br><br><strong>Avg. Engagement Time</strong> — time actively engaged with the page. Better quality signal than raw duration.<br><br><strong>Bounce Rate</strong> — sessions with no engagement event. High on key pages points to relevance or UX issues.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>How to Use the Template (Step by Step)</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Export your GA4 data</h3>
+          <p>In GA4, go to Reports → Acquisition → Traffic acquisition. Set your date range, click the download icon and select "Download CSV". Do the same for the Source/Medium report.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Paste data into the tabs</h3>
+          <p>Open the template in Google Sheets. Paste your traffic data into the Monthly Performance tab, your channel data into Channel Performance and your source/medium data into Source/Medium Performance.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Review the dashboard</h3>
+          <p>Review Channel Performance and Source/Medium Performance tabs , key event rate, bounce rate and session data are ready to present or export.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>Share or export</h3>
+          <p>Share the Google Sheet with stakeholders via view-only link, or export as PDF for a clean monthly report.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW AI CAN HELP -->
+    <section class="content-section" aria-label="Using AI with this template">
+      <h2>How to use AI with this GA4 dashboard</h2>
+      <p>Once your GA4 data is in the dashboard, AI tools like Claude or ChatGPT can help you turn the numbers into clear narrative.</p>
+      <div class="includes-grid">
+        <div class="include-card">
+          <div class="ic-icon">✍️</div>
+          <h3>Write the monthly commentary</h3>
+          <p>Paste your KPI tiles and channel breakdown, then ask AI to draft a one-paragraph summary of what changed and what drove it.</p>
+        </div>
+        <div class="include-card">
+          <div class="ic-icon">🔍</div>
+          <h3>Explain channel performance</h3>
+          <p>Share your channel table and ask AI to identify which channels are punching above or below their weight on conversions.</p>
+        </div>
+        <div class="include-card">
+          <div class="ic-icon">💡</div>
+          <h3>Generate improvement ideas</h3>
+          <p>Ask AI to suggest actions based on the data - CRO tests, content focus areas, or channel budget shifts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" aria-label="Who this template is for">
+      <h2>Who is the Google Analytics Dashboard Template for?</h2>
+      <div class="includes-grid">
+        <div class="include-card">
+          <div class="ic-icon">📊</div>
+          <h3>Digital marketing managers</h3>
+          <p>Report on traffic, engagement and conversions to leadership with KPI tiles and clear trend charts.</p>
+        </div>
+        <div class="include-card">
+          <div class="ic-icon">🔍</div>
+          <h3>SEO and content teams</h3>
+          <p>Track organic performance, landing page trends and channel-level conversion rates month over month.</p>
+        </div>
+        <div class="include-card">
+          <div class="ic-icon">🏗️</div>
+          <h3>Agencies</h3>
+          <p>Send branded monthly GA4 reports to clients - export as PDF or share via Google Sheets view-only link.</p>
+        </div>
+        <div class="include-card">
+          <div class="ic-icon">🧑‍💻</div>
+          <h3>Analysts</h3>
+          <p>A pre-built report structure for GA4 from scratch - no need to rebuild it every reporting cycle.</p>
+        </div>
+      
+        <div class="include-card">
+          <div class="ic-icon">🛒</div>
+          <h3>E-commerce teams</h3>
+          <p>Track traffic, session quality and conversion events across channels with a clean monthly view.</p>
+        </div>
+        <div class="include-card">
+          <div class="ic-icon">🚀</div>
+          <h3>Founders &amp; business owners</h3>
+          <p>Understand where your website traffic comes from and which channels convert best, without reading raw exports.</p>
+        </div>
+      </div>
+    </section>
+
+        <section class="content-section" aria-label="What a GA4 dashboard should include">
+      <h2>What should a good GA4 reporting dashboard include?</h2>
+      <p>A useful GA4 dashboard answers one question: how much traffic came in, how engaged were visitors, and how many converted?</p>
+      <div class="includes-grid" style="margin-top:1rem;">
+        <div class="include-card">
+          <div class="ic-icon">📊</div>
+          <h3>Traffic &amp; engagement</h3>
+          <p>Sessions, Total Users, Returning Users, Avg. Engagement Time, Bounce Rate.</p>
+        </div>
+        <div class="include-card">
+          <div class="ic-icon">🎯</div>
+          <h3>Conversion performance</h3>
+          <p>Key Events, Key Event Rate, by channel group and source/medium.</p>
+        </div>
+      </div>
+      <div class="takeaways" style="margin-top:1.25rem;">
+        <h2>Every GA4 report should also include</h2>
+        <ul>
+          <li>Month-over-month trend</li>
+          <li>Channel and source/medium breakdown</li>
+          <li>Period comparison (MoM or YoY)</li>
+        </ul>
+      </div>
+      <p style="margin-top:1rem;">For the official introduction to GA4 reports, see Google&#8217;s <a href="https://support.google.com/analytics/answer/9212670" target="_blank" rel="noopener">GA4 reports overview</a>.</p>
+    </section>
+
+    <section class="content-section" aria-label="About the author">
+      <h2>Author of GA4 Report Template</h2>
+    </section>
+    <div class="author-section">
+      <a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">
+        <img src="/instructor.png" alt="Sotirios Seridis" class="author-avatar" / />
+      </a>
+      <div class="author-info">
+        <h3><a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">Sotirios Seridis</a></h3>
+        <div class="author-title">Founder &amp; Head of Product Marketing, XYZ Lab</div>
+                        <ul class="author-bullets">
+          <li>Digital marketing veteran, 15+ years</li>
+          <li>Ex-WPP, Ex-HAVAS, Ex-Omnicom</li>
+          <li>Founder &amp; Head of Product Marketing</li>
+          <li>Lead Digital Marketing Trainer &amp; Consultant</li>
+        </ul>
+      </div>
+    </div>
+
+        <section class="content-section" aria-label="Related templates">
+      <h2>Download our Free Digital Marketing Templates</h2>
+      <div class="templates-grid">
+        <a href="/google-ads-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F4CA;</span>
+          <h3>Google Ads Report</h3>
+          <p>Free Data Studio template for Google Ads performance reporting.</p>
+        </a>
+        <a href="/chatgpt-ads-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F916;</span>
+          <h3>ChatGPT Ads Report</h3>
+          <p>Track ChatGPT Search Ads performance in a free dashboard.</p>
+        </a>
+        <a href="/linkedin-ads-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F4BC;</span>
+          <h3>LinkedIn Ads Report</h3>
+          <p>Free Data Studio template for LinkedIn Ads reporting.</p>
+        </a>
+        <a href="/linkedin-personal-branding-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F3F7;&#xFE0F;</span>
+          <h3>LinkedIn Personal Brand</h3>
+          <p>Track your LinkedIn personal brand growth and engagement.</p>
+        </a>
+        <a href="/meta-ads-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F4F1;</span>
+          <h3>Meta Ads Report</h3>
+          <p>Free Meta Ads performance dashboard template.</p>
+        </a>
+        <a href="/google-analytics-report-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F4C8;</span>
+          <h3>GA4 Report</h3>
+          <p>Free Google Analytics 4 dashboard and reporting template.</p>
+        </a>
+        <a href="/ai-search-visibility-audit-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F50D;</span>
+          <h3>AI Visibility Audit</h3>
+          <p>Audit your brand's visibility across AI search engines.</p>
+        </a>
+        <a href="/ai-traffic-tracking-template/" class="tmpl-card">
+          <span class="tmpl-card-icon">&#x1F6A6;</span>
+          <h3>AI Traffic Tracking</h3>
+          <p>Track and attribute traffic from AI-powered search tools.</p>
+        </a>
+      </div>
+    </section>
+
+
+    <!-- OUR SERVICES -->
+    <section class="content-section" aria-label="Our performance marketing services">
+      <h2>Our Performance Marketing Services</h2>
+      <div class="services-links-grid">
+        <a href="/ppc-campaign-management/" class="service-link-card">
+          <div class="slc-icon">&#127919;</div>
+          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
+          <div class="slc-desc">Full-service PPC campaign management</div>
+        </a>
+        <a href="/seo-aeo-management/" class="service-link-card">
+          <div class="slc-icon">&#128269;</div>
+          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
+          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+        </a>
+        <a href="/performance-marketing-training/" class="service-link-card">
+          <div class="slc-icon">&#127891;</div>
+          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
+          <div class="slc-desc">Live training sessions for teams and marketers</div>
+        </a>
+      </div>
+    </section>
+
+    <section class="content-section" aria-label="FAQ">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is a GA4 reporting dashboard? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a">A GA4 reporting dashboard aggregates <strong>traffic, engagement and conversion data</strong> into KPI tiles, channel breakdowns and trend charts - giving you a shareable report without manually building charts each month.</div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What GA4 metrics does the template cover? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a">The template covers <strong>key events, key event rate, sessions, total users, returning users, avg. engagement time on site and bounce rate</strong> , across Monthly Performance, Channel Performance and Source/Medium Performance tabs.</div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is the difference between key events and sessions in GA4? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a"><strong>Sessions</strong> is the total number of visits. <strong>Key events</strong> (what GA4 calls conversions) are the specific actions you've marked as important , purchases, form submissions, sign-ups. <strong>Key event rate</strong> is key events divided by sessions , the most important metric for campaign evaluation.</div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How do I export data from GA4 for the template? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a">In GA4, go to Reports → Acquisition → Traffic acquisition. Set your date range, then <strong>click the download icon and choose Download CSV</strong>. The Raw Data tab is formatted to match a standard GA4 traffic acquisition export.</div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I report on GA4 key events in the template? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a"><strong>Yes.</strong> Key events (what GA4 calls conversions) are tracked across all three tabs. The Channel Performance tab shows which channels drive the most key events and best key event rates.</div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does the template include channel breakdowns? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a"><strong>Yes.</strong> The Channel Performance tab breaks down all seven metrics by default channel group: Organic Search, Direct, Paid Search, Organic Social, Paid Social, Email, Referral and AI Assistants.</div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is a good bounce rate in GA4? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a">A commonly cited benchmark is <strong>below 40–50% bounce rate</strong> for most sites, but it varies by industry and traffic source. Compare your own channels against each other first , a high bounce rate on a paid traffic channel is a stronger signal than one on a blog post.</div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I use this template for client reporting? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a"><strong>Yes.</strong> The cover tab supports a client name and logo. Share view-only access via Google Sheets or export as PDF. The dashboard is designed to be sent directly to clients without additional formatting.</div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is the template free? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a"><strong>Yes - completely free.</strong> Enter your email below to receive the free GA4 Google Sheets template.</div></div>
+        <div class="faq-item open"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is the difference between GA4 and Universal Analytics? <span class="faq-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></div><div class="faq-a"><strong>Universal Analytics (UA) was replaced by GA4 on 1 July 2023.</strong> GA4 uses an event-based data model instead of session-based, renames goals to <strong>key events</strong>, and uses a different attribution model. This template is built for GA4 from scratch using GA4-native metrics: key events, key event rate, sessions, total users, returning users, avg. engagement time and <strong>bounce rate</strong>.</div></div>
+      </div>
+    </section>
+  </div>
+
+
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><p>Practical digital marketing tutorials and training on Google Ads, Meta Ads, TikTok Ads, SEO, Analytics and AI - free on YouTube. 1-on-1 training available for teams and professionals.</p></div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Templates</h4>
+        <ul>
+          <li><a href="/google-ads-report-template/">Google Ads Report</a></li>
+          <li><a href="/chatgpt-ads-report-template/">ChatGPT Ads Report</a></li>
+          <li><a href="/meta-ads-report-template/">Meta Ads Report</a></li>
+            <li><a href="/linkedin-ads-report-template/">LinkedIn Ads Report</a></li>
+            <li><a href="/linkedin-personal-branding-report-template/">LinkedIn Personal Brand Report</a></li>
+          <li><a href="/google-analytics-report-template/">Google Analytics Report</a></li>
+          <li><a href="/ai-search-visibility-audit-template/">AI Visibility Audit</a></li>
+          <li><a href="/ai-traffic-tracking-template/">AI Traffic Tracking</a></li>
+        </ul>
+      </div>
+            <div class="footer-col">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/campaign-utm-builder/">UTM Builder</a></li>
+          <li><a href="/google-ads-preview/">Google Ads Preview</a></li>
+          <li><a href="/meta-ads-preview/">Meta Ads Preview</a></li>
+          <li><a href="/linkedin-ads-preview/">LinkedIn Ads Preview</a></li>
+          <li><a href="/chatgpt-ads-preview/">ChatGPT Ads Preview</a></li>
+          <li><a href="/qr-code-generator/">QR Code Generator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="/#contact">Contact</a></li><li><a href="mailto:hello@xyzlab.com">hello@xyzlab.com</a></li><li><a href="/terms/">Terms &amp; Conditions</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><div class="container"><p>&copy; <span id="year"></span> XYZ Lab Pte. Ltd. All rights reserved.</p><p style="margin-top:.35rem;font-size:.78rem;opacity:.6;">XYZ LAB PTE. LTD. &nbsp;&middot;&nbsp; 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore (068914) &nbsp;&middot;&nbsp; <a href="mailto:hello@xyzlab.com" style="color:inherit;">hello@xyzlab.com</a></p></div></div>
+  </footer>
+
+  <div class="modal-overlay" id="modal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-emoji">📥</div>
+      <h3 id="modal-title">Your template is on its way!</h3>
+      <p>We've sent the download link to your inbox. Check your email now, it should arrive within the next minute!</p>
+      <a href="https://mail.google.com/mail/u/0/#search/from:xyzlab.com" class="modal-btn" id="modal-inbox-btn">Open my inbox →</a>
+    </div>
+  </div>
+
+  <!-- FLOATING BUTTONS -->
+  <div class="floating-btns">
+    <a class="floating-btn floating-btn--download" href="#download-form">
+      <span>Download</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    </a>
+    <a class="floating-btn floating-btn--booking" href="/#contact">
+      <span>Start Now</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    </a>
+    <a class="floating-btn floating-btn--youtube" href="https://www.youtube.com/@xyzl" target="_blank" rel="noopener">
+      <span>YouTube</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+    </a>
+    <a class="floating-btn floating-btn--newsletter" href="https://xyzlab.beehiiv.com/" target="_blank" rel="noopener">
+      <span>Newsletter</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+    </a>
+  </div>
+
+  <script src="/main.js"></script>
+  <script>
+    const ZAPIER = 'https://hooks.zapier.com/hooks/catch/6107620/4r4pwu5/';
+    const TEMPLATE_NAME = 'ga4-report';
+    document.getElementById('form-download').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const email = document.getElementById('dl-email').value.trim();
+      const terms = document.getElementById('dl-terms').checked;
+      if (!email) { document.getElementById('dl-email').focus(); return; }
+      if (!terms) { alert('Please accept the Terms & Conditions to continue.'); document.getElementById('dl-terms').focus(); return; }
+      const btn = document.getElementById('dl-submit');
+      btn.disabled = true; btn.textContent = 'Sending…';
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'template_download', template: TEMPLATE_NAME, email: email });
+      new Image().src = ZAPIER + '?email=' + encodeURIComponent(email) + '&template=' + encodeURIComponent(TEMPLATE_NAME);
+      document.getElementById('modal').classList.add('open');
+    });
+    document.getElementById('modal-close').addEventListener('click', function() {
+      document.getElementById('modal').classList.remove('open');
+      const btn = document.getElementById('dl-submit'); btn.disabled = false; btn.textContent = 'Download the GA4 Report Template →';
+    });
+    document.getElementById('modal').addEventListener('click', function(e) {
+      if (e.target === this) { this.classList.remove('open'); const btn = document.getElementById('dl-submit'); btn.disabled = false; btn.textContent = 'Download the GA4 Report Template →'; }
+    });
+    
+  </script>
+</body>
+</html>

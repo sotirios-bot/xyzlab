@@ -14,6 +14,13 @@
   <title>QR Code Generator , Free Online Tool | XYZ Lab</title>
   <meta name="description" content="Free QR code generator. Create a QR code for any URL instantly , no sign-up, no watermark. Download as PNG for marketing campaigns, events and print materials." />
   <link rel="canonical" href="https://xyzlab.com/qr-code-generator/" />
+  <link rel="alternate" hreflang="x-default" href="https://xyzlab.com/qr-code-generator/" />
+  <link rel="alternate" hreflang="en" href="https://xyzlab.com/qr-code-generator/" />
+  <link rel="alternate" hreflang="es" href="https://xyzlab.com/es/qr-code-generator/" />
+  <link rel="alternate" hreflang="pt" href="https://xyzlab.com/pt/qr-code-generator/" />
+  <link rel="alternate" hreflang="fr" href="https://xyzlab.com/fr/qr-code-generator/" />
+  <link rel="alternate" hreflang="de" href="https://xyzlab.com/de/qr-code-generator/" />
+  <link rel="alternate" hreflang="ru" href="https://xyzlab.com/ru/qr-code-generator/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xyzlab.com/qr-code-generator/" />
   <meta property="og:title" content="QR Code Generator , Free Online Tool | XYZ Lab" />
@@ -443,6 +450,12 @@
     .slc-icon { font-size: 1.5rem; margin-bottom: .4rem; }
     .slc-name { font-size: .92rem; color: var(--dark); margin-bottom: .25rem; }
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
+
+  /* Language switcher */
+  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
+  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
+  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
+  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
   </style>
 </head>
 <body>
@@ -510,6 +523,14 @@
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="/">Home</a><span>›</span>QR Code Generator
     </nav>
+    <div class="lang-switcher">
+      <a href="/qr-code-generator/" class="lang-btn active" hreflang="en">EN</a>
+      <a href="/es/qr-code-generator/" class="lang-btn" hreflang="es">ES</a>
+      <a href="/pt/qr-code-generator/" class="lang-btn" hreflang="pt">PT</a>
+      <a href="/fr/qr-code-generator/" class="lang-btn" hreflang="fr">FR</a>
+      <a href="/de/qr-code-generator/" class="lang-btn" hreflang="de">DE</a>
+      <a href="/ru/qr-code-generator/" class="lang-btn" hreflang="ru">RU</a>
+    </div>
 
     <!-- HERO -->
     <section class="tmpl-hero">
