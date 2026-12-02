@@ -12,16 +12,16 @@
   <link rel="icon" type="image/png" href="/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SEO &amp; AEO Management Services | XYZ Lab</title>
-  <meta name="description" content="Full-service SEO and Answer Engine Optimisation across Google, ChatGPT, Perplexity and Gemini. Build your custom package and get a live price estimate." />
+  <meta name="description" content="Full-service SEO and Answer Engine Optimisation across Google and AI Assistants. Build your custom package and get a live price estimate." />
   <link rel="canonical" href="https://xyzlab.com/seo-aeo-management/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xyzlab.com/seo-aeo-management/" />
   <meta property="og:title" content="SEO &amp; AEO Management Services | XYZ Lab" />
-  <meta property="og:description" content="Full-service SEO and Answer Engine Optimisation across Google, ChatGPT, Perplexity and Gemini. Drive organic traffic, rank for AI overviews and grow your visibility." />
+  <meta property="og:description" content="Full-service SEO and Answer Engine Optimisation across Google and AI Assistants. Drive organic traffic, boost AI citations and grow your AI visibility with confidence." />
   <meta property="og:image" content="https://xyzlab.com/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SEO &amp; AEO Management Services | XYZ Lab" />
-  <meta name="twitter:description" content="Full-service SEO and Answer Engine Optimisation across Google, ChatGPT, Perplexity and Gemini. Drive organic traffic, rank for AI overviews and grow your visibility." />
+  <meta name="twitter:description" content="Full-service SEO and Answer Engine Optimisation across Google and AI Assistants. Drive organic traffic, boost AI citations and grow your AI visibility with confidence." />
   <meta name="twitter:image" content="https://xyzlab.com/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,7 +37,7 @@
       "name": "XYZ Lab",
       "url": "https://xyzlab.com"
     },
-    "description": "Full-service SEO and Answer Engine Optimisation across Google, ChatGPT, Perplexity and Gemini, including technical SEO, on-page optimisation, link building, AI search visibility and monthly reporting.",
+    "description": "Full-service SEO and Answer Engine Optimisation across Google and AI Assistants (ChatGPT, Claude, Gemini and more), including technical SEO, on-page optimisation, link building, AI citations monitoring and monthly reporting.",
     "serviceType": "SEO and Answer Engine Optimisation",
     "areaServed": "Worldwide",
     "url": "https://xyzlab.com/seo-aeo-management/"
@@ -105,8 +105,9 @@
     .service-check input[type="checkbox"] { display: none; }
     .check-box { width: 20px; height: 20px; border: 2px solid var(--border); border-radius: 5px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; transition: border-color .15s, background .15s; }
     .service-check.selected .check-box { border-color: var(--primary); background: var(--primary); }
-    .check-box::after { content: ''; display: none; width: 5px; height: 9px; border: 2px solid #fff; border-top: none; border-left: none; transform: rotate(45deg) translateY(-1px); }
+    .check-box::after { content: '\2713'; display: none; font-size: .75rem; font-weight: 900; color: #fff; line-height: 1; }
     .service-check.selected .check-box::after { display: block; }
+    .check-box { font-size: 0; }
     .svc-icon { font-size: 1.15rem; flex-shrink: 0; }
     .svc-label { flex: 1; }
     .svc-name { font-size: .93rem; font-weight: 600; color: var(--dark); }
@@ -198,11 +199,6 @@
       .why-grid { grid-template-columns: 1fr; }
     }
 
-    /* Feature highlight buttons */
-    .feature-btns { display: flex; gap: .6rem; flex-wrap: wrap; margin: .9rem 0 .6rem; }
-    .feature-btn { display: inline-flex; align-items: center; gap: .4rem; background: rgba(8,191,173,.07); border: 1.5px solid rgba(8,191,173,.35); border-radius: 100px; padding: .4rem 1rem; font-size: .84rem; font-weight: 600; color: var(--primary-dark); cursor: pointer; transition: background .15s, border-color .15s; font-family: inherit; }
-    .feature-btn:hover { background: rgba(8,191,173,.14); border-color: var(--primary); }
-    .feature-btn.active { background: rgba(8,191,173,.2); border-color: var(--primary); box-shadow: 0 0 0 3px rgba(8,191,173,.12); }
 
     /* Industry tags */
     .industry-tags { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
@@ -277,7 +273,7 @@
     <section class="svc-hero">
       <div class="badge">SEO &amp; AEO Management</div>
       <h1>SEO &amp; <span class="highlight">AEO Management</span></h1>
-      <p class="sub">Full-service SEO and Answer Engine Optimisation across Google, ChatGPT, Perplexity and Gemini. Drive organic traffic, rank for AI overviews and grow your visibility with confidence.</p>
+      <p class="sub">Full-service SEO and Answer Engine Optimisation across Google and AI Assistants (ChatGPT, Claude, Gemini and more). Drive organic traffic, boost AI citations, rank for AI overviews and grow your AI visibility with confidence.</p>
       <div class="hero-actions">
         <a href="#package-builder" class="btn-svc-primary">Build your package &#8594;</a>
         <a href="https://wa.me/6594260742" target="_blank" rel="noopener" class="btn-svc-secondary">Contact us</a>
@@ -297,10 +293,6 @@
       <h2>Build Your <span class="highlight">SEO &amp; AEO Package</span></h2>
       <p>Select the services and add-ons you need. Your estimated monthly investment updates in real time.</p>
 
-      <div class="feature-btns">
-        <button type="button" class="feature-btn" id="btn-creative">&#127912; Creative Adaptation</button>
-        <button type="button" class="feature-btn" id="btn-strategic">&#129504; Strategic Consultation</button>
-      </div>
       <div class="industry-tags">
         <span class="industry-label">Industries we work with:</span>
         <span class="industry-tag">SaaS</span>
@@ -362,6 +354,17 @@
                 </span>
                 <span class="svc-price">$300 USD<small>/mo</small></span>
               </label>
+
+              <label class="service-check" data-price="200">
+                <input type="checkbox" class="svc-checkbox" data-name="AI Citations Monitoring" data-price="200" />
+                <span class="check-box"></span>
+                <span class="svc-icon">&#128270;</span>
+                <span class="svc-label">
+                  <span class="svc-name">AI Citations Monitoring</span>
+                  <span class="svc-desc">Track brand mentions &amp; citations across ChatGPT, Gemini, Claude &amp; Perplexity</span>
+                </span>
+                <span class="svc-price">$200 USD<small>/mo</small></span>
+              </label>
             </div>
 
             <!-- Add-ons -->
@@ -390,27 +393,6 @@
                 <span class="svc-price">$100 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="100">
-                <input type="checkbox" class="svc-checkbox" data-name="Creative Adaptation" data-price="100" />
-                <span class="check-box"></span>
-                <span class="svc-icon">&#127912;</span>
-                <span class="svc-label">
-                  <span class="svc-name">Creative Adaptation</span>
-                  <span class="svc-desc">Content reformatting, repurposing &amp; visual asset creation</span>
-                </span>
-                <span class="svc-price">$100 USD<small>/mo</small></span>
-              </label>
-
-              <label class="service-check" data-price="100">
-                <input type="checkbox" class="svc-checkbox" data-name="Strategic Consultation" data-price="100" />
-                <span class="check-box"></span>
-                <span class="svc-icon">&#129504;</span>
-                <span class="svc-label">
-                  <span class="svc-name">Strategic Consultation</span>
-                  <span class="svc-desc">Dedicated strategy sessions &amp; growth planning</span>
-                </span>
-                <span class="svc-price">$100 USD<small>/mo</small></span>
-              </label>
             </div>
 
             <!-- Call Frequency -->
@@ -468,7 +450,7 @@
 
     <!-- WHAT'S INCLUDED -->
     <section class="content-section" aria-label="Services detail">
-      <h2>What&#8217;s Included in <span class="highlight">Each Service</span></h2>
+      <h2>What&#8217;s Included in <span class="highlight">SEO &amp; AEO Services</span></h2>
       <div class="services-grid">
         <div class="svc-card">
           <div class="svc-card-icon">&#9881;&#65039;</div>
@@ -518,7 +500,7 @@
           <div class="svc-card-icon">&#128202;</div>
           <h3>Reporting</h3>
           <ul>
-            <li>Monthly Looker Studio Dashboard</li>
+            <li>Monthly Data Studio Dashboard</li>
             <li>Keyword Rankings &amp; Traffic</li>
             <li>Backlink Profile Changes</li>
             <li>AI Search Visibility Tracking</li>
@@ -604,7 +586,7 @@
     <!-- ABOUT -->
     <section class="content-section" aria-label="About the team">
       <h2>Your SEO &amp; AEO Manager</h2>
-      <p>You will work directly with me at every stage: from the initial audit and keyword strategy through to implementation, link building and monthly reporting. I am the only person who touches your project, so there are no handoffs to junior staff, no loss of context and no gaps in accountability.</p>
+      <p><strong>You will work directly with me at every stage:</strong> from the initial audit and keyword strategy through to implementation, link building and monthly reporting. I am the only person who touches your project, so there are no handoffs to junior staff, no loss of context and no gaps in accountability.</p>
     </section>
     <div class="author-section">
       <a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">
@@ -665,7 +647,7 @@
         <div class="faq-item open" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
           <div class="faq-q" itemprop="name" onclick="this.parentElement.classList.toggle('open')">What does the monthly reporting cover? <span class="faq-toggle">+</span></div>
           <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-            <span itemprop="text">Every client receives a <strong>monthly report in Looker Studio</strong> covering organic sessions, keyword rankings (top movers and losers), backlink changes, Core Web Vitals, conversions from organic and, for AEO clients, AI search visibility metrics. Reports are shared ahead of the monthly strategy call so we focus the conversation on decisions and next steps.</span>
+            <span itemprop="text">Every client receives a <strong>monthly report in Data Studio</strong> covering organic sessions, keyword rankings (top movers and losers), backlink changes, Core Web Vitals, conversions from organic and, for AEO clients, AI search visibility metrics. Reports are shared ahead of the monthly strategy call so we focus the conversation on decisions and next steps.</span>
           </div>
         </div>
 
@@ -782,21 +764,6 @@
       });
     });
 
-    // Feature-btn toggle add-on checkbox
-    function setupFeatureBtn(btnId, addonName) {
-      var btn = document.getElementById(btnId);
-      if (!btn) return;
-      btn.addEventListener('click', function() {
-        var cb = document.querySelector('.svc-checkbox[data-name="' + addonName + '"]');
-        if (!cb) return;
-        cb.checked = !cb.checked;
-        cb.closest('.service-check').classList.toggle('selected', cb.checked);
-        btn.classList.toggle('active', cb.checked);
-        updateSummary();
-      });
-    }
-    setupFeatureBtn('btn-creative', 'Creative Adaptation');
-    setupFeatureBtn('btn-strategic', 'Strategic Consultation');
 
     // Year
     var yearEl = document.getElementById('year');
