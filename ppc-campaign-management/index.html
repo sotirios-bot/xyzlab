@@ -311,6 +311,17 @@
       .services-grid { grid-template-columns: 1fr; }
       .why-grid { grid-template-columns: 1fr; }
     }
+
+    /* Feature highlight buttons */
+    .feature-btns { display: flex; gap: .6rem; flex-wrap: wrap; margin: .9rem 0 .6rem; }
+    .feature-btn { display: inline-flex; align-items: center; gap: .4rem; background: rgba(8,191,173,.07); border: 1.5px solid rgba(8,191,173,.35); border-radius: 100px; padding: .4rem 1rem; font-size: .84rem; font-weight: 600; color: var(--primary-dark); cursor: pointer; transition: background .15s, border-color .15s; font-family: inherit; }
+    .feature-btn:hover { background: rgba(8,191,173,.14); border-color: var(--primary); }
+    .feature-btn.active { background: rgba(8,191,173,.2); border-color: var(--primary); box-shadow: 0 0 0 3px rgba(8,191,173,.12); }
+
+    /* Industry tags */
+    .industry-tags { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
+    .industry-label { font-size: .78rem; font-weight: 600; color: var(--mid); margin-right: .15rem; }
+    .industry-tag { font-size: .78rem; font-weight: 600; color: var(--mid); background: var(--light); border: 1px solid var(--border); border-radius: 100px; padding: .25rem .7rem; }
   </style>
 </head>
 <body>
@@ -331,6 +342,7 @@
           <a href="#" onclick="return false;" style="cursor:default;">Services <span class="nav-caret">▾</span></a>
           <ul class="nav-dropdown">
             <li><a href="/ppc-campaign-management/">PPC Campaign Management</a></li>
+            <li><a href="/seo-aeo-management/">SEO &amp; AEO Management</a></li>
           </ul>
         </li>
         <li class="nav-has-dropdown">
@@ -377,9 +389,9 @@
 
     <!-- HERO -->
     <section class="svc-hero">
-      <div class="badge">Campaign Management</div>
+      <div class="badge">PPC Campaign Management</div>
       <h1>PPC <span class="highlight">Campaign Management</span></h1>
-      <p class="sub">Full-service paid advertising management across Google, ChatGPT, Meta, LinkedIn and TikTok Ads. From strategy and account setup to optimisation and reporting.</p>
+      <p class="sub">Full-service PPC campaign management across ALL performance marketing channels. Optimise your accounts and grow your business with confidence.</p>
       <div class="hero-actions">
         <a href="#package-builder" class="btn-svc-primary">Build your package →</a>
         <a href="https://wa.me/6594260742" target="_blank" rel="noopener" class="btn-svc-secondary">Contact us</a>
@@ -400,6 +412,19 @@
       <h2>Build Your <span class="highlight">Performance Marketing Package</span></h2>
       <p>Select the ad channels and add-ons you need. Your estimated monthly investment updates in real time.</p>
 
+      <div class="feature-btns">
+        <button type="button" class="feature-btn" id="btn-creative">&#127912; Creative Adaptation</button>
+        <button type="button" class="feature-btn" id="btn-strategic">&#129504; Strategic Consultation</button>
+      </div>
+      <div class="industry-tags">
+        <span class="industry-label">Industries we work with:</span>
+        <span class="industry-tag">SaaS</span>
+        <span class="industry-tag">B2B Lead Generation</span>
+        <span class="industry-tag">B2C Lead Generation</span>
+        <span class="industry-tag">Local Businesses</span>
+        <span class="industry-tag">eCommerce</span>
+      </div>
+
       <div class="builder-wrap">
         <div class="builder-layout">
 
@@ -409,59 +434,59 @@
             <div class="builder-group">
               <div class="builder-group-label">Ad Channels</div>
 
-              <label class="service-check" data-price="450">
-                <input type="checkbox" class="svc-checkbox" data-name="Google Ads" data-price="450" />
+              <label class="service-check" data-price="300">
+                <input type="checkbox" class="svc-checkbox" data-name="Google Ads" data-price="300" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128270;</span>
                 <span class="svc-label">
                   <span class="svc-name">Google Ads</span>
                   <span class="svc-desc">Search, Performance Max &amp; Shopping campaigns</span>
                 </span>
-                <span class="svc-price">$450 USD<small>/mo</small></span>
+                <span class="svc-price">$300 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="450">
-                <input type="checkbox" class="svc-checkbox" data-name="ChatGPT Ads" data-price="450" />
+              <label class="service-check" data-price="300">
+                <input type="checkbox" class="svc-checkbox" data-name="ChatGPT Ads" data-price="300" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128640;</span>
                 <span class="svc-label">
                   <span class="svc-name">ChatGPT Ads</span>
                   <span class="svc-desc">Sponsored placements in OpenAI&#8217;s ChatGPT</span>
                 </span>
-                <span class="svc-price">$450 USD<small>/mo</small></span>
+                <span class="svc-price">$300 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="450">
-                <input type="checkbox" class="svc-checkbox" data-name="Meta Ads" data-price="450" />
+              <label class="service-check" data-price="300">
+                <input type="checkbox" class="svc-checkbox" data-name="Meta Ads" data-price="300" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#127919;</span>
                 <span class="svc-label">
                   <span class="svc-name">Meta Ads</span>
                   <span class="svc-desc">Facebook &amp; Instagram paid campaigns</span>
                 </span>
-                <span class="svc-price">$450 USD<small>/mo</small></span>
+                <span class="svc-price">$300 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="450">
-                <input type="checkbox" class="svc-checkbox" data-name="LinkedIn Ads" data-price="450" />
+              <label class="service-check" data-price="300">
+                <input type="checkbox" class="svc-checkbox" data-name="LinkedIn Ads" data-price="300" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#128188;</span>
                 <span class="svc-label">
                   <span class="svc-name">LinkedIn Ads</span>
                   <span class="svc-desc">Sponsored Content, Lead Gen &amp; Message Ads</span>
                 </span>
-                <span class="svc-price">$450 USD<small>/mo</small></span>
+                <span class="svc-price">$300 USD<small>/mo</small></span>
               </label>
 
-              <label class="service-check" data-price="450">
-                <input type="checkbox" class="svc-checkbox" data-name="TikTok Ads" data-price="450" />
+              <label class="service-check" data-price="300">
+                <input type="checkbox" class="svc-checkbox" data-name="TikTok Ads" data-price="300" />
                 <span class="check-box"></span>
                 <span class="svc-icon">&#127926;</span>
                 <span class="svc-label">
                   <span class="svc-name">TikTok Ads</span>
                   <span class="svc-desc">In-Feed Video, TopView &amp; Spark Ads</span>
                 </span>
-                <span class="svc-price">$450 USD<small>/mo</small></span>
+                <span class="svc-price">$300 USD<small>/mo</small></span>
               </label>
             </div>
 
@@ -711,6 +736,7 @@
     <!-- ABOUT -->
     <section class="content-section" aria-label="About the team">
       <h2>Your Campaign Manager</h2>
+      <p>You will work directly with me at every stage: from the initial audit and strategy session through to daily account management, A/B testing and monthly reporting. I am the only person who touches your campaigns, so there are no handoffs to junior staff, no account shuffling and no gaps in context.</p>
     </section>
     <div class="author-section">
       <a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener">
@@ -818,7 +844,9 @@
       <div class="footer-col">
         <h4>Company</h4>
         <ul>
-              <li><a href="/#contact">Contact</a></li>
+          <li><a href="/ppc-campaign-management/">PPC Campaign Management</a></li>
+          <li><a href="/seo-aeo-management/">SEO &amp; AEO Management</a></li>
+          <li><a href="/#contact">Contact</a></li>
           <li><a href="mailto:hello@xyzlab.com">hello@xyzlab.com</a></li>
           <li><a href="/terms/">Terms &amp; Conditions</a></li>
           <li><a href="/sitemap.xml">Sitemap</a></li>
@@ -896,6 +924,22 @@
     // Year
     var y = document.getElementById('year');
     if (y) y.textContent = new Date().getFullYear();
-  </script>
+  
+    // Feature-btn → toggle add-on checkbox
+    function setupFeatureBtn(btnId, addonName) {
+      var btn = document.getElementById(btnId);
+      if (!btn) return;
+      btn.addEventListener('click', function() {
+        var cb = document.querySelector('.svc-checkbox[data-name="' + addonName + '"]');
+        if (!cb) return;
+        cb.checked = !cb.checked;
+        cb.closest('.service-check').classList.toggle('selected', cb.checked);
+        btn.classList.toggle('active', cb.checked);
+        updateSummary();
+      });
+    }
+    setupFeatureBtn('btn-creative', 'Creative Adaptation');
+    setupFeatureBtn('btn-strategic', 'Strategic Consultation');
+</script>
 </body>
 </html>
