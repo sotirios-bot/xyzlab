@@ -512,28 +512,28 @@
           <h2>Texto del anuncio</h2>
 
           <div class="field-group">
-            <label for="f-url">Final URL</label>
+            <label for="f-url">URL Final</label>
             <input type="url" id="f-url" placeholder="https://yourwebsite.com" />
           </div>
 
-          <div class="section-divider">Display URL</div>
+          <div class="section-divider">URL de visualización</div>
 
           <div class="field-group">
-            <label for="f-display">Display domain</label>
+            <label for="f-display">Dominio de visualización</label>
             <input type="text" id="f-display" placeholder="yourwebsite.com" />
-            <span class="field-helper">Shown in the ad - doesn't have to match the final URL</span>
+            <span class="field-helper">Se muestra en el anuncio — no tiene que coincidir con la URL final</span>
           </div>
 
           <div class="field-row">
             <div class="field-group">
-              <label for="f-path1">Path 1</label>
+              <label for="f-path1">Ruta 1</label>
               <div class="char-wrap">
                 <input type="text" id="f-path1" placeholder="services" maxlength="15" />
                 <span class="char-counter" id="cnt-path1">0/15</span>
               </div>
             </div>
             <div class="field-group">
-              <label for="f-path2">Path 2</label>
+              <label for="f-path2">Ruta 2</label>
               <div class="char-wrap">
                 <input type="text" id="f-path2" placeholder="google-ads" maxlength="15" />
                 <span class="char-counter" id="cnt-path2">0/15</span>
@@ -541,43 +541,43 @@
             </div>
           </div>
 
-          <div class="section-divider">Headlines</div>
+          <div class="section-divider">Titulares</div>
 
           <div class="field-group">
-            <label for="f-h1">Headline 1</label>
+            <label for="f-h1">Titular 1</label>
             <div class="char-wrap">
-              <input type="text" id="f-h1" placeholder="Your main headline" maxlength="30" />
+              <input type="text" id="f-h1" placeholder="Tu titular principal" maxlength="30" />
               <span class="char-counter" id="cnt-h1">0/30</span>
             </div>
           </div>
           <div class="field-group">
-            <label for="f-h2">Headline 2</label>
+            <label for="f-h2">Titular 2</label>
             <div class="char-wrap">
-              <input type="text" id="f-h2" placeholder="Second headline" maxlength="30" />
+              <input type="text" id="f-h2" placeholder="Segundo titular" maxlength="30" />
               <span class="char-counter" id="cnt-h2">0/30</span>
             </div>
           </div>
           <div class="field-group">
-            <label for="f-h3">Headline 3</label>
+            <label for="f-h3">Titular 3</label>
             <div class="char-wrap">
-              <input type="text" id="f-h3" placeholder="Third headline" maxlength="30" />
+              <input type="text" id="f-h3" placeholder="Tercer titular" maxlength="30" />
               <span class="char-counter" id="cnt-h3">0/30</span>
             </div>
           </div>
 
-          <div class="section-divider">Descriptions</div>
+          <div class="section-divider">Descripciones</div>
 
           <div class="field-group">
-            <label for="f-d1">Description 1</label>
+            <label for="f-d1">Descripción 1</label>
             <div class="char-wrap">
-              <textarea id="f-d1" placeholder="Your first description line - up to 90 characters" maxlength="90"></textarea>
+              <textarea id="f-d1" placeholder="Tu primera línea de descripción — hasta 90 caracteres" maxlength="90"></textarea>
               <span class="char-counter" id="cnt-d1">0/90</span>
             </div>
           </div>
           <div class="field-group">
-            <label for="f-d2">Description 2</label>
+            <label for="f-d2">Descripción 2</label>
             <div class="char-wrap">
-              <textarea id="f-d2" placeholder="Your second description line - up to 90 characters" maxlength="90"></textarea>
+              <textarea id="f-d2" placeholder="Tu segunda línea de descripción — hasta 90 caracteres" maxlength="90"></textarea>
               <span class="char-counter" id="cnt-d2">0/90</span>
             </div>
           </div>
@@ -585,7 +585,7 @@
 
         <!-- PREVIEW -->
         <div class="preview-panel">
-          <div class="preview-label">Live preview</div>
+          <div class="preview-label">Vista previa</div>
           <div class="serp-card">
             <div class="serp-sponsored">Sponsored</div>
             <div class="serp-headline" id="prev-headlines">
@@ -596,7 +596,7 @@
               <span class="ph">Headline 3</span>
             </div>
             <div class="serp-url" id="prev-url"><span class="ph">yourwebsite.com › services › google-ads</span></div>
-            <div class="serp-desc" id="prev-desc"><span class="ph">Your description will appear here as you type…</span></div>
+            <div class="serp-desc" id="prev-desc"><span class="ph">Tu descripción aparecerá aquí mientras escribes…</span></div>
           </div>
           <button class="png-download-btn" id="btn-png-dl" onclick="downloadPreviewPng()">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -900,7 +900,7 @@
       if (d1) descParts.push(esc(d1));
       if (d2) descParts.push(esc(d2));
       document.getElementById('prev-desc').innerHTML =
-        descParts.length ? descParts.join(' ') : '<span class="ph">Your description will appear here as you type…</span>';
+        descParts.length ? descParts.join(' ') : '<span class="ph">Tu descripción aparecerá aquí mientras escribes…</span>';
     }
 
     // Wire up all inputs
