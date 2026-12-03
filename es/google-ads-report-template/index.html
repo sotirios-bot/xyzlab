@@ -509,10 +509,7 @@
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
 
   /* Language switcher */
-  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
-  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
-  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
-  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
   </style>
 </head>
 <body>
@@ -581,6 +578,7 @@
       <a href="/">Inicio</a><span>›</span>Plantilla de Informe Google Ads
     </nav>
     <div class="lang-switcher">
+      <span class="lang-label">🌐 Cambiar idioma:</span>
       <a href="/google-ads-report-template/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
       <a href="/es/google-ads-report-template/" class="lang-btn active" hreflang="es">🇪🇸 ES</a>
       <a href="/pt/google-ads-report-template/" class="lang-btn" hreflang="pt">🇧🇷 PT</a>
@@ -597,7 +595,7 @@
       <!-- DOWNLOAD FORM -->
       <div class="download-box" id="download-form">
         <h2>Descarga el informe de Google Ads</h2>
-        <p class="dl-sub">Google Sheets &amp; Excel compatible</p>
+        <p class="dl-sub">Compatible con Google Sheets y Excel</p>
         <form id="form-download" novalidate>
           <div class="dl-field">
             <label for="dl-email">Tu correo electrónico:</label>
@@ -619,10 +617,10 @@
     <div class="takeaways">
       <h2>Lo que te encantará del informe de Google Ads</h2>
       <ul>
-        <li><strong>Track all key Google Ads metrics</strong></li>
-        <li><strong>Pre-built monthly, campaign and search terms breakdown views</strong>, ready to populate</li>
-        <li><strong>Works with both Google Sheets and Microsoft Excel</strong>, no extra tools required</li>
-        <li><strong>Free to download and customise</strong>, no login, no credit card</li>
+        <li><strong>Rastrea todas las métricas clave de Google Ads</strong></li>
+        <li><strong>Vistas mensuales, de campañas y de términos de búsqueda preconfiguradas</strong>, listas para completar</li>
+        <li><strong>Compatible con Google Sheets y Microsoft Excel</strong>, sin herramientas adicionales</li>
+        <li><strong>Gratis para descargar y personalizar</strong>, sin registro, sin tarjeta de crédito</li>
       </ul>
     </div>
 
@@ -633,18 +631,18 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">📈</div>
-          <h3>Monthly Performance</h3>
-          <p>Month-by-month trend view of impressions, clicks, CTR, conversions and CPA , spot what's improving and what needs attention.</p>
+          <h3>Rendimiento Mensual</h3>
+          <p>Vista de tendencia mes a mes de impresiones, clics, CTR, conversiones y CPA, identifica qué mejora y qué necesita atención.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📊</div>
-          <h3>Campaign Performance</h3>
-          <p>One row per campaign showing impressions, impression share, clicks, Avg. CTR, Avg. CPC, conversions, conversion rate, cost per conversion and cost.</p>
+          <h3>Rendimiento de Campaña</h3>
+          <p>Una fila por campaña con impresiones, cuota de impresiones, clics, CTR promedio, CPC promedio, conversiones, tasa de conversión, coste por conversión y coste.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🔑</div>
-          <h3>Search Terms Performance</h3>
-          <p>Breakdown by search term , identify converting queries, spot wasted spend and find negative keyword opportunities.</p>
+          <h3>Rendimiento de Términos de Búsqueda</h3>
+          <p>Desglose por término de búsqueda: identifica consultas que convierten, detecta gasto ineficiente y encuentra oportunidades de palabras clave negativas.</p>
         </div>
       </div>
     </section>
@@ -655,34 +653,34 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">🧑‍💼</div>
-          <h3>Freelance PPC managers</h3>
-          <p>A consistent, professional reporting format to send clients each month , without building it from scratch.</p>
+          <h3>Gestores PPC freelance</h3>
+          <p>Un formato de informe profesional y consistente para enviar a clientes cada mes, sin tener que crearlo desde cero.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏢</div>
-          <h3>In-house marketing teams</h3>
-          <p>A lightweight alternative to paid reporting tools , free, flexible and easy to customise for your workflow.</p>
+          <h3>Equipos de marketing internos</h3>
+          <p>Una alternativa ligera a las herramientas de informes de pago: gratuita, flexible y fácil de personalizar para tu flujo de trabajo.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏗️</div>
-          <h3>Agency teams</h3>
-          <p>A white-label starting point you can adapt per client and brand with your own logo and colours.</p>
+          <h3>Equipos de agencia</h3>
+          <p>Un punto de partida en blanco que puedes adaptar por cliente y marca con tu propio logo y colores.</p>
         </div>
       
         <div class="include-card">
           <div class="ic-icon">🛒</div>
-          <h3>E-commerce marketers</h3>
-          <p>Track Shopping, Search and Performance Max results in one place with ROAS and cost-per-sale at a glance.</p>
+          <h3>Especialistas en e-commerce</h3>
+          <p>Rastrea los resultados de Shopping, Search y Performance Max en un solo lugar con ROAS y coste por venta a la vista.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🎯</div>
-          <h3>Lead gen teams</h3>
-          <p>Monitor conversion rate, CPA and lead volume from Google Search campaigns month over month.</p>
+          <h3>Equipos de generación de leads</h3>
+          <p>Monitoriza la tasa de conversión, CPA y volumen de leads de campañas de Google Search mes a mes.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🎓</div>
-          <h3>Marketing students &amp; juniors</h3>
-          <p>Learn how to structure and present Google Ads results professionally with a ready-made reporting format.</p>
+          <h3>Estudiantes y juniors de marketing</h3>
+          <p>Aprende a estructurar y presentar los resultados de Google Ads de forma profesional con un formato de informe listo para usar.</p>
         </div>
       </div>
     </section>
@@ -693,23 +691,23 @@
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-num">1</div>
-          <h3>Download and open</h3>
-          <p>Enter your email above and open the file in Google Sheets or Excel. Make a copy before editing so you always have the original.</p>
+          <h3>Descargar y abrir</h3>
+          <p>Introduce tu email arriba y abre el archivo en Google Sheets o Excel. Haz una copia antes de editar para conservar siempre el original.</p>
         </div>
         <div class="step-card">
           <div class="step-num">2</div>
-          <h3>Export your campaign data</h3>
-          <p>In Google Ads, go to Campaigns → Reports and export a campaign performance report as CSV, then paste it into the corresponding tab.</p>
+          <h3>Exportar los datos de tu campaña</h3>
+          <p>En Google Ads, ve a Campañas → Informes y exporta un informe de rendimiento de campaña en CSV, luego pégalo en la pestaña correspondiente.</p>
         </div>
         <div class="step-card">
           <div class="step-num">3</div>
-          <h3>Update date range and goals</h3>
-          <p>Change the reporting period header on the Monthly Performance tab. Add your target CPA so the template can flag when campaigns are off track.</p>
+          <h3>Actualizar el período y los objetivos</h3>
+          <p>Cambia el encabezado del período de informe en la pestaña de Rendimiento Mensual. Añade tu CPA objetivo para que la plantilla pueda indicar cuándo las campañas se desvían.</p>
         </div>
         <div class="step-card">
           <div class="step-num">4</div>
-          <h3>Share the client summary</h3>
-          <p>Navigate to the Client Summary tab , export as PDF or share the Google Sheet link with view-only access for clean client delivery.</p>
+          <h3>Compartir el resumen del cliente</h3>
+          <p>Ve a la pestaña Resumen del Cliente, exporta como PDF o comparte el enlace de Google Sheets con acceso de solo lectura para una entrega limpia al cliente.</p>
         </div>
       </div>
     </section>
@@ -721,18 +719,18 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">✍️</div>
-          <h3>Write the performance summary</h3>
-          <p>Paste your top-line numbers and ask AI to draft a one-paragraph executive summary for the client.</p>
+          <h3>Redactar el resumen de rendimiento</h3>
+          <p>Pega tus cifras principales y pide a la IA que redacte un resumen ejecutivo de un párrafo para el cliente.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🔍</div>
-          <h3>Spot anomalies in the data</h3>
-          <p>Share your campaign metrics and ask AI to flag unusual CPA spikes, CTR drops or budget pacing issues.</p>
+          <h3>Detectar anomalías en los datos</h3>
+          <p>Comparte tus métricas de campaña y pide a la IA que señale picos inusuales de CPA, caídas de CTR o problemas de ritmo de presupuesto.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">💡</div>
-          <h3>Generate optimisation suggestions</h3>
-          <p>Ask AI to suggest bid strategy adjustments, negative keywords or ad copy improvements based on the numbers.</p>
+          <h3>Generar sugerencias de optimización</h3>
+          <p>Pide a la IA que sugiera ajustes de estrategia de puja, palabras clave negativas o mejoras en el texto de los anuncios basándose en los datos.</p>
         </div>
       </div>
     </section>
@@ -744,21 +742,21 @@
       <div class="includes-grid" style="margin-top:1rem;">
         <div class="include-card">
           <div class="ic-icon">🏢</div>
-          <h3>For B2B</h3>
-          <p>Impressions, Clicks, CTR, Avg. CPC, Conversions, Cost per Lead, Quality Score.</p>
+          <h3>Para B2B</h3>
+          <p>Impresiones, Clics, CTR, CPC promedio, Conversiones, Coste por Lead, Nivel de calidad.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🛒</div>
-          <h3>For B2C / eCommerce</h3>
-          <p>Conversion Rate, CPA, Transactions, Impression Share, Shopping vs Search breakdown.</p>
+          <h3>Para B2C / eCommerce</h3>
+          <p>Tasa de conversión, CPA, Transacciones, Cuota de impresiones, desglose Shopping vs Search.</p>
         </div>
       </div>
       <div class="takeaways" style="margin-top:1.25rem;">
         <h2>Todo informe de Google Ads también debe incluir</h2>
         <ul>
-          <li>Campaign budget vs spend</li>
-          <li>Top-performing keywords</li>
-          <li>Week-over-week trend</li>
+          <li>Presupuesto de campaña vs gasto</li>
+          <li>Palabras clave de mayor rendimiento</li>
+          <li>Tendencia semana a semana</li>
         </ul>
       </div>
       <p style="margin-top:1rem;">For the full list of reportable columns in Google Ads, see the official <a href="https://support.google.com/google-ads/answer/2404037" target="_blank" rel="noopener">Google Ads reporting overview</a>.</p>
@@ -837,18 +835,18 @@
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
-          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
-          <div class="slc-desc">Full-service PPC campaign management</div>
+          <div class="slc-name"><strong>Gestión de Campañas PPC</strong></div>
+          <div class="slc-desc">Gestión integral de campañas PPC</div>
         </a>
         <a href="/seo-aeo-management/" class="service-link-card">
           <div class="slc-icon">&#128269;</div>
-          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
-          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+          <div class="slc-name"><strong>Gestión de SEO y AEO</strong></div>
+          <div class="slc-desc">SEO integral y optimización para motores de respuesta en buscadores y asistentes IA</div>
         </a>
         <a href="/performance-marketing-training/" class="service-link-card">
           <div class="slc-icon">&#127891;</div>
-          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
-          <div class="slc-desc">Live training sessions for teams and marketers</div>
+          <div class="slc-name"><strong>Formación en Marketing de Rendimiento</strong></div>
+          <div class="slc-desc">Sesiones de formación en directo para equipos y profesionales del marketing</div>
         </a>
       </div>
     </section>

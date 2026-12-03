@@ -231,10 +231,7 @@
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
 
   /* Language switcher */
-  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
-  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
-  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
-  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
   </style>
 </head>
 <body>
@@ -293,6 +290,7 @@
       <a href="/">Início</a><span>›</span>Modelo de Relatório GA4
     </nav>
     <div class="lang-switcher">
+      <span class="lang-label">🌐 Mudar idioma:</span>
       <a href="/google-analytics-report-template/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
       <a href="/es/google-analytics-report-template/" class="lang-btn" hreflang="es">🇪🇸 ES</a>
       <a href="/pt/google-analytics-report-template/" class="lang-btn active" hreflang="pt">🇧🇷 PT</a>
@@ -307,7 +305,7 @@
 
       <div class="download-box" id="download-form">
         <h2>Baixe o modelo de painel do Google Analytics</h2>
-        <p class="dl-sub">Google Sheets &amp; Excel compatible</p>
+        <p class="dl-sub">Compatível com Google Sheets e Excel</p>
         <form id="form-download" novalidate>
           <div class="dl-field">
             <label for="dl-email">Seu e-mail:</label>
@@ -326,9 +324,9 @@
     <div class="takeaways">
       <h2>O que você vai amar no modelo de painel do Google Analytics</h2>
       <ul>
-        <li><strong>Built specifically for GA4</strong>, tracks all key metrics</li>
-        <li><strong>Monthly, Channel and Source/Medium Performance</strong></li>
-        <li><strong>Free Google Sheets template</strong>, no extra tools required</li>
+        <li><strong>Criado especificamente para GA4</strong>, acompanha todas as métricas-chave</li>
+        <li><strong>Desempenho mensal, por canal e por fonte/meio</strong></li>
+        <li><strong>Modelo gratuito do Google Sheets</strong>, sem ferramentas adicionais</li>
       </ul>
     </div>
 
@@ -336,9 +334,9 @@
       <h2>O que há dentro do modelo</h2>
       <p>The <strong>Google Analytics 4</strong> report template gives digital marketers a structured way to track website traffic, <strong>key events</strong> and <strong>channel performance</strong> across three tabs. Export data from GA4 monthly, paste it into Google Sheets, and your reporting view is ready to share.</p>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">📈</div><h3>Monthly Performance</h3><p>Month-by-month view of key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate.</p></div>
-        <div class="include-card"><div class="ic-icon">📊</div><h3>Channel Performance</h3><p>Breakdown by default channel group , see which channels drive the most sessions, key events and best key event rates.</p></div>
-        <div class="include-card"><div class="ic-icon">🔍</div><h3>Source/Medium Performance</h3><p>Granular view by source and medium , drill into specific traffic sources to compare quality and key event performance.</p></div>
+        <div class="include-card"><div class="ic-icon">📈</div><h3>Desempenho Mensal</h3><p>Visão mês a mês de eventos-chave, taxa de eventos-chave, sessões, usuários totais, usuários recorrentes, tempo médio de engajamento e taxa de rejeição.</p></div>
+        <div class="include-card"><div class="ic-icon">📊</div><h3>Desempenho de Canal</h3><p>Breakdown by default channel group , see which channels drive the most sessions, key events and best key event rates.</p></div>
+        <div class="include-card"><div class="ic-icon">🔍</div><h3>Desempenho de Fonte/Meio</h3><p>Granular view by source and medium , drill into specific traffic sources to compare quality and key event performance.</p></div>
       </div>
     </section>
 
@@ -348,17 +346,17 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">🎯</div>
-          <h3>Conversion metrics</h3>
+          <h3>Métricas de conversão</h3>
           <p><strong>Key Events</strong> — what GA4 calls conversions: purchases, form submissions, sign-ups.<br><br><strong>Key Event Rate</strong> — key events ÷ sessions. How well your traffic converts.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">👥</div>
-          <h3>Audience metrics</h3>
+          <h3>Métricas de audiência</h3>
           <p><strong>Total Users</strong> — unique users in the period, new and returning.<br><br><strong>Returning Users</strong> — users who visited before. A rising share signals retention and brand recall.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📈</div>
-          <h3>Traffic &amp; engagement metrics</h3>
+          <h3>Métricas de tráfego e engajamento</h3>
           <p><strong>Sessions</strong> — total visits, your baseline traffic metric.<br><br><strong>Avg. Engagement Time</strong> — time actively engaged with the page. Better quality signal than raw duration.<br><br><strong>Bounce Rate</strong> — sessions with no engagement event. High on key pages points to relevance or UX issues.</p>
         </div>
       </div>
@@ -369,22 +367,22 @@
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-num">1</div>
-          <h3>Export your GA4 data</h3>
-          <p>In GA4, go to Reports → Acquisition → Traffic acquisition. Set your date range, click the download icon and select "Download CSV". Do the same for the Source/Medium report.</p>
+          <h3>Exportar seus dados do GA4</h3>
+          <p>No GA4, vá para Relatórios → Aquisição → Aquisição de tráfego. Defina seu intervalo de datas, clique no ícone de download e selecione "Baixar CSV". Faça o mesmo para o relatório de Fonte/Meio.</p>
         </div>
         <div class="step-card">
           <div class="step-num">2</div>
-          <h3>Paste data into the tabs</h3>
+          <h3>Colar dados nas abas</h3>
           <p>Open the template in Google Sheets. Paste your traffic data into the Monthly Performance tab, your channel data into Channel Performance and your source/medium data into Source/Medium Performance.</p>
         </div>
         <div class="step-card">
           <div class="step-num">3</div>
-          <h3>Review the dashboard</h3>
+          <h3>Revisar o painel</h3>
           <p>Review Channel Performance and Source/Medium Performance tabs , key event rate, bounce rate and session data are ready to present or export.</p>
         </div>
         <div class="step-card">
           <div class="step-num">4</div>
-          <h3>Share or export</h3>
+          <h3>Compartilhar ou exportar</h3>
           <p>Share the Google Sheet with stakeholders via view-only link, or export as PDF for a clean monthly report.</p>
         </div>
       </div>
@@ -397,17 +395,17 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">✍️</div>
-          <h3>Write the monthly commentary</h3>
-          <p>Paste your KPI tiles and channel breakdown, then ask AI to draft a one-paragraph summary of what changed and what drove it.</p>
+          <h3>Redigir o comentário mensal</h3>
+          <p>Cole seus KPIs e detalhamento de canais, depois peça à IA para redigir um resumo de um parágrafo sobre o que mudou e o que o impulsionou.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🔍</div>
-          <h3>Explain channel performance</h3>
+          <h3>Explicar o desempenho do canal</h3>
           <p>Share your channel table and ask AI to identify which channels are punching above or below their weight on conversions.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">💡</div>
-          <h3>Generate improvement ideas</h3>
+          <h3>Gerar ideias de melhoria</h3>
           <p>Ask AI to suggest actions based on the data - CRO tests, content focus areas, or channel budget shifts.</p>
         </div>
       </div>
@@ -418,33 +416,33 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">📊</div>
-          <h3>Digital marketing managers</h3>
-          <p>Report on traffic, engagement and conversions to leadership with KPI tiles and clear trend charts.</p>
+          <h3>Gestores de marketing digital</h3>
+          <p>Reporte tráfego, engajamento e conversões à liderança com KPIs e gráficos de tendências claros.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🔍</div>
-          <h3>SEO and content teams</h3>
+          <h3>Equipes de SEO e conteúdo</h3>
           <p>Track organic performance, landing page trends and channel-level conversion rates month over month.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏗️</div>
-          <h3>Agencies</h3>
+          <h3>Agências</h3>
           <p>Send branded monthly GA4 reports to clients - export as PDF or share via Google Sheets view-only link.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🧑‍💻</div>
-          <h3>Analysts</h3>
+          <h3>Analistas</h3>
           <p>A pre-built report structure for GA4 from scratch - no need to rebuild it every reporting cycle.</p>
         </div>
       
         <div class="include-card">
           <div class="ic-icon">🛒</div>
-          <h3>E-commerce teams</h3>
+          <h3>Equipes de e-commerce</h3>
           <p>Track traffic, session quality and conversion events across channels with a clean monthly view.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🚀</div>
-          <h3>Founders &amp; business owners</h3>
+          <h3>Fundadores e proprietários de negócios</h3>
           <p>Understand where your website traffic comes from and which channels convert best, without reading raw exports.</p>
         </div>
       </div>
@@ -456,21 +454,21 @@
       <div class="includes-grid" style="margin-top:1rem;">
         <div class="include-card">
           <div class="ic-icon">📊</div>
-          <h3>Traffic &amp; engagement</h3>
-          <p>Sessions, Total Users, Returning Users, Avg. Engagement Time, Bounce Rate.</p>
+          <h3>Tráfego e engajamento</h3>
+          <p>Sessões, Usuários Totais, Usuários Recorrentes, Tempo Médio de Engajamento, Taxa de Rejeição.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🎯</div>
-          <h3>Conversion performance</h3>
-          <p>Key Events, Key Event Rate, by channel group and source/medium.</p>
+          <h3>Desempenho de conversão</h3>
+          <p>Eventos-chave, taxa de eventos-chave, por grupo de canal e fonte/meio.</p>
         </div>
       </div>
       <div class="takeaways" style="margin-top:1.25rem;">
         <h2>Todo relatório GA4 também deve incluir</h2>
         <ul>
-          <li>Month-over-month trend</li>
-          <li>Channel and source/medium breakdown</li>
-          <li>Period comparison (MoM or YoY)</li>
+          <li>Tendência mês a mês</li>
+          <li>Detalhamento por canal e fonte/meio</li>
+          <li>Comparação de períodos (MoM ou YoY)</li>
         </ul>
       </div>
       <p style="margin-top:1rem;">For the official introduction to GA4 reports, see Google&#8217;s <a href="https://support.google.com/analytics/answer/9212670" target="_blank" rel="noopener">GA4 reports overview</a>.</p>
@@ -548,18 +546,18 @@
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
-          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
-          <div class="slc-desc">Full-service PPC campaign management</div>
+          <div class="slc-name"><strong>Gestão de Campanhas PPC</strong></div>
+          <div class="slc-desc">Gestão completa de campanhas PPC</div>
         </a>
         <a href="/seo-aeo-management/" class="service-link-card">
           <div class="slc-icon">&#128269;</div>
-          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
-          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+          <div class="slc-name"><strong>Gestão de SEO e AEO</strong></div>
+          <div class="slc-desc">SEO completo e otimização para motores de resposta em buscadores e assistentes de IA</div>
         </a>
         <a href="/performance-marketing-training/" class="service-link-card">
           <div class="slc-icon">&#127891;</div>
-          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
-          <div class="slc-desc">Live training sessions for teams and marketers</div>
+          <div class="slc-name"><strong>Treinamento em Marketing de Desempenho</strong></div>
+          <div class="slc-desc">Sessões de treinamento ao vivo para equipes e profissionais de marketing</div>
         </a>
       </div>
     </section>

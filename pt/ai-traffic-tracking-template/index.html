@@ -236,10 +236,7 @@
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
 
   /* Language switcher */
-  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
-  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
-  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
-  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
   </style>
 </head>
 <body>
@@ -298,6 +295,7 @@
       <a href="/">Início</a><span>›</span>Rastreamento de Tráfego IA
     </nav>
     <div class="lang-switcher">
+      <span class="lang-label">🌐 Mudar idioma:</span>
       <a href="/ai-traffic-tracking-template/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
       <a href="/es/ai-traffic-tracking-template/" class="lang-btn" hreflang="es">🇪🇸 ES</a>
       <a href="/pt/ai-traffic-tracking-template/" class="lang-btn active" hreflang="pt">🇧🇷 PT</a>
@@ -312,7 +310,7 @@
 
       <div class="download-box" id="download-form">
         <h2>Baixe o modelo de rastreamento de tráfego de IA</h2>
-        <p class="dl-sub">Google Sheets &amp; Excel compatible</p>
+        <p class="dl-sub">Compatível com Google Sheets e Excel</p>
         <form id="form-download" novalidate>
           <div class="dl-field">
             <label for="dl-email">Seu e-mail:</label>
@@ -331,49 +329,49 @@
     <div class="takeaways">
       <h2>O que você vai amar no modelo de tráfego de IA</h2>
       <ul>
-        <li><strong>Track AI traffic</strong> from all AI tools in Google Analytics</li>
-        <li><strong>Ready-made GA4 report</strong> you can easily use</li>
-        <li><strong>Free to download</strong></li>
+        <li><strong>Acompanhe o tráfego IA</strong> de todas as ferramentas de IA no Google Analytics</li>
+        <li><strong>Relatório GA4 pronto para usar</strong> que você pode usar facilmente</li>
+        <li><strong>Gratuito para baixar</strong></li>
       </ul>
     </div>
 
     <section class="content-section" aria-label="What's inside">
       <h2>O que há dentro do modelo</h2>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">📈</div><h3>Monthly Performance</h3><p>Month-by-month view of key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate from AI traffic sources.</p></div>
-        <div class="include-card"><div class="ic-icon">🌐</div><h3>AI Traffic Source Performance</h3><p>Breakdown by AI source (ChatGPT, Perplexity, Claude, Gemini, Copilot and others) , compare quality and key event rate across platforms.</p></div>
+        <div class="include-card"><div class="ic-icon">📈</div><h3>Desempenho Mensal</h3><p>Visão mês a mês de eventos-chave, taxa de eventos-chave, sessões, usuários totais, usuários recorrentes, tempo médio de engajamento e taxa de rejeição de fontes de tráfego IA.</p></div>
+        <div class="include-card"><div class="ic-icon">🌐</div><h3>Desempenho de Fontes de Tráfego IA</h3><p>Breakdown by AI source (ChatGPT, Perplexity, Claude, Gemini, Copilot and others) , compare quality and key event rate across platforms.</p></div>
       </div>
     </section>
 
     <section class="content-section">
       <h2>Como rastrear o tráfego de IA no GA4 (passo a passo)</h2>
       <div class="steps-grid">
-        <div class="step-card"><div class="step-num">1</div><h3>Download and open the template</h3><p>The template has two tabs: Monthly Performance and AI Traffic Source Performance. Set up your GA4 AI Assistants channel group first so the data flows correctly.</p></div>
-        <div class="step-card"><div class="step-num">2</div><h3>Create the AI Assistants channel group</h3><p>Go to Admin &gt; Data Settings &gt; Channel Groups &gt; Create new. Paste the regex from the Regex Rule Sheet into the Source filter. Name the channel "AI Assistants".</p></div>
-        <div class="step-card"><div class="step-num">3</div><h3>Verify the setup</h3><p>In GA4, go to Reports &gt; Acquisition &gt; Traffic acquisition and switch to Session default channel group. AI Assistants will appear as a row once you have AI traffic.</p></div>
-        <div class="step-card"><div class="step-num">4</div><h3>Track monthly in the report sheet</h3><p>Copy your AI Assistants data from GA4 each month and paste it into the Monthly Report Sheet to track trends over time.</p></div>
+        <div class="step-card"><div class="step-num">1</div><h3>Baixar e abrir o modelo</h3><p>O modelo tem duas abas: Desempenho Mensal e Desempenho de Fontes de Tráfego IA. Configure primeiro seu grupo de canal de Assistentes de IA no GA4 para que os dados fluam corretamente.</p></div>
+        <div class="step-card"><div class="step-num">2</div><h3>Criar o grupo de canal de Assistentes de IA</h3><p>Go to Admin &gt; Data Settings &gt; Channel Groups &gt; Create new. Paste the regex from the Regex Rule Sheet into the Source filter. Name the channel "AI Assistants".</p></div>
+        <div class="step-card"><div class="step-num">3</div><h3>Verificar a configuração</h3><p>In GA4, go to Reports &gt; Acquisition &gt; Traffic acquisition and switch to Session default channel group. AI Assistants will appear as a row once you have AI traffic.</p></div>
+        <div class="step-card"><div class="step-num">4</div><h3>Registrar mensalmente na planilha de relatório</h3><p>Copy your AI Assistants data from GA4 each month and paste it into the Monthly Report Sheet to track trends over time.</p></div>
       </div>
     </section>
 
     <section class="content-section" aria-label="Use AI with this template">
       <h2>Como usar IA com este modelo</h2>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">🤖</div><h3>Build your regex</h3><p>Ask Claude or ChatGPT to generate a regex that matches new AI referral domains as they emerge.</p></div>
-        <div class="include-card"><div class="ic-icon">📊</div><h3>Interpret your data</h3><p>Paste your monthly AI traffic numbers into an AI and ask it to identify trends and explain changes.</p></div>
-        <div class="include-card"><div class="ic-icon">📝</div><h3>Create report commentary</h3><p>Use AI to write the narrative for your AI traffic section in monthly client or leadership reports.</p></div>
+        <div class="include-card"><div class="ic-icon">🤖</div><h3>Construa seu regex</h3><p>Peça ao Claude ou ChatGPT para gerar um regex que corresponda a novos domínios de referência de IA à medida que surgirem.</p></div>
+        <div class="include-card"><div class="ic-icon">📊</div><h3>Interpretar seus dados</h3><p>Paste your monthly AI traffic numbers into an AI and ask it to identify trends and explain changes.</p></div>
+        <div class="include-card"><div class="ic-icon">📝</div><h3>Criar comentários do relatório</h3><p>Use AI to write the narrative for your AI traffic section in monthly client or leadership reports.</p></div>
       </div>
     </section>
 
     <section class="content-section" aria-label="Who this template is for">
       <h2>Para quem é o modelo de rastreamento de tráfego de IA?</h2>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">📊</div><h3>SEOs &amp; Content Marketers</h3><p>Measure the impact of AEO efforts on referral traffic with a clean, channel-level view in GA4.</p></div>
-        <div class="include-card"><div class="ic-icon">🔧</div><h3>Analytics Practitioners</h3><p>Get a ready-made GA4 AI channel group with regex - no need to build the setup from scratch.</p></div>
-        <div class="include-card"><div class="ic-icon">🏢</div><h3>Digital Agencies</h3><p>Add AI traffic as a standard channel in monthly client reports alongside organic and paid.</p></div>
-        <div class="include-card"><div class="ic-icon">📋</div><h3>Marketing Leads</h3><p>Report AI-referred traffic to leadership with the same structure as other acquisition channels.</p></div>
+        <div class="include-card"><div class="ic-icon">📊</div><h3>SEOs e Especialistas em Conteúdo</h3><p>Meça o impacto dos esforços de AEO no tráfego de referência com uma visão limpa por canal no GA4.</p></div>
+        <div class="include-card"><div class="ic-icon">🔧</div><h3>Profissionais de Análise</h3><p>Get a ready-made GA4 AI channel group with regex - no need to build the setup from scratch.</p></div>
+        <div class="include-card"><div class="ic-icon">🏢</div><h3>Agências Digitais</h3><p>Add AI traffic as a standard channel in monthly client reports alongside organic and paid.</p></div>
+        <div class="include-card"><div class="ic-icon">📋</div><h3>Líderes de Marketing</h3><p>Report AI-referred traffic to leadership with the same structure as other acquisition channels.</p></div>
       
-        <div class="include-card"><div class="ic-icon">🚀</div><h3>Founders &amp; CMOs</h3><p>Understand what share of your website traffic is now coming from AI assistants and how it trends over time.</p></div>
-        <div class="include-card"><div class="ic-icon">🛒</div><h3>E-commerce teams</h3><p>Track AI-referred visitors and compare conversion behaviour to organic, paid and other acquisition channels.</p></div>
+        <div class="include-card"><div class="ic-icon">🚀</div><h3>Fundadores e CMOs</h3><p>Understand what share of your website traffic is now coming from AI assistants and how it trends over time.</p></div>
+        <div class="include-card"><div class="ic-icon">🛒</div><h3>Equipes de e-commerce</h3><p>Track AI-referred visitors and compare conversion behaviour to organic, paid and other acquisition channels.</p></div>
       </div>
     </section>
 
@@ -383,21 +381,21 @@
       <div class="includes-grid" style="margin-top:1rem;">
         <div class="include-card">
           <div class="ic-icon">⚙️</div>
-          <h3>Attribution setup</h3>
-          <p>Custom channel group, regex rule capturing all major AI domains, UTM parameter recognition.</p>
+          <h3>Configuração de atribuição</h3>
+          <p>Grupo de canal personalizado, regra regex capturando todos os principais domínios de IA, reconhecimento de parâmetros UTM.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📈</div>
-          <h3>Quality metrics</h3>
+          <h3>Métricas de qualidade</h3>
           <p>Key event rate, bounce rate, avg. engagement time and landing page breakdown from AI traffic.</p>
         </div>
       </div>
       <div class="takeaways" style="margin-top:1.25rem;">
         <h2>Toda configuração de rastreamento de tráfego de IA também deve incluir</h2>
         <ul>
-          <li>Monthly tracking log to spot trends over time</li>
-          <li>Comparison against organic search performance</li>
-          <li>New AI sources column to add as they emerge</li>
+          <li>Registro de acompanhamento mensal para identificar tendências ao longo do tempo</li>
+          <li>Comparação com o desempenho da pesquisa orgânica</li>
+          <li>Coluna de novas fontes de IA para adicionar à medida que surgirem</li>
         </ul>
       </div>
       <p style="margin-top:1rem;">For the official guide to custom channel groups in GA4, see the <a href="https://support.google.com/analytics" target="_blank" rel="noopener">Google Analytics Help Centre</a>.</p>
@@ -475,18 +473,18 @@
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
-          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
-          <div class="slc-desc">Full-service PPC campaign management</div>
+          <div class="slc-name"><strong>Gestão de Campanhas PPC</strong></div>
+          <div class="slc-desc">Gestão completa de campanhas PPC</div>
         </a>
         <a href="/seo-aeo-management/" class="service-link-card">
           <div class="slc-icon">&#128269;</div>
-          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
-          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+          <div class="slc-name"><strong>Gestão de SEO e AEO</strong></div>
+          <div class="slc-desc">SEO completo e otimização para motores de resposta em buscadores e assistentes de IA</div>
         </a>
         <a href="/performance-marketing-training/" class="service-link-card">
           <div class="slc-icon">&#127891;</div>
-          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
-          <div class="slc-desc">Live training sessions for teams and marketers</div>
+          <div class="slc-name"><strong>Treinamento em Marketing de Desempenho</strong></div>
+          <div class="slc-desc">Sessões de treinamento ao vivo para equipes e profissionais de marketing</div>
         </a>
       </div>
     </section>

@@ -236,10 +236,7 @@
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
 
   /* Language switcher */
-  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
-  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
-  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
-  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
   </style>
 </head>
 <body>
@@ -298,6 +295,7 @@
       <a href="/">Startseite</a><span>›</span>KI-Traffic-Tracking-Vorlage
     </nav>
     <div class="lang-switcher">
+      <span class="lang-label">🌐 Sprache ändern:</span>
       <a href="/ai-traffic-tracking-template/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
       <a href="/es/ai-traffic-tracking-template/" class="lang-btn" hreflang="es">🇪🇸 ES</a>
       <a href="/pt/ai-traffic-tracking-template/" class="lang-btn" hreflang="pt">🇧🇷 PT</a>
@@ -312,7 +310,7 @@
 
       <div class="download-box" id="download-form">
         <h2>KI-Traffic-Tracking-Vorlage herunterladen</h2>
-        <p class="dl-sub">Google Sheets &amp; Excel compatible</p>
+        <p class="dl-sub">Kompatibel mit Google Sheets und Excel</p>
         <form id="form-download" novalidate>
           <div class="dl-field">
             <label for="dl-email">Ihre E-Mail:</label>
@@ -331,49 +329,49 @@
     <div class="takeaways">
       <h2>Was Sie an der KI-Traffic-Tracking-Vorlage lieben werden</h2>
       <ul>
-        <li><strong>Track AI traffic</strong> from all AI tools in Google Analytics</li>
-        <li><strong>Ready-made GA4 report</strong> you can easily use</li>
-        <li><strong>Free to download</strong></li>
+        <li><strong>KI-Traffic</strong> aller KI-Tools in Google Analytics verfolgen</li>
+        <li><strong>Fertiger GA4-Bericht</strong>, den Sie einfach nutzen können</li>
+        <li><strong>Kostenlos herunterladen</strong></li>
       </ul>
     </div>
 
     <section class="content-section" aria-label="What's inside">
       <h2>Was in der Vorlage enthalten ist</h2>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">📈</div><h3>Monthly Performance</h3><p>Month-by-month view of key events, key event rate, sessions, total users, returning users, avg. engagement time and bounce rate from AI traffic sources.</p></div>
-        <div class="include-card"><div class="ic-icon">🌐</div><h3>AI Traffic Source Performance</h3><p>Breakdown by AI source (ChatGPT, Perplexity, Claude, Gemini, Copilot and others) , compare quality and key event rate across platforms.</p></div>
+        <div class="include-card"><div class="ic-icon">📈</div><h3>Monatliche Performance</h3><p>Monatliche Ansicht von Schlüsselereignissen, Schlüsselereignisrate, Sitzungen, Gesamtnutzern, wiederkehrenden Nutzern, durchschn. Engagement-Zeit und Absprungrate aus KI-Traffic-Quellen.</p></div>
+        <div class="include-card"><div class="ic-icon">🌐</div><h3>KI-Traffic-Quellen-Performance</h3><p>Breakdown by AI source (ChatGPT, Perplexity, Claude, Gemini, Copilot and others) , compare quality and key event rate across platforms.</p></div>
       </div>
     </section>
 
     <section class="content-section">
       <h2>So verfolgen Sie KI-Traffic in GA4 (Schritt für Schritt)</h2>
       <div class="steps-grid">
-        <div class="step-card"><div class="step-num">1</div><h3>Download and open the template</h3><p>The template has two tabs: Monthly Performance and AI Traffic Source Performance. Set up your GA4 AI Assistants channel group first so the data flows correctly.</p></div>
-        <div class="step-card"><div class="step-num">2</div><h3>Create the AI Assistants channel group</h3><p>Go to Admin &gt; Data Settings &gt; Channel Groups &gt; Create new. Paste the regex from the Regex Rule Sheet into the Source filter. Name the channel "AI Assistants".</p></div>
-        <div class="step-card"><div class="step-num">3</div><h3>Verify the setup</h3><p>In GA4, go to Reports &gt; Acquisition &gt; Traffic acquisition and switch to Session default channel group. AI Assistants will appear as a row once you have AI traffic.</p></div>
-        <div class="step-card"><div class="step-num">4</div><h3>Track monthly in the report sheet</h3><p>Copy your AI Assistants data from GA4 each month and paste it into the Monthly Report Sheet to track trends over time.</p></div>
+        <div class="step-card"><div class="step-num">1</div><h3>Vorlage herunterladen und öffnen</h3><p>Die Vorlage hat zwei Tabs: Monatliche Performance und KI-Traffic-Quellen-Performance. Richten Sie zunächst Ihre GA4-KI-Assistenten-Kanalgruppe ein, damit die Daten korrekt fließen.</p></div>
+        <div class="step-card"><div class="step-num">2</div><h3>KI-Assistenten-Kanalgruppe erstellen</h3><p>Go to Admin &gt; Data Settings &gt; Channel Groups &gt; Create new. Paste the regex from the Regex Rule Sheet into the Source filter. Name the channel "AI Assistants".</p></div>
+        <div class="step-card"><div class="step-num">3</div><h3>Setup überprüfen</h3><p>In GA4, go to Reports &gt; Acquisition &gt; Traffic acquisition and switch to Session default channel group. AI Assistants will appear as a row once you have AI traffic.</p></div>
+        <div class="step-card"><div class="step-num">4</div><h3>Monatlich im Berichtsblatt erfassen</h3><p>Copy your AI Assistants data from GA4 each month and paste it into the Monthly Report Sheet to track trends over time.</p></div>
       </div>
     </section>
 
     <section class="content-section" aria-label="Use AI with this template">
       <h2>So verwenden Sie KI mit dieser Vorlage</h2>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">🤖</div><h3>Build your regex</h3><p>Ask Claude or ChatGPT to generate a regex that matches new AI referral domains as they emerge.</p></div>
-        <div class="include-card"><div class="ic-icon">📊</div><h3>Interpret your data</h3><p>Paste your monthly AI traffic numbers into an AI and ask it to identify trends and explain changes.</p></div>
-        <div class="include-card"><div class="ic-icon">📝</div><h3>Create report commentary</h3><p>Use AI to write the narrative for your AI traffic section in monthly client or leadership reports.</p></div>
+        <div class="include-card"><div class="ic-icon">🤖</div><h3>Regex erstellen</h3><p>Bitten Sie Claude oder ChatGPT, einen Regex zu generieren, der neue KI-Referral-Domains erfasst, sobald diese entstehen.</p></div>
+        <div class="include-card"><div class="ic-icon">📊</div><h3>Daten interpretieren</h3><p>Paste your monthly AI traffic numbers into an AI and ask it to identify trends and explain changes.</p></div>
+        <div class="include-card"><div class="ic-icon">📝</div><h3>Report-Kommentar erstellen</h3><p>Use AI to write the narrative for your AI traffic section in monthly client or leadership reports.</p></div>
       </div>
     </section>
 
     <section class="content-section" aria-label="Who this template is for">
       <h2>Für wen ist die KI-Traffic-Tracking-Vorlage?</h2>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">📊</div><h3>SEOs &amp; Content Marketers</h3><p>Measure the impact of AEO efforts on referral traffic with a clean, channel-level view in GA4.</p></div>
-        <div class="include-card"><div class="ic-icon">🔧</div><h3>Analytics Practitioners</h3><p>Get a ready-made GA4 AI channel group with regex - no need to build the setup from scratch.</p></div>
-        <div class="include-card"><div class="ic-icon">🏢</div><h3>Digital Agencies</h3><p>Add AI traffic as a standard channel in monthly client reports alongside organic and paid.</p></div>
-        <div class="include-card"><div class="ic-icon">📋</div><h3>Marketing Leads</h3><p>Report AI-referred traffic to leadership with the same structure as other acquisition channels.</p></div>
+        <div class="include-card"><div class="ic-icon">📊</div><h3>SEOs und Content-Marketer</h3><p>Messen Sie den Einfluss von AEO-Maßnahmen auf den Referral-Traffic mit einer sauberen kanalbasierten Ansicht in GA4.</p></div>
+        <div class="include-card"><div class="ic-icon">🔧</div><h3>Analytics-Praktiker</h3><p>Get a ready-made GA4 AI channel group with regex - no need to build the setup from scratch.</p></div>
+        <div class="include-card"><div class="ic-icon">🏢</div><h3>Digitalagenturen</h3><p>Add AI traffic as a standard channel in monthly client reports alongside organic and paid.</p></div>
+        <div class="include-card"><div class="ic-icon">📋</div><h3>Marketing-Leads</h3><p>Report AI-referred traffic to leadership with the same structure as other acquisition channels.</p></div>
       
-        <div class="include-card"><div class="ic-icon">🚀</div><h3>Founders &amp; CMOs</h3><p>Understand what share of your website traffic is now coming from AI assistants and how it trends over time.</p></div>
-        <div class="include-card"><div class="ic-icon">🛒</div><h3>E-commerce teams</h3><p>Track AI-referred visitors and compare conversion behaviour to organic, paid and other acquisition channels.</p></div>
+        <div class="include-card"><div class="ic-icon">🚀</div><h3>Gründer und CMOs</h3><p>Understand what share of your website traffic is now coming from AI assistants and how it trends over time.</p></div>
+        <div class="include-card"><div class="ic-icon">🛒</div><h3>E-Commerce-Teams</h3><p>Track AI-referred visitors and compare conversion behaviour to organic, paid and other acquisition channels.</p></div>
       </div>
     </section>
 
@@ -383,21 +381,21 @@
       <div class="includes-grid" style="margin-top:1rem;">
         <div class="include-card">
           <div class="ic-icon">⚙️</div>
-          <h3>Attribution setup</h3>
-          <p>Custom channel group, regex rule capturing all major AI domains, UTM parameter recognition.</p>
+          <h3>Attributions-Setup</h3>
+          <p>Benutzerdefinierte Kanalgruppe, Regex-Regel zur Erfassung aller wichtigen KI-Domains, UTM-Parameter-Erkennung.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📈</div>
-          <h3>Quality metrics</h3>
+          <h3>Qualitätsmetriken</h3>
           <p>Key event rate, bounce rate, avg. engagement time and landing page breakdown from AI traffic.</p>
         </div>
       </div>
       <div class="takeaways" style="margin-top:1.25rem;">
         <h2>Jedes KI-Traffic-Tracking-Setup sollte auch enthalten</h2>
         <ul>
-          <li>Monthly tracking log to spot trends over time</li>
-          <li>Comparison against organic search performance</li>
-          <li>New AI sources column to add as they emerge</li>
+          <li>Monatliches Tracking-Log zur Erkennung von Trends im Zeitverlauf</li>
+          <li>Vergleich mit der organischen Such-Performance</li>
+          <li>Neue KI-Quellen-Spalte zum Hinzufügen, sobald sie entstehen</li>
         </ul>
       </div>
       <p style="margin-top:1rem;">For the official guide to custom channel groups in GA4, see the <a href="https://support.google.com/analytics" target="_blank" rel="noopener">Google Analytics Help Centre</a>.</p>
@@ -475,18 +473,18 @@
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
-          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
-          <div class="slc-desc">Full-service PPC campaign management</div>
+          <div class="slc-name"><strong>PPC-Kampagnenmanagement</strong></div>
+          <div class="slc-desc">Vollständiges PPC-Kampagnenmanagement</div>
         </a>
         <a href="/seo-aeo-management/" class="service-link-card">
           <div class="slc-icon">&#128269;</div>
-          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
-          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+          <div class="slc-name"><strong>SEO- und AEO-Management</strong></div>
+          <div class="slc-desc">Vollständiges SEO und Answer Engine Optimisation für Suchmaschinen und KI-Assistenten</div>
         </a>
         <a href="/performance-marketing-training/" class="service-link-card">
           <div class="slc-icon">&#127891;</div>
-          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
-          <div class="slc-desc">Live training sessions for teams and marketers</div>
+          <div class="slc-name"><strong>Performance-Marketing-Training</strong></div>
+          <div class="slc-desc">Live-Trainingseinheiten für Teams und Marketer</div>
         </a>
       </div>
     </section>

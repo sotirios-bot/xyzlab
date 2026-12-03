@@ -231,10 +231,7 @@
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
 
   /* Language switcher */
-  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
-  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
-  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
-  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
   </style>
 </head>
 <body>
@@ -293,6 +290,7 @@
       <a href="/">Início</a><span>›</span>Modelo de Relatório Meta Ads
     </nav>
     <div class="lang-switcher">
+      <span class="lang-label">🌐 Mudar idioma:</span>
       <a href="/meta-ads-report-template/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
       <a href="/es/meta-ads-report-template/" class="lang-btn" hreflang="es">🇪🇸 ES</a>
       <a href="/pt/meta-ads-report-template/" class="lang-btn active" hreflang="pt">🇧🇷 PT</a>
@@ -307,7 +305,7 @@
 
       <div class="download-box" id="download-form">
         <h2>Baixe o modelo de relatório do Meta Ads</h2>
-        <p class="dl-sub">Google Sheets &amp; Excel compatible</p>
+        <p class="dl-sub">Compatível com Google Sheets e Excel</p>
         <form id="form-download" novalidate>
           <div class="dl-field">
             <label for="dl-email">Seu e-mail:</label>
@@ -326,10 +324,10 @@
     <div class="takeaways">
       <h2>O que você vai amar no relatório do Meta Ads</h2>
       <ul>
-        <li><strong>Track Meta Ads across campaigns, ad sets and ads</strong> in one dashboard</li>
-        <li><strong>Track all key metrics across 3 tabs</strong></li>
-        <li><strong>Works for agencies, freelancers and in-house teams</strong></li>
-        <li><strong>Google Sheets &amp; Excel</strong>, free to download, no software required</li>
+        <li><strong>Acompanhe o Meta Ads em campanhas, conjuntos de anúncios e anúncios</strong> em um painel</li>
+        <li><strong>Acompanhe todas as métricas-chave em 3 abas</strong></li>
+        <li><strong>Funciona para agências, freelancers e equipes internas</strong></li>
+        <li><strong>Google Sheets e Excel</strong>, gratuito para baixar, sem software adicional</li>
       </ul>
     </div>
 
@@ -337,9 +335,9 @@
       <h2>O que há dentro do modelo</h2>
       <p>The <strong>Meta Ads report template</strong> gives Facebook and Instagram advertisers a structured dashboard for performance reporting. Track all Meta Ads key metrics, using data exported directly from <strong>Meta Ads Manager</strong> into Google Sheets or Excel.</p>
       <div class="includes-grid">
-        <div class="include-card"><div class="ic-icon">📈</div><h3>Monthly Performance</h3><p>Month-by-month trend of all 12 metrics , results, cost per result, result rate, impressions, reach, frequency, link clicks, post saves, post shares, Avg. CTR, Avg. CPC and cost.</p></div>
-        <div class="include-card"><div class="ic-icon">📊</div><h3>Campaign Performance</h3><p>One row per campaign showing all 12 metrics side by side , spot underperforming campaigns and compare cost per result at a glance.</p></div>
-        <div class="include-card"><div class="ic-icon">📋</div><h3>Ad Performance</h3><p>Performance drilled down to ad level , identify which creative combinations drive the best result rate and lowest cost per result.</p></div>
+        <div class="include-card"><div class="ic-icon">📈</div><h3>Desempenho Mensal</h3><p>Tendência mês a mês das 12 métricas: resultados, custo por resultado, taxa de resultado, impressões, alcance, frequência, cliques em link, salvamentos, compartilhamentos, CTR médio, CPC médio e custo.</p></div>
+        <div class="include-card"><div class="ic-icon">📊</div><h3>Desempenho de Campanha</h3><p>One row per campaign showing all 12 metrics side by side , spot underperforming campaigns and compare cost per result at a glance.</p></div>
+        <div class="include-card"><div class="ic-icon">📋</div><h3>Desempenho do Anúncio</h3><p>Performance drilled down to ad level , identify which creative combinations drive the best result rate and lowest cost per result.</p></div>
       </div>
     </section>
 
@@ -354,22 +352,22 @@
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-num">1</div>
-          <h3>Export your Meta Ads data</h3>
-          <p>In Meta Ads Manager, go to Ads Reporting and export your campaign or ad set data as a CSV. Use the same date range each month.</p>
+          <h3>Exportar seus dados do Meta Ads</h3>
+          <p>No Meta Ads Manager, vá para Relatórios de anúncios e exporte os dados da sua campanha ou conjunto de anúncios como CSV. Use o mesmo intervalo de datas todo mês.</p>
         </div>
         <div class="step-card">
           <div class="step-num">2</div>
-          <h3>Paste into the Monthly Performance tab</h3>
+          <h3>Colar na aba de Desempenho Mensal</h3>
           <p>Open the template in Google Sheets and paste your exported CSV into the Monthly Performance tab. The Campaign Performance and Ad Performance tabs pull from the same data automatically.</p>
         </div>
         <div class="step-card">
           <div class="step-num">3</div>
-          <h3>Review the dashboard</h3>
+          <h3>Revisar o painel</h3>
           <p>Switch between Monthly Performance, Campaign Performance and Ad Performance tabs , all 12 metrics update automatically from the data you pasted.</p>
         </div>
         <div class="step-card">
           <div class="step-num">4</div>
-          <h3>Share with clients</h3>
+          <h3>Compartilhar com clientes</h3>
           <p>Use File → Share to give stakeholders view-only access, or export as PDF for a clean client-ready report.</p>
         </div>
       </div>
@@ -382,17 +380,17 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">✍️</div>
-          <h3>Write the monthly commentary</h3>
-          <p>Paste your KPI numbers and ask AI to draft a one-paragraph summary of what changed and what drove it.</p>
+          <h3>Redigir o comentário mensal</h3>
+          <p>Cole seus números de KPI e peça à IA para redigir um resumo de um parágrafo sobre o que mudou e o que o impulsionou.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🔍</div>
-          <h3>Diagnose underperforming ads</h3>
+          <h3>Diagnosticar anúncios de baixo desempenho</h3>
           <p>Share your ad-set metrics and ask AI to identify patterns - high CPM, low CTR, audience fatigue - and suggest fixes.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">💡</div>
-          <h3>Generate creative hypotheses</h3>
+          <h3>Gerar hipóteses criativas</h3>
           <p>Ask AI to suggest new angles, formats or audience segments to test based on what's already working in your data.</p>
         </div>
       </div>
@@ -403,32 +401,32 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">🧑‍💼</div>
-          <h3>Freelance media buyers</h3>
-          <p>Manage multiple client Facebook and Instagram accounts with a consistent reporting structure every month.</p>
+          <h3>Compradores de mídia freelance</h3>
+          <p>Gerencie múltiplas contas de clientes no Facebook e Instagram com uma estrutura de relatórios consistente todo mês.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏗️</div>
-          <h3>Digital agencies</h3>
+          <h3>Agências digitais</h3>
           <p>Send branded, client-ready Meta Ads performance reports without reformatting exports each month.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏢</div>
-          <h3>In-house performance teams</h3>
+          <h3>Equipes de desempenho internas</h3>
           <p>Report paid social results to marketing leads or CMOs with KPI tiles and clear trend charts.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🛒</div>
-          <h3>E-commerce marketers</h3>
+          <h3>Especialistas em e-commerce</h3>
           <p>Track results, cost per result and result rate from Meta campaigns across Facebook Feed, Instagram and Reels side by side.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏪</div>
-          <h3>Small business owners</h3>
+          <h3>Proprietários de pequenas empresas</h3>
           <p>Manage your own Facebook and Instagram ads without an agency, with a clear view of what's working and what isn't.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🎓</div>
-          <h3>Marketing students &amp; juniors</h3>
+          <h3>Estudantes e juniores de marketing</h3>
           <p>Learn to structure and present paid social results professionally from day one.</p>
         </div>
       </div>
@@ -440,21 +438,21 @@
       <div class="includes-grid" style="margin-top:1rem;">
         <div class="include-card">
           <div class="ic-icon">📣</div>
-          <h3>For awareness campaigns</h3>
-          <p>Impressions, Reach, Frequency, CTR, CPM.</p>
+          <h3>Para campanhas de reconhecimento</h3>
+          <p>Impressões, Alcance, Frequência, CTR, CPM.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🎯</div>
-          <h3>For conversions / traffic</h3>
+          <h3>Para conversões / tráfego</h3>
           <p>Results, Cost per Result, Result Rate, Link Clicks, Avg. CPC, Spend vs Budget.</p>
         </div>
       </div>
       <div class="takeaways" style="margin-top:1.25rem;">
         <h2>Todo relatório do Meta Ads também deve incluir</h2>
         <ul>
-          <li>Campaign budget vs spend</li>
-          <li>Ad-level performance breakdown</li>
-          <li>Month-over-month trend</li>
+          <li>Orçamento de campanha vs gasto</li>
+          <li>Detalhamento de desempenho por anúncio</li>
+          <li>Tendência mês a mês</li>
         </ul>
       </div>
       <p style="margin-top:1rem;">For the complete list of Meta Ads metrics, visit the <a href="https://www.facebook.com/business/help" target="_blank" rel="noopener">Meta for Business Help Centre</a>.</p>
@@ -532,18 +530,18 @@
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
-          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
-          <div class="slc-desc">Full-service PPC campaign management</div>
+          <div class="slc-name"><strong>Gestão de Campanhas PPC</strong></div>
+          <div class="slc-desc">Gestão completa de campanhas PPC</div>
         </a>
         <a href="/seo-aeo-management/" class="service-link-card">
           <div class="slc-icon">&#128269;</div>
-          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
-          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+          <div class="slc-name"><strong>Gestão de SEO e AEO</strong></div>
+          <div class="slc-desc">SEO completo e otimização para motores de resposta em buscadores e assistentes de IA</div>
         </a>
         <a href="/performance-marketing-training/" class="service-link-card">
           <div class="slc-icon">&#127891;</div>
-          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
-          <div class="slc-desc">Live training sessions for teams and marketers</div>
+          <div class="slc-name"><strong>Treinamento em Marketing de Desempenho</strong></div>
+          <div class="slc-desc">Sessões de treinamento ao vivo para equipes e profissionais de marketing</div>
         </a>
       </div>
     </section>

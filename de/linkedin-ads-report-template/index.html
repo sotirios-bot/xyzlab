@@ -518,10 +518,7 @@
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
 
   /* Language switcher */
-  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
-  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
-  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
-  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
   </style>
 </head>
 <body>
@@ -590,6 +587,7 @@
       <a href="/">Startseite</a><span>›</span>LinkedIn Ads Berichtsvorlage
     </nav>
     <div class="lang-switcher">
+      <span class="lang-label">🌐 Sprache ändern:</span>
       <a href="/linkedin-ads-report-template/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
       <a href="/es/linkedin-ads-report-template/" class="lang-btn" hreflang="es">🇪🇸 ES</a>
       <a href="/pt/linkedin-ads-report-template/" class="lang-btn" hreflang="pt">🇧🇷 PT</a>
@@ -606,7 +604,7 @@
       <!-- DOWNLOAD FORM -->
       <div class="download-box" id="download-form">
         <h2>LinkedIn Ads-Bericht herunterladen</h2>
-        <p class="dl-sub">Google Sheets &amp; Excel compatible</p>
+        <p class="dl-sub">Kompatibel mit Google Sheets und Excel</p>
         <form id="form-download" novalidate>
           <div class="dl-field">
             <label for="dl-email">Ihre E-Mail:</label>
@@ -628,10 +626,10 @@
     <div class="takeaways">
       <h2>Was Sie am LinkedIn Ads-Bericht lieben werden</h2>
       <ul>
-        <li><strong>Track all LinkedIn Ads key metrics across 3 tabs</strong></li>
-        <li><strong>Pre-built monthly, campaign and ad performance views</strong>, ready to populate</li>
-        <li><strong>Works with both Google Sheets and Microsoft Excel</strong>, no extra tools required</li>
-        <li><strong>Free to download and customise</strong>, no login, no credit card</li>
+        <li><strong>Alle wichtigen LinkedIn Ads-Metriken über 3 Tabs verfolgen</strong></li>
+        <li><strong>Vorgefertigte monatliche, Kampagnen- und Anzeigen-Performance-Ansichten</strong>, bereit zum Befüllen</li>
+        <li><strong>Funktioniert mit Google Sheets und Microsoft Excel</strong>, keine zusätzlichen Tools erforderlich</li>
+        <li><strong>Kostenlos herunterladen und anpassen</strong>, kein Login, keine Kreditkarte</li>
       </ul>
     </div>
 
@@ -642,17 +640,17 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">📈</div>
-          <h3>Monthly Performance</h3>
-          <p>Month-by-month trend of all 10 metrics , conversions, cost per conversion, conversion rate, impressions, reach, frequency, clicks, Avg. CTR, Avg. CPC and cost.</p>
+          <h3>Monatliche Performance</h3>
+          <p>Monatliche Trends aller 10 Metriken: Conversions, Kosten pro Conversion, Conversion-Rate, Impressionen, Reichweite, Häufigkeit, Klicks, Durchschn. CTR, Durchschn. CPC und Kosten.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📊</div>
-          <h3>Campaign Performance</h3>
+          <h3>Kampagnen-Performance</h3>
           <p>One row per campaign showing all 10 metrics side by side , spot underperforming campaigns and compare cost per conversion at a glance.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📄</div>
-          <h3>Ad Performance</h3>
+          <h3>Anzeigen-Performance</h3>
           <p>Performance drilled to ad level , identify which Sponsored Content formats and creatives drive the best conversion rates and lowest cost per conversion.</p>
         </div>
       </div>
@@ -664,33 +662,33 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">🧑‍💼</div>
-          <h3>Freelance B2B marketers</h3>
-          <p>A consistent, professional reporting format for clients running LinkedIn campaigns each month.</p>
+          <h3>Freiberufliche B2B-Vermarkter</h3>
+          <p>Ein einheitliches, professionelles Berichtsformat für Kunden, die monatlich LinkedIn-Kampagnen schalten.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏢</div>
-          <h3>In-house demand gen teams</h3>
+          <h3>Interne Demand-Gen-Teams</h3>
           <p>Track pipeline contribution from LinkedIn Ads without building a custom dashboard from scratch.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏗️</div>
-          <h3>Agency teams</h3>
+          <h3>Agentur-Teams</h3>
           <p>A white-label starting point to report on LinkedIn campaign performance across your client portfolio.</p>
         </div>
       
         <div class="include-card">
           <div class="ic-icon">📊</div>
-          <h3>B2B marketing managers</h3>
+          <h3>B2B-Marketing-Manager</h3>
           <p>Track LinkedIn Ads spend, CPL and pipeline contribution to report to CMOs and leadership each month.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">✍️</div>
-          <h3>Content &amp; thought leadership teams</h3>
+          <h3>Content- und Thought-Leadership-Teams</h3>
           <p>Measure Thought Leader Ads and Document Ads performance alongside standard campaign results.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🎓</div>
-          <h3>Marketing students &amp; juniors</h3>
+          <h3>Marketing-Studenten und -Einsteiger</h3>
           <p>Learn how to structure and present B2B paid social results professionally from day one.</p>
         </div>
       </div>
@@ -702,22 +700,22 @@
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-num">1</div>
-          <h3>Download and open</h3>
-          <p>Enter your email above and open the file in Google Sheets or Excel. Make a copy before editing so you always have the original.</p>
+          <h3>Herunterladen und öffnen</h3>
+          <p>Geben Sie oben Ihre E-Mail ein und öffnen Sie die Datei in Google Sheets oder Excel. Erstellen Sie vor der Bearbeitung eine Kopie, damit Sie immer das Original haben.</p>
         </div>
         <div class="step-card">
           <div class="step-num">2</div>
-          <h3>Export your LinkedIn Ads data</h3>
+          <h3>LinkedIn Ads-Daten exportieren</h3>
           <p>In Campaign Manager, go to Reports → Performance Reports, select your date range and export as CSV, then paste it into the Monthly Performance tab.</p>
         </div>
         <div class="step-card">
           <div class="step-num">3</div>
-          <h3>Update date range and goals</h3>
+          <h3>Zeitraum und Ziele aktualisieren</h3>
           <p>Set the reporting period header and add your target cost per conversion so the template can flag when campaigns are off track.</p>
         </div>
         <div class="step-card">
           <div class="step-num">4</div>
-          <h3>Share the client summary</h3>
+          <h3>Kundenzusammenfassung teilen</h3>
           <p>Navigate to the Campaign Performance tab , export as PDF or share the Google Sheet link with view-only access for clean client delivery.</p>
         </div>
       </div>
@@ -730,17 +728,17 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">✍️</div>
-          <h3>Write the performance summary</h3>
-          <p>Paste your top-line conversions, cost per conversion and CTR numbers and ask AI to draft a one-paragraph summary of what's working.</p>
+          <h3>Performance-Zusammenfassung verfassen</h3>
+          <p>Fügen Sie Ihre wichtigsten Conversion-, Kosten-pro-Conversion- und CTR-Zahlen ein und bitten Sie die KI, eine einabsätzige Zusammenfassung dessen zu erstellen, was funktioniert.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🔍</div>
-          <h3>Spot audience inefficiencies</h3>
+          <h3>Zielgruppen-Ineffizienzen erkennen</h3>
           <p>Share your campaign breakdown and ask AI to flag which campaigns are driving high cost per conversion with low conversion rate.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">💡</div>
-          <h3>Generate optimisation suggestions</h3>
+          <h3>Optimierungsvorschläge generieren</h3>
           <p>Ask AI to suggest bid strategy, audience exclusions or creative format changes based on the data.</p>
         </div>
       </div>
@@ -753,21 +751,21 @@
       <div class="includes-grid" style="margin-top:1rem;">
         <div class="include-card">
           <div class="ic-icon">🏢</div>
-          <h3>For B2B lead generation</h3>
-          <p>Cost per Conversion, Conversion Rate, Conversion Volume, Spend vs Budget.</p>
+          <h3>Für B2B-Lead-Generierung</h3>
+          <p>Kosten pro Conversion, Conversion-Rate, Conversion-Volumen, Ausgaben vs. Budget.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📣</div>
-          <h3>For brand awareness / content</h3>
-          <p>Impressions, Reach, Frequency, Avg. CTR, Avg. CPC.</p>
+          <h3>Für Markenbekanntheit / Inhalte</h3>
+          <p>Impressionen, Reichweite, Häufigkeit, Durchschn. CTR, Durchschn. CPC.</p>
         </div>
       </div>
       <div class="takeaways" style="margin-top:1.25rem;">
         <h2>Jeder LinkedIn Ads-Bericht sollte auch enthalten</h2>
         <ul>
-          <li>Spend vs budget</li>
-          <li>Campaign-level performance breakdown</li>
-          <li>Week-on-week or month-on-month trend</li>
+          <li>Ausgaben vs. Budget</li>
+          <li>Kampagnenbasierte Performance-Aufschlüsselung</li>
+          <li>Wöchentlicher oder monatlicher Trend</li>
         </ul>
       </div>
       <p style="margin-top:1rem;">For the full list of reportable metrics in Campaign Manager, see the official <a href="https://www.linkedin.com/help/lms/answer/a425606" target="_blank" rel="noopener">LinkedIn Ads reporting guide</a>.</p>
@@ -846,18 +844,18 @@
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
-          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
-          <div class="slc-desc">Full-service PPC campaign management</div>
+          <div class="slc-name"><strong>PPC-Kampagnenmanagement</strong></div>
+          <div class="slc-desc">Vollständiges PPC-Kampagnenmanagement</div>
         </a>
         <a href="/seo-aeo-management/" class="service-link-card">
           <div class="slc-icon">&#128269;</div>
-          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
-          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+          <div class="slc-name"><strong>SEO- und AEO-Management</strong></div>
+          <div class="slc-desc">Vollständiges SEO und Answer Engine Optimisation für Suchmaschinen und KI-Assistenten</div>
         </a>
         <a href="/performance-marketing-training/" class="service-link-card">
           <div class="slc-icon">&#127891;</div>
-          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
-          <div class="slc-desc">Live training sessions for teams and marketers</div>
+          <div class="slc-name"><strong>Performance-Marketing-Training</strong></div>
+          <div class="slc-desc">Live-Trainingseinheiten für Teams und Marketer</div>
         </a>
       </div>
     </section>

@@ -507,10 +507,7 @@
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
 
   /* Language switcher */
-  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
-  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
-  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
-  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
   </style>
 </head>
 <body>
@@ -579,6 +576,7 @@
       <a href="/">Главная</a><span>›</span>Шаблон Отчёта ChatGPT Ads
     </nav>
     <div class="lang-switcher">
+      <span class="lang-label">🌐 Изменить язык:</span>
       <a href="/chatgpt-ads-report-template/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
       <a href="/es/chatgpt-ads-report-template/" class="lang-btn" hreflang="es">🇪🇸 ES</a>
       <a href="/pt/chatgpt-ads-report-template/" class="lang-btn" hreflang="pt">🇧🇷 PT</a>
@@ -595,7 +593,7 @@
       <!-- DOWNLOAD FORM -->
       <div class="download-box" id="download-form">
         <h2>Скачать отчёт ChatGPT Ads</h2>
-        <p class="dl-sub">Google Sheets &amp; Excel compatible</p>
+        <p class="dl-sub">Совместимо с Google Sheets и Excel</p>
         <form id="form-download" novalidate>
           <div class="dl-field">
             <label for="dl-email">Ваш email:</label>
@@ -617,10 +615,10 @@
     <div class="takeaways">
       <h2>Что вам понравится в отчёте ChatGPT Ads</h2>
       <ul>
-        <li><strong>Track all key ChatGPT Ads metrics</strong></li>
-        <li><strong>Pre-built monthly, campaign and ad views</strong>, ready to populate</li>
-        <li><strong>Works with both Google Sheets and Microsoft Excel</strong>, no extra tools required</li>
-        <li><strong>Free to download and customise</strong>, no login, no credit card</li>
+        <li><strong>Отслеживайте все ключевые метрики ChatGPT Ads</strong></li>
+        <li><strong>Готовые ежемесячные, кампанийные и рекламные обзоры</strong>, готовые к заполнению</li>
+        <li><strong>Работает с Google Sheets и Microsoft Excel</strong>, дополнительные инструменты не нужны</li>
+        <li><strong>Бесплатно скачать и настроить</strong>, без входа, без кредитной карты</li>
       </ul>
     </div>
 
@@ -631,17 +629,17 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">📈</div>
-          <h3>Monthly Performance</h3>
-          <p>Month-by-month trend of impressions, reach, frequency, clicks, CTR, conversions, conversion rate and cost per conversion.</p>
+          <h3>Ежемесячные показатели</h3>
+          <p>Ежемесячная динамика показов, охвата, частоты, кликов, CTR, конверсий, коэффициента конверсии и стоимости конверсии.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📊</div>
-          <h3>Campaign Performance</h3>
+          <h3>Показатели кампании</h3>
           <p>One row per campaign showing impressions, reach, frequency, clicks, Avg. CTR, Avg. CPC, conversions, conversion rate, cost per conversion and total cost.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📄</div>
-          <h3>Ad Performance</h3>
+          <h3>Показатели объявлений</h3>
           <p>Performance breakdown at the ad level , identify which creative and placement combinations drive the best conversion rates.</p>
         </div>
       </div>
@@ -653,33 +651,33 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">🧑‍💼</div>
-          <h3>Freelance performance marketers</h3>
-          <p>A consistent reporting format for clients exploring AI-native advertising channels.</p>
+          <h3>Фриланс-перформанс-маркетологи</h3>
+          <p>Единый формат отчётности для клиентов, исследующих нативные ИИ-рекламные каналы.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏢</div>
-          <h3>In-house marketing teams</h3>
+          <h3>Внутренние маркетинговые команды</h3>
           <p>Track your ChatGPT Ads spend and performance without building a custom dashboard from scratch.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🏗️</div>
-          <h3>Agency teams</h3>
+          <h3>Команды агентств</h3>
           <p>A white-label starting point to report on emerging AI ad placements across your client portfolio.</p>
         </div>
       
         <div class="include-card">
           <div class="ic-icon">🛒</div>
-          <h3>E-commerce brands</h3>
+          <h3>Бренды электронной коммерции</h3>
           <p>Compare ChatGPT Ads efficiency against other paid channels with a consistent metric set in one place.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🎯</div>
-          <h3>Direct response advertisers</h3>
+          <h3>Рекламодатели с прямым откликом</h3>
           <p>Track clicks, impressions and cost per result from ChatGPT placements month over month.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🎓</div>
-          <h3>Marketing students &amp; juniors</h3>
+          <h3>Студенты-маркетологи и джуниоры</h3>
           <p>Learn how to structure and present AI-native advertising results professionally from day one.</p>
         </div>
       </div>
@@ -691,22 +689,22 @@
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-num">1</div>
-          <h3>Download and open</h3>
-          <p>Enter your email above and open the file in Google Sheets or Excel. Make a copy before editing so you always have the original.</p>
+          <h3>Скачать и открыть</h3>
+          <p>Введите email выше и откройте файл в Google Sheets или Excel. Создайте копию перед редактированием, чтобы оригинал всегда был доступен.</p>
         </div>
         <div class="step-card">
           <div class="step-num">2</div>
-          <h3>Export your ChatGPT Ads data</h3>
+          <h3>Экспортировать данные ChatGPT Ads</h3>
           <p>Go to your ChatGPT Ads dashboard, run a placement performance report and export it as CSV, then paste it into the Placement Overview tab.</p>
         </div>
         <div class="step-card">
           <div class="step-num">3</div>
-          <h3>Update date range and goals</h3>
+          <h3>Обновить период и цели</h3>
           <p>Set the reporting period header and add your target cost per conversion goal so the template can flag when you're off track.</p>
         </div>
         <div class="step-card">
           <div class="step-num">4</div>
-          <h3>Share the client summary</h3>
+          <h3>Поделиться сводкой для клиента</h3>
           <p>Navigate to the Client Summary tab - export as PDF or share the Google Sheet link with view-only access for clean client delivery.</p>
         </div>
       </div>
@@ -719,17 +717,17 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">✍️</div>
-          <h3>Write the performance summary</h3>
-          <p>Paste your top-line placement numbers and ask AI to draft a one-paragraph summary of what's working.</p>
+          <h3>Написать итоговый отчёт</h3>
+          <p>Вставьте ключевые показатели плейсментов и попросите ИИ составить краткое резюме в одном абзаце о том, что работает.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🔍</div>
-          <h3>Spot anomalies in the data</h3>
+          <h3>Выявить аномалии в данных</h3>
           <p>Share your campaign metrics and ask AI to flag unusual cost spikes, CTR drops or conversion rate issues.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">💡</div>
-          <h3>Generate optimisation suggestions</h3>
+          <h3>Сгенерировать предложения по оптимизации</h3>
           <p>Ask AI to suggest bid adjustments, audience refinements or creative angles based on the numbers.</p>
         </div>
       </div>
@@ -742,21 +740,21 @@
       <div class="includes-grid" style="margin-top:1rem;">
         <div class="include-card">
           <div class="ic-icon">📣</div>
-          <h3>For brand awareness</h3>
+          <h3>Для узнаваемости бренда</h3>
           <p>Impressions, Reach, Frequency, CTR, Avg. CPC.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🎯</div>
-          <h3>For performance / conversions</h3>
+          <h3>Для перформанса / конверсий</h3>
           <p>Cost per Conversion, Conversion Rate, Spend vs Budget, Conversion Volume.</p>
         </div>
       </div>
       <div class="takeaways" style="margin-top:1.25rem;">
         <h2>Каждый отчёт ChatGPT Ads также должен включать</h2>
         <ul>
-          <li>Audience and placement breakdowns</li>
-          <li>Week-on-week or month-on-month trend</li>
-          <li>Spend vs budget</li>
+          <li>Разбивки по аудитории и плейсментам</li>
+          <li>Еженедельная или ежемесячная динамика</li>
+          <li>Расходы vs бюджет</li>
         </ul>
       </div>
       <p style="margin-top:1rem;">For the latest on ChatGPT Ads capabilities, see the <a href="https://openai.com/policies/usage-policies" target="_blank" rel="noopener">OpenAI usage policies</a>.</p>
@@ -835,18 +833,18 @@
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
-          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
-          <div class="slc-desc">Full-service PPC campaign management</div>
+          <div class="slc-name"><strong>Управление PPC-кампаниями</strong></div>
+          <div class="slc-desc">Полный комплекс управления PPC-кампаниями</div>
         </a>
         <a href="/seo-aeo-management/" class="service-link-card">
           <div class="slc-icon">&#128269;</div>
-          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
-          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+          <div class="slc-name"><strong>Управление SEO и AEO</strong></div>
+          <div class="slc-desc">Полный комплекс SEO и оптимизации для поисковых движков и ИИ-ассистентов</div>
         </a>
         <a href="/performance-marketing-training/" class="service-link-card">
           <div class="slc-icon">&#127891;</div>
-          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
-          <div class="slc-desc">Live training sessions for teams and marketers</div>
+          <div class="slc-name"><strong>Обучение перформанс-маркетингу</strong></div>
+          <div class="slc-desc">Живые тренинги для команд и маркетологов</div>
         </a>
       </div>
     </section>

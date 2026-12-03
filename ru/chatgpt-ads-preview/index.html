@@ -521,10 +521,7 @@
     .slc-desc { font-size: .82rem; color: var(--mid); line-height: 1.5; }
   
   /* Language switcher */
-  .lang-switcher { display: flex; gap: .4rem; padding: .5rem 0 1rem; flex-wrap: wrap; }
-  .lang-btn { font-size: .72rem; font-weight: 600; padding: .22rem .6rem; border: 1.5px solid var(--border); border-radius: 20px; color: var(--mid); text-decoration: none; transition: all .15s; }
-  .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
-  .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
@@ -594,7 +591,8 @@
   </div>
 
     <div class="lang-switcher">
-    <a href="/chatgpt-ads-preview/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
+    <span class="lang-label">🌐 Изменить язык:</span>
+      <a href="/chatgpt-ads-preview/" class="lang-btn" hreflang="en">🇬🇧 EN</a>
     <a href="/es/chatgpt-ads-preview/" class="lang-btn" hreflang="es">🇪🇸 ES</a>
     <a href="/pt/chatgpt-ads-preview/" class="lang-btn" hreflang="pt">🇧🇷 PT</a>
     <a href="/fr/chatgpt-ads-preview/" class="lang-btn" hreflang="fr">🇫🇷 FR</a>
@@ -720,18 +718,18 @@
       <div class="includes-grid">
         <div class="include-card">
           <div class="ic-icon">🎯</div>
-          <h3>Lead with your strongest value prop</h3>
-          <p>Users are in a task-focused mindset - your headline has less than a second to earn attention.</p>
+          <h3>Начните с сильнейшего УТП</h3>
+          <p>Пользователи сосредоточены на задаче — ваш заголовок имеет менее секунды, чтобы привлечь внимание.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">📏</div>
-          <h3>Keep body text under 100 chars</h3>
-          <p>Concise, specific <strong>ad copy</strong> outperforms in conversational contexts. Say more with less.</p>
+          <h3>Держите текст до 100 символов</h3>
+          <p>Лаконичный и конкретный <strong>текст объявления</strong> превосходит в разговорном контексте. Скажите больше, используя меньше слов.</p>
         </div>
         <div class="include-card">
           <div class="ic-icon">🔗</div>
-          <h3>Use a clear, specific CTA</h3>
-          <p>"Get a free quote", "See pricing" or "Start free" outperform generic "Learn more" in intent-driven placements.</p>
+          <h3>Используйте чёткий и конкретный призыв к действию</h3>
+          <p>«Получить бесплатную цитату», «Посмотреть цены» или «Начать бесплатно» превосходят общее «Узнать больше» в плейсментах с намерением.</p>
         </div>
       </div>
     </section>
@@ -811,18 +809,18 @@
       <div class="services-links-grid">
         <a href="/ppc-campaign-management/" class="service-link-card">
           <div class="slc-icon">&#127919;</div>
-          <div class="slc-name"><strong>PPC Campaign Management</strong></div>
-          <div class="slc-desc">Full-service PPC campaign management</div>
+          <div class="slc-name"><strong>Управление PPC-кампаниями</strong></div>
+          <div class="slc-desc">Полный комплекс управления PPC-кампаниями</div>
         </a>
         <a href="/seo-aeo-management/" class="service-link-card">
           <div class="slc-icon">&#128269;</div>
-          <div class="slc-name"><strong>SEO &amp; AEO Management</strong></div>
-          <div class="slc-desc">Full-service SEO and Answer Engine Optimisation across Search Engines and AI Assistants</div>
+          <div class="slc-name"><strong>Управление SEO и AEO</strong></div>
+          <div class="slc-desc">Полный комплекс SEO и оптимизации для поисковых движков и ИИ-ассистентов</div>
         </a>
         <a href="/performance-marketing-training/" class="service-link-card">
           <div class="slc-icon">&#127891;</div>
-          <div class="slc-name"><strong>Performance Marketing Training</strong></div>
-          <div class="slc-desc">Live training sessions for teams and marketers</div>
+          <div class="slc-name"><strong>Обучение перформанс-маркетингу</strong></div>
+          <div class="slc-desc">Живые тренинги для команд и маркетологов</div>
         </a>
       </div>
     </section>
