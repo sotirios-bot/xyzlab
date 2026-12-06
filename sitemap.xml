@@ -7,8 +7,6 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://xyzlab.com/newsletter/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://xyzlab.com/request-tutorial/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- Templates & Tools -->
   <url><loc>https://xyzlab.com/google-ads-report-template/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -26,10 +24,12 @@
   <url><loc>https://xyzlab.com/chatgpt-ads-preview/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://xyzlab.com/qr-code-generator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
-  <!-- Legal -->
+  <!-- Services -->
   <url><loc>https://xyzlab.com/ppc-campaign-management/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://xyzlab.com/seo-aeo-management/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://xyzlab.com/performance-marketing-training/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+
+  <!-- Legal -->
   <url><loc>https://xyzlab.com/terms/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 
 

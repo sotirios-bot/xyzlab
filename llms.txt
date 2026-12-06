@@ -1,6 +1,12 @@
 # XYZ Lab
 
-> XYZ Lab is a digital marketing tutorial site offering step-by-step video guides, benchmarks, prompt libraries, report templates, and courses on paid advertising, analytics, AI tools, SEO, eCommerce, web builders, and social media platforms.
+> XYZ Lab is a performance marketing agency and tutorial site. We offer PPC campaign management (Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads, TikTok Ads), SEO and AEO management, and live performance marketing training for teams and business owners. We also publish step-by-step video guides, benchmarks, prompt libraries, report templates, and free tools on paid advertising, analytics, AI tools, SEO, eCommerce, web builders, and social media platforms.
+
+## Services
+
+- [PPC Campaign Management](https://xyzlab.com/ppc-campaign-management/): Hands-on PPC campaign management across Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads and TikTok Ads — strategy, setup, optimisation and reporting.
+- [SEO & AEO Management](https://xyzlab.com/seo-aeo-management/): Full-service SEO and Answer Engine Optimisation (AEO) to rank in search engines and appear in AI-generated answers on ChatGPT, Perplexity, Gemini and similar tools.
+- [Performance Marketing Training](https://xyzlab.com/performance-marketing-training/): Live training sessions for marketers, teams and business owners — custom programmes covering Google Ads, Meta Ads, TikTok Ads, SEO, AEO and analytics.
 
 ## Courses
 
@@ -135,9 +141,6 @@
 
 - [Reddit Ads](https://xyzlab.com/reddit-ads/): Hub for Reddit Ads video tutorials.
 - [Add Users](https://xyzlab.com/reddit-ads/add-users/): Add users to a Reddit Ads account.
-
-## SEO
-
 
 ## Google Analytics Tutorials
 
@@ -279,9 +282,6 @@
 - [Find Video ID](https://xyzlab.com/youtube/find-video-id/): Locate the video ID for any YouTube video.
 - [Find Channels Subscribed](https://xyzlab.com/youtube/find-channels-subscribed/): View the list of channels you are subscribed to.
 
-## Email Marketing
-
-
 ## Report Templates
 
 - [Google Ads Report Template](https://xyzlab.com/google-ads-report-template/): Free Google Ads report template to track campaign performance, spend, conversions and ROAS.
@@ -301,14 +301,6 @@
 - [LinkedIn Ads Preview](https://xyzlab.com/linkedin-ads-preview/): See how your LinkedIn sponsored content ad will look in the feed before publishing.
 - [ChatGPT Ads Preview](https://xyzlab.com/chatgpt-ads-preview/): Preview ChatGPT-style sponsored ads with brand name, headline, body copy and CTA.
 - [QR Code Generator](https://xyzlab.com/qr-code-generator/): Free QR code generator — enter any URL and download a PNG QR code instantly, no sign-up required.
-
-## For Startups
-
-
-### VCs & Angel Investors by Country
-
-
-### Startup Accelerators & Incubators by Country
 
 ## Translated Pages
 
