@@ -135,6 +135,7 @@ ul { list-style: none; }
 }
 .lang-btn:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
 .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+.lang-btn img { vertical-align: middle; border-radius: 2px; margin-right: 2px; }
 
 /* ---------- Badge ---------- */
 .badge {
