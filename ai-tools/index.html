@@ -71,7 +71,6 @@
     .dir-hero h1 { font-size: clamp(1.6rem, 4vw, 2.5rem); font-weight: 800; color: var(--dark); line-height: 1.2; margin-bottom: .75rem; }
     .dir-hero h1 .highlight { color: var(--primary); }
     .dir-hero p { font-size: 1rem; color: var(--mid); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6; }
-    .dir-count { display: inline-flex; align-items: center; gap: .4rem; background: rgba(8,191,173,.08); border: 1px solid rgba(8,191,173,.2); border-radius: 50px; padding: .3rem .9rem; font-size: .82rem; font-weight: 600; color: var(--primary); }
 
     /* ── Category dropdown ── */
     .cat-filter-wrap { display: flex; justify-content: center; padding: 1.75rem 0 .5rem; }
@@ -218,7 +217,6 @@
     <div class="dir-hero">
       <h1>Best <span class="highlight">AI Tools</span> for Digital Marketers</h1>
       <p>Curated directory of AI tools for digital marketers, filtered by category, key features and what each tool is best for.</p>
-      <span class="dir-count">✦ <span id="total-count">54</span> tools across 13 categories</span>
     </div>
 
     <!-- CATEGORY FILTER -->
@@ -759,8 +757,6 @@
       renderTools();
     });
 
-    // Update total count
-    document.getElementById("total-count").textContent = TOOLS.length;
 
     // Initial render
     renderTools();
