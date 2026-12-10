@@ -15,6 +15,13 @@
   <meta name="description" content="Browse 50+ AI tools for digital marketers, organized by category: PPC, SEO, AEO, content, creative, automation and more. Filter by category." />
   <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
   <link rel="canonical" href="https://xyzlab.com/ai-tools/" />
+  <link rel="alternate" hreflang="x-default" href="https://xyzlab.com/ai-tools/" />
+  <link rel="alternate" hreflang="en" href="https://xyzlab.com/ai-tools/" />
+  <link rel="alternate" hreflang="de" href="https://xyzlab.com/de/ai-tools/" />
+  <link rel="alternate" hreflang="es" href="https://xyzlab.com/es/ai-tools/" />
+  <link rel="alternate" hreflang="fr" href="https://xyzlab.com/fr/ai-tools/" />
+  <link rel="alternate" hreflang="pt" href="https://xyzlab.com/pt/ai-tools/" />
+  <link rel="alternate" hreflang="ru" href="https://xyzlab.com/ru/ai-tools/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xyzlab.com/ai-tools/" />
   <meta property="og:title" content="Best AI Tools for Digital Marketers 2025 — Directory by Category | XYZ Lab" />
@@ -216,8 +223,8 @@
 
   <div class="page-wrap">
 
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/">Home</a><span>›</span>AI Tools Directory
+    <nav class="breadcrumb" aria-label="Breadcrumb" id="breadcrumb">
+      <a href="/">Home</a><span>›</span><a href="/ai-tools/">AI Tools Directory</a><span id="bc-sep" style="display:none">›</span><span id="bc-cat"></span>
     </nav>
 
     <!-- HERO -->
@@ -900,6 +907,12 @@
       if (h1El) h1El.innerHTML = m.h1;
       const pEl = document.querySelector(".dir-hero p");
       if (pEl) pEl.textContent = m.subtitle;
+      const bcSep = document.getElementById("bc-sep");
+      const bcCat = document.getElementById("bc-cat");
+      if (bcSep && bcCat) {
+        if (cat === "all") { bcSep.style.display = "none"; bcCat.textContent = ""; }
+        else { bcSep.style.display = ""; bcCat.textContent = CAT_LABELS[cat] || cat; }
+      }
     }
 
     function setCategory(cat, pushUrl, animate) {
