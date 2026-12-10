@@ -2,12 +2,19 @@
 <html lang="en">
 <head>
   <script>
-    // Route /ai-tools/{cat}/ direct-URL hits back to the directory page
+    // Route /ai-tools/{cat}/ and /{lang}/ai-tools/{cat}/ direct-URL hits back to the directory
     (function() {
-      var m = location.pathname.match(/^\/ai-tools\/([a-z0-9-]+)\/?$/);
+      var p = location.pathname;
+      var m = p.match(/^\/ai-tools\/([a-z0-9-]+)\/?$/);
       if (m) {
         try { sessionStorage.setItem('aiToolsCat', m[1]); } catch(e) {}
         location.replace('/ai-tools/');
+        return;
+      }
+      var ml = p.match(/^\/(de|es|fr|pt|ru)\/ai-tools\/([a-z0-9-]+)\/?$/);
+      if (ml) {
+        try { sessionStorage.setItem('aiToolsCat', ml[2]); } catch(e) {}
+        location.replace('/' + ml[1] + '/ai-tools/');
       }
     })();
   </script>

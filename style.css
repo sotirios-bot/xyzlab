@@ -299,6 +299,15 @@ ul { list-style: none; }
 }
 .nav-dropdown:not(.nav-mega) a:hover { color: var(--primary); background: var(--light); }
 
+/* ---- Language selector ---- */
+.lang-selector > a { display: inline-flex; align-items: center; gap: .35rem; }
+.lang-current-label { font-weight: 700; font-size: .85rem; letter-spacing: .04em; }
+.lang-dropdown { min-width: 148px; }
+.lang-dropdown a { display: flex; align-items: center; gap: .55rem; }
+.lang-code-badge { font-size: .7rem; font-weight: 700; color: var(--primary); min-width: 1.6rem; letter-spacing: .04em; }
+.lang-active { color: var(--primary) !important; font-weight: 600; }
+.lang-active .lang-code-badge { color: var(--primary); }
+
 /* Mega menu — anchored to .nav container width, not the individual li */
 .nav-has-dropdown:has(> .nav-mega) { position: static; }
 .nav-mega {

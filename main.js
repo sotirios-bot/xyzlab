@@ -72,6 +72,78 @@ if (form) {
   });
 }
 
+// ── Language selector ────────────────────────────────────────────────────────
+(function() {
+  var TRANSLATED = new Set([
+    'ai-tools',
+    'ai-search-visibility-audit-template',
+    'ai-traffic-tracking-template',
+    'campaign-utm-builder',
+    'chatgpt-ads-preview',
+    'chatgpt-ads-report-template',
+    'google-ads-preview',
+    'google-ads-report-template',
+    'google-analytics-report-template',
+    'linkedin-ads-preview',
+    'linkedin-ads-report-template',
+    'linkedin-personal-branding-report-template',
+    'meta-ads-preview',
+    'meta-ads-report-template',
+    'qr-code-generator',
+  ]);
+
+  var LANGS = [
+    { code: 'en', label: 'EN', name: 'English' },
+    { code: 'de', label: 'DE', name: 'Deutsch' },
+    { code: 'es', label: 'ES', name: 'Español' },
+    { code: 'fr', label: 'FR', name: 'Français' },
+    { code: 'pt', label: 'PT', name: 'Português' },
+    { code: 'ru', label: 'RU', name: 'Русский' },
+  ];
+
+  var path = location.pathname;
+  var langMatch = path.match(/^\/(de|es|fr|pt|ru)\//);
+  var currentLang = langMatch ? langMatch[1] : 'en';
+  var afterLang = langMatch ? path.slice(langMatch[0].length) : path.slice(1);
+  var slug = afterLang.split('/')[0] || '';
+
+  if (!TRANSLATED.has(slug)) return;
+
+  function langUrl(code) {
+    return code === 'en' ? '/' + slug + '/' : '/' + code + '/' + slug + '/';
+  }
+
+  var items = LANGS.map(function(l) {
+    var isCurrent = l.code === currentLang;
+    return '<li><a href="' + langUrl(l.code) + '"' + (isCurrent ? ' class="lang-active"' : '') + '>' +
+      '<span class="lang-code-badge">' + l.label + '</span>' + l.name + '</a></li>';
+  }).join('');
+
+  var currentLabel = LANGS.find(function(l) { return l.code === currentLang; }).label;
+
+  var li = document.createElement('li');
+  li.className = 'nav-has-dropdown lang-selector';
+  li.innerHTML =
+    '<a href="#" onclick="return false;" aria-haspopup="true">' +
+      '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>' +
+      '<span class="lang-current-label">' + currentLabel + '</span>' +
+      '<span class="nav-caret">▾</span>' +
+    '</a>' +
+    '<ul class="nav-dropdown lang-dropdown">' + items + '</ul>';
+
+  var allItems = navLinks.querySelectorAll(':scope > li');
+  navLinks.insertBefore(li, allItems[allItems.length - 1]);
+
+  li.querySelector('a').addEventListener('click', function(e) {
+    if (window.innerWidth <= 700) {
+      e.preventDefault();
+      var wasOpen = li.classList.contains('mobile-open');
+      navLinks.querySelectorAll('.nav-has-dropdown').forEach(function(el) { el.classList.remove('mobile-open'); });
+      if (!wasOpen) li.classList.add('mobile-open');
+    }
+  });
+})();
+
 // Scroll-in animation
 const animatables = document.querySelectorAll(
   '.course-card, .stat-card, .hero-card, .contact-card, .why-text'
