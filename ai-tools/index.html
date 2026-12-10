@@ -90,7 +90,7 @@
     .dir-results-bar strong { color: var(--dark); }
 
     /* ── Tools grid ── */
-    .tools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .tools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; transition: opacity .15s ease, transform .15s ease; }
     @media (max-width: 900px) { .tools-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 540px) { .tools-grid { grid-template-columns: 1fr; } }
 
@@ -214,7 +214,7 @@
       <p>Curated directory of AI tools for digital marketers, filtered by category, key features and what each tool is best for.</p>
       <div class="dir-search-wrap">
         <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input type="search" class="dir-search" id="search-input" placeholder="Search tools…" autocomplete="off" />
+        <input type="text" class="dir-search" id="search-input" placeholder="Search tools…" autocomplete="off" />
       </div>
     </div>
 
@@ -787,24 +787,37 @@
       if (ogDesc) ogDesc.setAttribute("content", m.desc);
     }
 
-    function setCategory(cat, pushUrl) {
+    function setCategory(cat, pushUrl, animate) {
       activeCat = cat;
       document.querySelectorAll(".filter-btn").forEach(b => {
         b.classList.toggle("active", b.dataset.cat === cat);
       });
       if (pushUrl) {
-        const url = cat === "all" ? "/ai-tools/" : "/ai-tools/?cat=" + cat;
+        const url = cat === "all" ? "/ai-tools/" : "/ai-tools/" + cat + "/";
         window.history.pushState({ cat }, "", url);
       }
       applyMeta(cat);
-      renderTools();
+      const grid = document.getElementById("tools-grid");
+      if (!animate) {
+        renderTools();
+      } else {
+        grid.style.opacity = "0";
+        grid.style.transform = "translateY(6px)";
+        setTimeout(() => {
+          renderTools();
+          requestAnimationFrame(() => {
+            grid.style.opacity = "1";
+            grid.style.transform = "translateY(0)";
+          });
+        }, 140);
+      }
     }
 
     // ── Category filter buttons ────────────────────────────────────────────
     document.getElementById("filters").addEventListener("click", e => {
       const btn = e.target.closest(".filter-btn");
       if (!btn) return;
-      setCategory(btn.dataset.cat, true);
+      setCategory(btn.dataset.cat, true, true);
     });
 
     // ── Search ────────────────────────────────────────────────────────────
@@ -815,13 +828,21 @@
 
     // ── Handle back/forward navigation ────────────────────────────────────
     window.addEventListener("popstate", e => {
-      const cat = (e.state && e.state.cat) || new URLSearchParams(location.search).get("cat") || "all";
-      setCategory(cat, false);
+      const seg = location.pathname.match(/\/ai-tools\/([a-z0-9-]+)\/?$/);
+      const cat = (e.state && e.state.cat) || (seg && seg[1]) || "all";
+      setCategory(cat, false, true);
     });
 
-    // ── Read category from URL on load ────────────────────────────────────
-    const initCat = new URLSearchParams(location.search).get("cat") || "all";
-    setCategory(initCat, false);
+    // ── Read category from URL or sessionStorage on load ──────────────────
+    const initCat = (function() {
+      try {
+        const stored = sessionStorage.getItem("aiToolsCat");
+        if (stored) { sessionStorage.removeItem("aiToolsCat"); return stored; }
+      } catch(e) {}
+      const seg = location.pathname.match(/\/ai-tools\/([a-z0-9-]+)\/?$/);
+      return seg ? seg[1] : "all";
+    })();
+    setCategory(initCat, false, false);
 
 
   </script>

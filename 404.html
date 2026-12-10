@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>
+    // Route /ai-tools/{cat}/ direct-URL hits back to the directory page
+    (function() {
+      var m = location.pathname.match(/^\/ai-tools\/([a-z0-9-]+)\/?$/);
+      if (m) {
+        try { sessionStorage.setItem('aiToolsCat', m[1]); } catch(e) {}
+        location.replace('/ai-tools/');
+      }
+    })();
+  </script>
   <meta charset="UTF-8" />  <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
