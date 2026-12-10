@@ -72,6 +72,13 @@
     .dir-hero h1 .highlight { color: var(--primary); }
     .dir-hero p { font-size: 1rem; color: var(--mid); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6; }
 
+    /* ── Search ── */
+    .dir-search-wrap { max-width: 480px; margin: 1.5rem auto 0; position: relative; }
+    .dir-search { width: 100%; padding: .75rem 1.1rem .75rem 2.9rem; border: 1.5px solid var(--border); border-radius: 50px; font-size: .95rem; font-family: inherit; outline: none; transition: border-color .2s; background: #fff; color: var(--dark); }
+    .dir-search:focus { border-color: var(--primary); }
+    .dir-search::placeholder { color: #9eadbf; }
+    .search-icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: #9eadbf; pointer-events: none; }
+
     /* ── Category filters ── */
     .dir-filters { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; padding: 1.75rem 0 .5rem; }
     .filter-btn { padding: .4rem 1rem; border: 1.5px solid var(--border); border-radius: 50px; font-size: .82rem; font-weight: 600; color: var(--mid); background: #fff; cursor: pointer; transition: all .18s; white-space: nowrap; font-family: inherit; }
@@ -205,6 +212,10 @@
     <div class="dir-hero">
       <h1>Best <span class="highlight">AI Tools</span> for Digital Marketers</h1>
       <p>Curated directory of AI tools for digital marketers, filtered by category, key features and what each tool is best for.</p>
+      <div class="dir-search-wrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" class="dir-search" id="search-input" placeholder="Search tools…" autocomplete="off" />
+      </div>
     </div>
 
     <!-- CATEGORY FILTERS -->
@@ -697,16 +708,22 @@
     const PRICING_LABELS = { free:"Free", freemium:"Freemium", paid:"Paid", trial:"Free Trial" };
 
     let activeCat = "all";
+    let searchQuery = "";
 
     function renderTools() {
       const grid = document.getElementById("tools-grid");
       const noResults = document.getElementById("no-results");
+      const q = searchQuery.toLowerCase();
 
       let visible = 0;
       grid.innerHTML = "";
 
       TOOLS.forEach(tool => {
         if (activeCat !== "all" && tool.cat !== activeCat) return;
+        if (q && !tool.name.toLowerCase().includes(q) &&
+            !tool.desc.toLowerCase().includes(q) &&
+            !tool.tags.some(t => t.toLowerCase().includes(q)) &&
+            !tool.catLabel.toLowerCase().includes(q)) return;
         visible++;
 
         const pricingClass = tool.pricing === "free-trial" ? "trial" : tool.pricing;
@@ -788,6 +805,12 @@
       const btn = e.target.closest(".filter-btn");
       if (!btn) return;
       setCategory(btn.dataset.cat, true);
+    });
+
+    // ── Search ────────────────────────────────────────────────────────────
+    document.getElementById("search-input").addEventListener("input", e => {
+      searchQuery = e.target.value;
+      renderTools();
     });
 
     // ── Handle back/forward navigation ────────────────────────────────────
