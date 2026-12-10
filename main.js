@@ -93,12 +93,12 @@ if (form) {
   ]);
 
   var LANGS = [
-    { code: 'en', label: 'EN', name: 'English' },
-    { code: 'de', label: 'DE', name: 'Deutsch' },
-    { code: 'es', label: 'ES', name: 'Español' },
-    { code: 'fr', label: 'FR', name: 'Français' },
-    { code: 'pt', label: 'PT', name: 'Português' },
-    { code: 'ru', label: 'RU', name: 'Русский' },
+    { code: 'en', flag: '🇬🇧', label: 'EN', name: 'English' },
+    { code: 'de', flag: '🇩🇪', label: 'DE', name: 'Deutsch' },
+    { code: 'es', flag: '🇪🇸', label: 'ES', name: 'Español' },
+    { code: 'fr', flag: '🇫🇷', label: 'FR', name: 'Français' },
+    { code: 'pt', flag: '🇵🇹', label: 'PT', name: 'Português' },
+    { code: 'ru', flag: '🇷🇺', label: 'RU', name: 'Русский' },
   ];
 
   var path = location.pathname;
@@ -116,17 +116,18 @@ if (form) {
   var items = LANGS.map(function(l) {
     var isCurrent = l.code === currentLang;
     return '<li><a href="' + langUrl(l.code) + '"' + (isCurrent ? ' class="lang-active"' : '') + '>' +
+      '<span class="lang-flag">' + l.flag + '</span>' +
       '<span class="lang-code-badge">' + l.label + '</span>' + l.name + '</a></li>';
   }).join('');
 
-  var currentLabel = LANGS.find(function(l) { return l.code === currentLang; }).label;
+  var currentLangObj = LANGS.find(function(l) { return l.code === currentLang; });
 
   var li = document.createElement('li');
   li.className = 'nav-has-dropdown lang-selector';
   li.innerHTML =
     '<a href="#" onclick="return false;" aria-haspopup="true">' +
-      '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>' +
-      '<span class="lang-current-label">' + currentLabel + '</span>' +
+      '<span class="lang-flag lang-flag-trigger">' + currentLangObj.flag + '</span>' +
+      '<span class="lang-current-label">' + currentLangObj.label + '</span>' +
       '<span class="nav-caret">▾</span>' +
     '</a>' +
     '<ul class="nav-dropdown lang-dropdown">' + items + '</ul>';
