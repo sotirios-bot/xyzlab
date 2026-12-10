@@ -72,12 +72,23 @@
     .dir-hero h1 .highlight { color: var(--primary); }
     .dir-hero p { font-size: 1rem; color: var(--mid); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6; }
 
-    /* ── Search ── */
-    .dir-search-wrap { max-width: 480px; margin: 1.5rem auto 0; position: relative; }
-    .dir-search { width: 100%; padding: .75rem 1.1rem .75rem 2.9rem; border: 1.5px solid var(--border); border-radius: 50px; font-size: .95rem; font-family: inherit; outline: none; transition: border-color .2s; background: #fff; color: var(--dark); }
-    .dir-search:focus { border-color: var(--primary); }
-    .dir-search::placeholder { color: #9eadbf; }
-    .search-icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: #9eadbf; pointer-events: none; }
+    /* ── Category search dropdown ── */
+    .cat-filter-wrap { display: flex; justify-content: center; padding: 1.5rem 0 0; }
+    .cat-select-wrap { position: relative; display: inline-block; }
+    .cat-select-btn { display: inline-flex; align-items: center; gap: .75rem; padding: .65rem 1.25rem; border: 1.5px solid var(--border); border-radius: 50px; font-size: .9rem; font-weight: 600; color: var(--dark); background: #fff; cursor: pointer; font-family: inherit; transition: border-color .2s, color .2s; min-width: 240px; justify-content: space-between; }
+    .cat-select-btn:hover, .cat-select-btn.open { border-color: var(--primary); color: var(--primary); }
+    .cat-select-btn svg { transition: transform .2s; flex-shrink: 0; color: var(--mid); }
+    .cat-select-btn.open svg { transform: rotate(180deg); }
+    .cat-select-panel { position: absolute; top: calc(100% + .4rem); left: 50%; transform: translateX(-50%); min-width: 260px; background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius); box-shadow: 0 8px 32px rgba(0,0,0,.12); z-index: 200; display: none; overflow: hidden; }
+    .cat-select-panel.open { display: block; }
+    .cat-search-input { width: 100%; padding: .65rem 1rem; border: none; border-bottom: 1px solid var(--border); font-size: .86rem; font-family: inherit; outline: none; color: var(--dark); background: #fff; }
+    .cat-search-input::placeholder { color: #9eadbf; }
+    .cat-option-list { list-style: none; max-height: 300px; overflow-y: auto; padding: .35rem 0; }
+    .cat-option { padding: .5rem 1rem; font-size: .86rem; color: var(--mid); cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: .5rem; transition: background .12s; }
+    .cat-option:hover { background: var(--light); color: var(--dark); }
+    .cat-option.active { color: var(--primary); font-weight: 600; }
+    .cat-option.hidden-opt { display: none; }
+    .opt-count { font-size: .75rem; color: #b0bec5; font-weight: 400; flex-shrink: 0; }
 
     /* ── Category filters ── */
     .dir-filters { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; padding: 1.75rem 0 .5rem; }
@@ -212,9 +223,34 @@
     <div class="dir-hero">
       <h1>Best <span class="highlight">AI Tools</span> for Digital Marketers</h1>
       <p>Curated directory of AI tools for digital marketers, filtered by category, key features and what each tool is best for.</p>
-      <div class="dir-search-wrap">
-        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input type="text" class="dir-search" id="search-input" placeholder="Search tools…" autocomplete="off" />
+      <div class="cat-filter-wrap">
+        <div class="cat-select-wrap" id="cat-select">
+          <button class="cat-select-btn" id="cat-select-btn" aria-expanded="false" aria-haspopup="listbox">
+            <span id="cat-select-label">All categories</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="cat-select-panel" id="cat-select-panel">
+            <input type="text" class="cat-search-input" id="cat-search-input" placeholder="Search categories…" autocomplete="off" />
+            <ul class="cat-option-list" id="cat-option-list" role="listbox">
+              <li class="cat-option active" data-cat="all" role="option"><span class="cat-opt-label">All categories</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="ai-assistants" role="option"><span class="cat-opt-label">AI Assistants</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="ppc-paid-ads" role="option"><span class="cat-opt-label">PPC &amp; Paid Ads</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="seo-aeo" role="option"><span class="cat-opt-label">SEO &amp; AEO</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="content-copy" role="option"><span class="cat-opt-label">Content &amp; Copy</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="image-generation" role="option"><span class="cat-opt-label">Image Generation</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="video-audio" role="option"><span class="cat-opt-label">Video &amp; Audio</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="analytics-reporting" role="option"><span class="cat-opt-label">Analytics &amp; Reporting</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="social-media" role="option"><span class="cat-opt-label">Social Media</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="email-marketing" role="option"><span class="cat-opt-label">Email Marketing</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="automation" role="option"><span class="cat-opt-label">Automation</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="landing-pages-cro" role="option"><span class="cat-opt-label">Landing Pages &amp; CRO</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="competitive-intel" role="option"><span class="cat-opt-label">Competitive Intel</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="crm-sales" role="option"><span class="cat-opt-label">CRM &amp; Sales</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="chatbots-messaging" role="option"><span class="cat-opt-label">Chatbots &amp; Messaging</span><span class="opt-count"></span></li>
+              <li class="cat-option" data-cat="creator-branding" role="option"><span class="cat-opt-label">Personal Branding &amp; Creator</span><span class="opt-count"></span></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -708,22 +744,16 @@
     const PRICING_LABELS = { free:"Free", freemium:"Freemium", paid:"Paid", trial:"Free Trial" };
 
     let activeCat = "all";
-    let searchQuery = "";
 
     function renderTools() {
       const grid = document.getElementById("tools-grid");
       const noResults = document.getElementById("no-results");
-      const q = searchQuery.toLowerCase();
 
       let visible = 0;
       grid.innerHTML = "";
 
       TOOLS.forEach(tool => {
         if (activeCat !== "all" && tool.cat !== activeCat) return;
-        if (q && !tool.name.toLowerCase().includes(q) &&
-            !tool.desc.toLowerCase().includes(q) &&
-            !tool.tags.some(t => t.toLowerCase().includes(q)) &&
-            !tool.catLabel.toLowerCase().includes(q)) return;
         visible++;
 
         const pricingClass = tool.pricing === "free-trial" ? "trial" : tool.pricing;
@@ -743,7 +773,7 @@
           <div class="tc-tags">${tool.tags.map(t => `<span class="tc-tag">${t}</span>`).join("")}</div>
           <div class="tc-footer">
             <span class="tc-pricing ${pricingClass}">${PRICING_LABELS[tool.pricing] || tool.pricing}</span>
-            <a href="${tool.url}" class="tc-link" target="_blank" rel="noopener noreferrer">Visit site →</a>
+            <a href="${tool.url}" class="tc-link" target="_blank" rel="nofollow noopener noreferrer">Visit site →</a>
           </div>
         `;
         grid.appendChild(card);
@@ -789,9 +819,15 @@
 
     function setCategory(cat, pushUrl, animate) {
       activeCat = cat;
+      // Sync pills
       document.querySelectorAll(".filter-btn").forEach(b => {
         b.classList.toggle("active", b.dataset.cat === cat);
       });
+      // Sync dropdown label
+      const selLabel = document.getElementById("cat-select-label");
+      if (selLabel) selLabel.textContent = cat === "all" ? "All categories" : (CAT_LABELS[cat] || cat);
+      const selOpts = document.querySelectorAll(".cat-option");
+      selOpts.forEach(o => o.classList.toggle("active", o.dataset.cat === cat));
       if (pushUrl) {
         const url = cat === "all" ? "/ai-tools/" : "/ai-tools/" + cat + "/";
         window.history.pushState({ cat }, "", url);
@@ -813,17 +849,59 @@
       }
     }
 
-    // ── Category filter buttons ────────────────────────────────────────────
+    // ── Category filter buttons (pills) ───────────────────────────────────
     document.getElementById("filters").addEventListener("click", e => {
       const btn = e.target.closest(".filter-btn");
       if (!btn) return;
       setCategory(btn.dataset.cat, true, true);
     });
 
-    // ── Search ────────────────────────────────────────────────────────────
-    document.getElementById("search-input").addEventListener("input", e => {
-      searchQuery = e.target.value;
-      renderTools();
+    // ── Category search dropdown ──────────────────────────────────────────
+    const catSelectBtn   = document.getElementById("cat-select-btn");
+    const catSelectPanel = document.getElementById("cat-select-panel");
+    const catSearchInput = document.getElementById("cat-search-input");
+    const catOptionList  = document.getElementById("cat-option-list");
+
+    // Populate counts
+    const catCounts = { all: TOOLS.length };
+    TOOLS.forEach(t => { catCounts[t.cat] = (catCounts[t.cat] || 0) + 1; });
+    catOptionList.querySelectorAll(".cat-option").forEach(opt => {
+      const countEl = opt.querySelector(".opt-count");
+      const count = catCounts[opt.dataset.cat];
+      if (countEl && count !== undefined) countEl.textContent = count;
+    });
+
+    catSelectBtn.addEventListener("click", () => {
+      const isOpen = catSelectBtn.classList.toggle("open");
+      catSelectPanel.classList.toggle("open", isOpen);
+      catSelectBtn.setAttribute("aria-expanded", isOpen);
+      if (isOpen) { catSearchInput.value = ""; filterCatOpts(""); catSearchInput.focus(); }
+    });
+
+    document.addEventListener("click", e => {
+      if (!e.target.closest("#cat-select")) {
+        catSelectBtn.classList.remove("open");
+        catSelectPanel.classList.remove("open");
+        catSelectBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    catSearchInput.addEventListener("input", e => filterCatOpts(e.target.value.toLowerCase()));
+
+    function filterCatOpts(q) {
+      catOptionList.querySelectorAll(".cat-option").forEach(opt => {
+        const label = opt.querySelector(".cat-opt-label").textContent.toLowerCase();
+        opt.classList.toggle("hidden-opt", q !== "" && !label.includes(q));
+      });
+    }
+
+    catOptionList.addEventListener("click", e => {
+      const opt = e.target.closest(".cat-option");
+      if (!opt) return;
+      catSelectBtn.classList.remove("open");
+      catSelectPanel.classList.remove("open");
+      catSelectBtn.setAttribute("aria-expanded", "false");
+      setCategory(opt.dataset.cat, true, true);
     });
 
     // ── Handle back/forward navigation ────────────────────────────────────
