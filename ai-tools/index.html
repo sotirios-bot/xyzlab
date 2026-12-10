@@ -243,6 +243,8 @@
             <li class="cat-option" data-cat="landing-pages-cro" role="option"><span class="cat-opt-label">Landing Pages &amp; CRO</span><span class="cat-count"></span></li>
             <li class="cat-option" data-cat="competitive-intel" role="option"><span class="cat-opt-label">Competitive Intel</span><span class="cat-count"></span></li>
             <li class="cat-option" data-cat="crm-sales" role="option"><span class="cat-opt-label">CRM &amp; Sales</span><span class="cat-count"></span></li>
+            <li class="cat-option" data-cat="chatbots-messaging" role="option"><span class="cat-opt-label">Chatbots &amp; Messaging</span><span class="cat-count"></span></li>
+            <li class="cat-option" data-cat="creator-branding" role="option"><span class="cat-opt-label">Personal Branding &amp; Creator</span><span class="cat-count"></span></li>
           </ul>
         </div>
       </div>
@@ -372,6 +374,16 @@
         bestFor:"X/Twitter trend research", pricing:"freemium",
         tags:["Social Listening","Real-Time","X Data","Research"],
         url:"https://grok.com/" },
+      { name:"DeepSeek", emoji:"🌊", cat:"ai-assistants", catLabel:"AI Assistants",
+        desc:"Open-source Chinese AI model with strong reasoning and coding capabilities — available free via web and API, with performance rivalling top closed models.",
+        bestFor:"Free high-performance AI reasoning", pricing:"free",
+        tags:["Open Source","Reasoning","Coding","API","Free"],
+        url:"https://www.deepseek.com/" },
+      { name:"Kimi", emoji:"🌙", cat:"ai-assistants", catLabel:"AI Assistants",
+        desc:"Moonshot AI's assistant with an industry-leading 1M-token context window — ideal for processing long documents, reports and large data sets.",
+        bestFor:"Processing very long documents", pricing:"freemium",
+        tags:["Long Context","1M Tokens","Document Analysis","Research","Multilingual"],
+        url:"https://kimi.ai/" },
 
       // ── PPC & Paid Ads ─────────────────────────────────────────────────
       { name:"Optmyzr", emoji:"🎯", cat:"ppc-paid-ads", catLabel:"PPC & Paid Ads",
@@ -641,6 +653,50 @@
         bestFor:"Cold email at scale", pricing:"paid",
         tags:["Cold Email","Inbox Rotation","AI Personalisation","Deliverability","Outreach"],
         url:"https://instantly.ai/" },
+
+      // ── Chatbots & Messaging ──────────────────────────────────────────────
+      { name:"ManyChat", emoji:"🤳", cat:"chatbots-messaging", catLabel:"Chatbots & Messaging",
+        desc:"Leading chatbot platform for Meta — automate Instagram DMs, Facebook Messenger and WhatsApp to capture leads and run conversational campaigns at scale.",
+        bestFor:"Instagram & WhatsApp DM automation", pricing:"freemium",
+        tags:["Instagram DMs","WhatsApp","Meta","Lead Gen","Flow Builder"],
+        url:"https://manychat.com/" },
+      { name:"Chatfuel", emoji:"🤖", cat:"chatbots-messaging", catLabel:"Chatbots & Messaging",
+        desc:"AI-powered chatbot builder for Facebook, Instagram and WhatsApp — create automated conversation flows and AI agents without writing code.",
+        bestFor:"Facebook & Instagram AI chatbots", pricing:"freemium",
+        tags:["Facebook","Instagram","WhatsApp","No-Code","AI Agent"],
+        url:"https://chatfuel.com/" },
+      { name:"Tidio", emoji:"💬", cat:"chatbots-messaging", catLabel:"Chatbots & Messaging",
+        desc:"Live chat and AI chatbot for websites — combines human support with automation to handle customer queries 24/7, with deep Shopify integration.",
+        bestFor:"Website live chat + AI bot", pricing:"freemium",
+        tags:["Live Chat","AI Chatbot","eCommerce","Shopify","Support"],
+        url:"https://www.tidio.com/" },
+      { name:"Intercom", emoji:"📱", cat:"chatbots-messaging", catLabel:"Chatbots & Messaging",
+        desc:"Customer messaging platform with Fin AI — resolve support queries automatically, run product tours and send targeted outreach messages.",
+        bestFor:"SaaS customer messaging & AI support", pricing:"paid",
+        tags:["AI Support","SaaS","Product Tours","Outreach","Customer Success"],
+        url:"https://www.intercom.com/" },
+
+      // ── Personal Branding & Creator ───────────────────────────────────────
+      { name:"Taplio", emoji:"💼", cat:"creator-branding", catLabel:"Personal Branding & Creator",
+        desc:"LinkedIn growth tool for creators and ghostwriters — AI post generation, scheduling, engagement tracking and carousel builder in one place.",
+        bestFor:"LinkedIn content creation & growth", pricing:"paid",
+        tags:["LinkedIn","AI Post Writing","Scheduling","Carousels","Ghostwriting"],
+        url:"https://taplio.com/" },
+      { name:"Shield Analytics", emoji:"🛡️", cat:"creator-branding", catLabel:"Personal Branding & Creator",
+        desc:"Advanced LinkedIn analytics for creators — tracks post performance, follower growth, engagement benchmarks and content ROI over time.",
+        bestFor:"LinkedIn creator analytics", pricing:"paid",
+        tags:["LinkedIn Analytics","Follower Growth","Post Performance","Benchmarks","Creator"],
+        url:"https://shieldapp.ai/" },
+      { name:"AuthoredUp", emoji:"✍️", cat:"creator-branding", catLabel:"Personal Branding & Creator",
+        desc:"LinkedIn post editor and analytics — write formatted posts with rich text, preview before publishing and analyse historical performance data.",
+        bestFor:"LinkedIn post writing & formatting", pricing:"freemium",
+        tags:["LinkedIn","Post Editor","Rich Text","Formatting","Analytics"],
+        url:"https://authoredupapp.com/" },
+      { name:"Typefully", emoji:"🧵", cat:"creator-branding", catLabel:"Personal Branding & Creator",
+        desc:"AI-powered writer for LinkedIn and X (Twitter) — draft threads and posts with AI, schedule across platforms and track engagement analytics.",
+        bestFor:"LinkedIn & X thread writing with AI", pricing:"freemium",
+        tags:["LinkedIn","X / Twitter","AI Writing","Threads","Scheduling"],
+        url:"https://typefully.com/" },
     ];
 
     const CAT_LABELS = {
@@ -656,7 +712,9 @@
       "automation": "Automation",
       "landing-pages-cro": "Landing Pages & CRO",
       "competitive-intel": "Competitive Intel",
-      "crm-sales": "CRM & Sales"
+      "crm-sales": "CRM & Sales",
+      "chatbots-messaging": "Chatbots & Messaging",
+      "creator-branding": "Personal Branding & Creator"
     };
 
     const PRICING_LABELS = { free:"Free", freemium:"Freemium", paid:"Paid", trial:"Free Trial" };
