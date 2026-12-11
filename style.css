@@ -300,14 +300,12 @@ ul { list-style: none; }
 .nav-dropdown:not(.nav-mega) a:hover { color: var(--primary); background: var(--light); }
 
 /* ---- Language selector ---- */
-.lang-selector > a { display: inline-flex; align-items: center; gap: .4rem; }
+.lang-selector > a { display: inline-flex; align-items: center; gap: .5rem; }
 .lang-current-label { font-weight: 700; font-size: .85rem; letter-spacing: .04em; }
-.lang-flag-img { width: 28px; height: 21px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex-shrink: 0; vertical-align: middle; display: inline-block; }
-.lang-dropdown { min-width: 164px; }
-.lang-dropdown a { display: flex; align-items: center; gap: .55rem; }
-.lang-code-badge { font-size: .7rem; font-weight: 700; color: var(--primary); min-width: 1.6rem; letter-spacing: .04em; }
+.lang-flag-img { display: block; width: 28px; height: 21px; border-radius: 2px; border: 1px solid rgba(0,0,0,.15); flex-shrink: 0; object-fit: cover; }
+.lang-dropdown { min-width: 160px; }
+.lang-dropdown a { display: flex; align-items: center; gap: .6rem; padding: .45rem .9rem; }
 .lang-active { color: var(--primary) !important; font-weight: 600; }
-.lang-active .lang-code-badge { color: var(--primary); }
 
 /* Mega menu — anchored to .nav container width, not the individual li */
 .nav-has-dropdown:has(> .nav-mega) { position: static; }

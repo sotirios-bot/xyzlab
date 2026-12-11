@@ -102,7 +102,7 @@ if (form) {
   ];
 
   function flagImg(cc) {
-    return '<img src="/img/flags/' + cc + '.svg" width="28" height="21" alt="" class="lang-flag-img" aria-hidden="true">';
+    return '<img src="/img/flags/' + cc + '.svg" width="28" height="21" alt="" class="lang-flag-img" aria-hidden="true" style="object-fit:cover">';
   }
 
   var path = location.pathname;
