@@ -101,17 +101,8 @@ if (form) {
     { code: 'ru', cc: 'ru', label: 'RU', name: 'Русский' },
   ];
 
-  // Load flag-icons CSS once
-  if (!document.getElementById('flag-icons-css')) {
-    var link = document.createElement('link');
-    link.id = 'flag-icons-css';
-    link.rel = 'stylesheet';
-    link.href = 'https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css';
-    document.head.appendChild(link);
-  }
-
   function flagImg(cc) {
-    return '<span class="fi fi-' + cc + ' lang-flag-img"></span>';
+    return '<img src="/img/flags/' + cc + '.svg" width="20" height="15" alt="" class="lang-flag-img" aria-hidden="true">';
   }
 
   var path = location.pathname;
