@@ -101,8 +101,17 @@ if (form) {
     { code: 'ru', cc: 'ru', label: 'RU', name: 'Русский' },
   ];
 
-  function flagImg(cc, label) {
-    return '<img src="https://flagcdn.com/20x15/' + cc + '.png" width="20" height="15" alt="' + label + '" class="lang-flag-img">';
+  // Load flag-icons CSS once
+  if (!document.getElementById('flag-icons-css')) {
+    var link = document.createElement('link');
+    link.id = 'flag-icons-css';
+    link.rel = 'stylesheet';
+    link.href = 'https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css';
+    document.head.appendChild(link);
+  }
+
+  function flagImg(cc) {
+    return '<span class="fi fi-' + cc + ' lang-flag-img"></span>';
   }
 
   var path = location.pathname;
@@ -120,7 +129,7 @@ if (form) {
   var items = LANGS.map(function(l) {
     var isCurrent = l.code === currentLang;
     return '<li><a href="' + langUrl(l.code) + '"' + (isCurrent ? ' class="lang-active"' : '') + '>' +
-      flagImg(l.cc, l.label) +
+      flagImg(l.cc) +
       '<span class="lang-code-badge">' + l.label + '</span>' + l.name + '</a></li>';
   }).join('');
 
@@ -130,7 +139,7 @@ if (form) {
   li.className = 'nav-has-dropdown lang-selector';
   li.innerHTML =
     '<a href="#" onclick="return false;" aria-haspopup="true">' +
-      flagImg(currentLangObj.cc, currentLangObj.label) +
+      flagImg(currentLangObj.cc) +
       '<span class="lang-current-label">' + currentLangObj.label + '</span>' +
       '<span class="nav-caret">▾</span>' +
     '</a>' +

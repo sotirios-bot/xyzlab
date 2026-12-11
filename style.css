@@ -302,7 +302,7 @@ ul { list-style: none; }
 /* ---- Language selector ---- */
 .lang-selector > a { display: inline-flex; align-items: center; gap: .4rem; }
 .lang-current-label { font-weight: 700; font-size: .85rem; letter-spacing: .04em; }
-.lang-flag-img { display: inline-block; border-radius: 2px; vertical-align: middle; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex-shrink: 0; }
+.lang-flag-img { width: 20px !important; height: 15px !important; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex-shrink: 0; vertical-align: middle; }
 .lang-dropdown { min-width: 164px; }
 .lang-dropdown a { display: flex; align-items: center; gap: .55rem; }
 .lang-code-badge { font-size: .7rem; font-weight: 700; color: var(--primary); min-width: 1.6rem; letter-spacing: .04em; }
