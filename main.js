@@ -102,7 +102,7 @@ if (form) {
   ];
 
   function flagImg(cc) {
-    return '<img src="/img/flags/' + cc + '.svg" width="20" height="15" alt="" class="lang-flag-img" aria-hidden="true">';
+    return '<img src="/img/flags/' + cc + '.svg" width="28" height="21" alt="" class="lang-flag-img" aria-hidden="true">';
   }
 
   var path = location.pathname;
@@ -120,8 +120,7 @@ if (form) {
   var items = LANGS.map(function(l) {
     var isCurrent = l.code === currentLang;
     return '<li><a href="' + langUrl(l.code) + '"' + (isCurrent ? ' class="lang-active"' : '') + '>' +
-      flagImg(l.cc) +
-      '<span class="lang-code-badge">' + l.label + '</span>' + l.name + '</a></li>';
+      flagImg(l.cc) + l.name + '</a></li>';
   }).join('');
 
   var currentLangObj = LANGS.find(function(l) { return l.code === currentLang; });
