@@ -93,13 +93,17 @@ if (form) {
   ]);
 
   var LANGS = [
-    { code: 'en', flag: '🇬🇧', label: 'EN', name: 'English' },
-    { code: 'de', flag: '🇩🇪', label: 'DE', name: 'Deutsch' },
-    { code: 'es', flag: '🇪🇸', label: 'ES', name: 'Español' },
-    { code: 'fr', flag: '🇫🇷', label: 'FR', name: 'Français' },
-    { code: 'pt', flag: '🇵🇹', label: 'PT', name: 'Português' },
-    { code: 'ru', flag: '🇷🇺', label: 'RU', name: 'Русский' },
+    { code: 'en', cc: 'gb', label: 'EN', name: 'English' },
+    { code: 'de', cc: 'de', label: 'DE', name: 'Deutsch' },
+    { code: 'es', cc: 'es', label: 'ES', name: 'Español' },
+    { code: 'fr', cc: 'fr', label: 'FR', name: 'Français' },
+    { code: 'pt', cc: 'pt', label: 'PT', name: 'Português' },
+    { code: 'ru', cc: 'ru', label: 'RU', name: 'Русский' },
   ];
+
+  function flagImg(cc, label) {
+    return '<img src="https://flagcdn.com/20x15/' + cc + '.png" width="20" height="15" alt="' + label + '" class="lang-flag-img">';
+  }
 
   var path = location.pathname;
   var langMatch = path.match(/^\/(de|es|fr|pt|ru)\//);
@@ -116,7 +120,7 @@ if (form) {
   var items = LANGS.map(function(l) {
     var isCurrent = l.code === currentLang;
     return '<li><a href="' + langUrl(l.code) + '"' + (isCurrent ? ' class="lang-active"' : '') + '>' +
-      '<span class="lang-flag">' + l.flag + '</span>' +
+      flagImg(l.cc, l.label) +
       '<span class="lang-code-badge">' + l.label + '</span>' + l.name + '</a></li>';
   }).join('');
 
@@ -126,7 +130,7 @@ if (form) {
   li.className = 'nav-has-dropdown lang-selector';
   li.innerHTML =
     '<a href="#" onclick="return false;" aria-haspopup="true">' +
-      '<span class="lang-flag lang-flag-trigger">' + currentLangObj.flag + '</span>' +
+      flagImg(currentLangObj.cc, currentLangObj.label) +
       '<span class="lang-current-label">' + currentLangObj.label + '</span>' +
       '<span class="nav-caret">▾</span>' +
     '</a>' +
