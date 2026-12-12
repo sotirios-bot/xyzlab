@@ -108,40 +108,40 @@
     .dir-results-bar { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 0 .75rem; font-size: .83rem; color: var(--mid); border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; }
     .dir-results-bar strong { color: var(--dark); }
 
-    /* ── Tools grid ── */
-    .tools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; transition: opacity .15s ease, transform .15s ease; }
-    @media (max-width: 900px) { .tools-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 540px) { .tools-grid { grid-template-columns: 1fr; } }
+    /* ── Tools list ── */
+    .tools-grid { display: flex; flex-direction: column; gap: .6rem; transition: opacity .15s ease, transform .15s ease; }
 
-    /* ── Tool card ── */
+    /* ── Tool card (mobile-first vertical) ── */
     .tool-card {
       border: 1.5px solid var(--border);
       border-radius: var(--radius);
-      padding: 1.4rem 1.3rem 1.2rem;
+      padding: 1.1rem 1.1rem 1rem;
       display: flex;
       flex-direction: column;
-      gap: .6rem;
-      transition: box-shadow .2s, border-color .2s, transform .2s;
+      gap: .55rem;
+      transition: box-shadow .2s, border-color .2s;
       background: #fff;
     }
-    .tool-card:hover { box-shadow: 0 8px 30px rgba(8,191,173,.1); border-color: rgba(8,191,173,.35); transform: translateY(-3px); }
+    .tool-card:hover { box-shadow: 0 4px 20px rgba(8,191,173,.1); border-color: rgba(8,191,173,.35); }
     .tool-card.hidden { display: none; }
 
-    .tc-header { display: flex; align-items: flex-start; gap: .9rem; }
-    .tc-emoji { width: 46px; height: 46px; background: var(--light); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; }
+    .tc-header { display: flex; align-items: flex-start; gap: .8rem; }
+    .tc-emoji { width: 42px; height: 42px; background: var(--light); border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 1.35rem; flex-shrink: 0; }
     .tc-title-wrap { flex: 1; min-width: 0; }
     .tc-name { font-size: 1rem; font-weight: 700; color: var(--dark); line-height: 1.25; }
     .tc-cat { font-size: .72rem; font-weight: 600; color: var(--primary); letter-spacing: .02em; margin-top: .18rem; text-transform: uppercase; }
 
-    .tc-desc { font-size: .86rem; color: var(--mid); line-height: 1.6; flex: 1; }
+    .tc-body { display: flex; flex-direction: column; gap: .4rem; }
+    .tc-desc { font-size: .86rem; color: var(--mid); line-height: 1.6; margin: 0; }
 
+    .tc-tags { display: flex; flex-wrap: wrap; gap: .3rem; }
+    .tc-tag { font-size: .72rem; font-weight: 500; padding: .2rem .55rem; border-radius: 50px; background: var(--light); color: var(--mid); border: 1px solid var(--border); }
+
+    .tc-side { display: flex; flex-direction: column; gap: .45rem; }
     .tc-bestfor { font-size: .8rem; color: var(--dark); font-weight: 600; }
     .tc-bestfor span { color: var(--mid); font-weight: 400; }
 
-    .tc-tags { display: flex; flex-wrap: wrap; gap: .35rem; }
-    .tc-tag { font-size: .72rem; font-weight: 500; padding: .22rem .6rem; border-radius: 50px; background: var(--light); color: var(--mid); border: 1px solid var(--border); }
-
-    .tc-footer { display: flex; align-items: center; justify-content: space-between; margin-top: .25rem; padding-top: .75rem; border-top: 1px solid var(--border); }
+    .tc-footer { display: flex; align-items: center; gap: .75rem; }
     .tc-pricing { font-size: .72rem; font-weight: 700; padding: .2rem .65rem; border-radius: 50px; letter-spacing: .02em; }
     .tc-pricing.free     { background: #e6f9f6; color: #0a9980; }
     .tc-pricing.freemium { background: #e6f4ff; color: #0066cc; }
@@ -149,6 +149,15 @@
     .tc-pricing.trial    { background: #fff7e6; color: #b35900; }
     .tc-link { font-size: .8rem; font-weight: 600; color: var(--primary); display: inline-flex; align-items: center; gap: .25rem; }
     .tc-link:hover { text-decoration: underline; }
+
+    /* ── Desktop list layout ── */
+    @media (min-width: 541px) {
+      .tool-card { flex-direction: row; align-items: stretch; padding: .85rem 1.1rem; gap: 0; }
+      .tc-header { min-width: 190px; max-width: 190px; padding-right: 1rem; border-right: 1px solid var(--border); align-items: flex-start; align-self: center; }
+      .tc-body { flex: 1; min-width: 0; padding: 0 1.1rem; justify-content: center; }
+      .tc-side { min-width: 155px; border-left: 1px solid var(--border); padding-left: 1rem; justify-content: center; align-items: flex-end; }
+      .tc-footer { flex-direction: column; align-items: flex-end; gap: .4rem; }
+    }
 
     /* ── No results ── */
     .no-results { text-align: center; padding: 4rem 1rem; color: var(--mid); display: none; }
@@ -781,12 +790,16 @@
               <div class="tc-cat">${tool.catLabel}</div>
             </div>
           </div>
-          <p class="tc-desc">${tool.desc}</p>
-          <div class="tc-bestfor">Ideal para: <span>${tool.bestFor}</span></div>
-          <div class="tc-tags">${tool.tags.map(t => `<span class="tc-tag">${t}</span>`).join("")}</div>
-          <div class="tc-footer">
-            <span class="tc-pricing ${pricingClass}">${PRICING_LABELS[tool.pricing] || tool.pricing}</span>
-            <a href="${tool.url}" class="tc-link" target="_blank" rel="nofollow noopener noreferrer">Visitar sitio →</a>
+          <div class="tc-body">
+            <p class="tc-desc">${tool.desc}</p>
+            <div class="tc-tags">${tool.tags.map(t => `<span class="tc-tag">${t}</span>`).join("")}</div>
+          </div>
+          <div class="tc-side">
+            <div class="tc-bestfor">Ideal para: <span>${tool.bestFor}</span></div>
+            <div class="tc-footer">
+              <span class="tc-pricing ${pricingClass}">${PRICING_LABELS[tool.pricing] || tool.pricing}</span>
+              <a href="${tool.url}" class="tc-link" target="_blank" rel="nofollow noopener noreferrer">Visitar sitio →</a>
+            </div>
           </div>
         `;
         grid.appendChild(card);
