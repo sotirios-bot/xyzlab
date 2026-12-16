@@ -65,26 +65,29 @@
       border: 2.5px solid var(--featured-gold);
       border-radius: var(--radius);
       background: var(--featured-bg);
-      box-shadow: 0 8px 40px rgba(254,197,92,.28);
-      padding: 1.75rem 1.5rem 1.5rem;
+      box-shadow: 0 10px 48px rgba(254,197,92,.32);
+      padding: 2rem 1.75rem 1.75rem;
       display: flex;
       flex-direction: column;
-      gap: .8rem;
+      gap: .9rem;
     }
     @media (min-width: 541px) {
-      .tool-card--featured { flex-direction: row; align-items: stretch; gap: 0; padding: 1.4rem 1.5rem; }
+      .tool-card--featured { flex-direction: row; align-items: stretch; gap: 0; padding: 1.6rem 1.75rem; }
     }
 
     .tfc-header { display: flex; align-items: flex-start; gap: .9rem; }
-    .tfc-logo { width: 64px; height: 64px; border-radius: 12px; background: #fff; border: 1.5px solid rgba(254,197,92,.5); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
+    .tfc-logo { width: 80px; height: 80px; border-radius: 14px; background: #fff; border: 1.5px solid rgba(254,197,92,.5); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
     .tfc-logo img { width: 100%; height: 100%; object-fit: contain; }
     .tfc-title-wrap { flex: 1; min-width: 0; }
-    .tfc-name { font-size: 1.3rem; font-weight: 800; color: var(--dark); line-height: 1.2; }
+    .tfc-name { font-size: 1.35rem; font-weight: 800; color: var(--dark); line-height: 1.2; }
     .tfc-cat { font-size: .75rem; font-weight: 600; color: var(--primary); letter-spacing: .02em; margin-top: .2rem; text-transform: uppercase; }
 
-    .tfc-body { display: flex; flex-direction: column; gap: .5rem; }
+    .tfc-body { display: flex; flex-direction: column; gap: .55rem; }
     .tfc-desc { font-size: .95rem; color: var(--mid); line-height: 1.65; margin: 0; }
     .tfc-desc strong { color: var(--dark); }
+    .tfc-usps { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .25rem; }
+    .tfc-usps li { font-size: .84rem; color: var(--dark); display: flex; align-items: baseline; gap: .4rem; }
+    .tfc-usps li::before { content: "✓"; color: var(--featured-gold-dark); font-weight: 700; flex-shrink: 0; }
     .tfc-tags { display: flex; flex-wrap: wrap; gap: .3rem; }
     .tfc-tag { font-size: .72rem; font-weight: 500; padding: .22rem .6rem; border-radius: 50px; background: rgba(254,197,92,.18); color: #7a5500; border: 1px solid rgba(254,197,92,.5); }
 
@@ -97,7 +100,7 @@
     .tfc-link:hover { text-decoration: underline; }
 
     @media (min-width: 541px) {
-      .tfc-header { min-width: 230px; max-width: 230px; padding-right: 1.1rem; border-right: 1px solid rgba(254,197,92,.5); align-items: flex-start; align-self: center; }
+      .tfc-header { min-width: 250px; max-width: 250px; padding-right: 1.1rem; border-right: 1px solid rgba(254,197,92,.5); align-items: flex-start; align-self: center; }
       .tfc-body { flex: 1; min-width: 0; padding: 0 1.25rem; justify-content: center; }
       .tfc-side { width: 155px; flex: 0 0 155px; border-left: 1px solid rgba(254,197,92,.5); padding-left: 1.1rem; justify-content: center; align-items: flex-end; }
       .tfc-footer { flex-direction: column; align-items: flex-end; gap: .4rem; }
@@ -144,8 +147,8 @@
     .feat-steps { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .6rem; }
     .feat-step { display: flex; align-items: flex-start; gap: 1rem; background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; }
     .feat-step .step-num { width: 32px; height: 32px; border-radius: 50%; background: var(--featured-bg); border: 1.5px solid var(--featured-gold); display: flex; align-items: center; justify-content: center; font-size: .82rem; font-weight: 800; color: var(--featured-gold-dark); flex-shrink: 0; }
-    .feat-step .step-text { display: flex; flex-direction: column; gap: .2rem; padding-top: .35rem; }
-    .feat-step .step-text strong { font-size: .95rem; font-weight: 700; color: var(--dark); line-height: 1.4; }
+    .feat-step .step-text { font-size: .95rem; color: var(--dark); line-height: 1.5; padding-top: .35rem; }
+    .feat-step .step-text strong { font-weight: 700; }
     .feat-step .step-text a { color: var(--primary); font-weight: 600; text-decoration: none; }
     .feat-step .step-text a:hover { text-decoration: underline; }
 
@@ -237,10 +240,10 @@
 
       <ul class="feat-bullets">
         <li>🥇 <strong>RESERVE the Top 1 Position</strong> (first comes, first serve)</li>
+        <li>⚠️ <strong>ONLY 3 featured listings</strong> per category available</li>
         <li>📐 Bigger, more prominent featured card</li>
         <li>✏️ Customise your logo and tool description</li>
         <li>⭐ Add unique selling points</li>
-        <li>⚠️ <strong>ONLY 3 featured listings</strong> per category available</li>
       </ul>
 
       <p class="example-label">⭐ Featured listing</p>
@@ -258,6 +261,11 @@
           </div>
           <div class="tfc-body">
             <p class="tfc-desc">Your custom tool description written by <strong>YOU</strong>, to resonate with your audience.</p>
+            <ul class="tfc-usps">
+              <li>Your unique selling point</li>
+              <li>Another differentiator</li>
+              <li>Why marketers should choose you</li>
+            </ul>
             <div class="tfc-tags">
               <span class="tfc-tag">Custom Tag 1</span>
               <span class="tfc-tag">Custom Tag 2</span>
@@ -331,25 +339,25 @@
         <li class="feat-step">
           <div class="step-num">1</div>
           <div class="step-text">
-            <strong>Click on the ⭐ Get Featured → button</strong>
+            Click on the <strong>⭐ Get Featured →</strong> button
           </div>
         </li>
         <li class="feat-step">
           <div class="step-num">2</div>
           <div class="step-text">
-            <strong>Complete payment to reserve your spot</strong>
+            Complete payment to reserve your spot
           </div>
         </li>
         <li class="feat-step">
           <div class="step-num">3</div>
           <div class="step-text">
-            <strong>Reply to the email with your company's info and requested changes</strong>
+            Reply to the email with your company's info and requested changes
           </div>
         </li>
         <li class="feat-step">
           <div class="step-num">4</div>
           <div class="step-text">
-            <strong>Your featured listing will be live within 1-3 business days!</strong>
+            Your featured listing will be live within <strong>1-3 business days!</strong>
           </div>
         </li>
       </ol>
