@@ -2130,6 +2130,8 @@ a.service-icon { text-decoration: none; }
 .floating-btn--youtube   { background: #ff0000; }
 .floating-btn--newsletter { background: var(--secondary); color: var(--dark) !important; }
 .floating-btn--newsletter:hover { color: var(--dark) !important; }
+.floating-btn--featured  { background: var(--secondary); color: var(--dark) !important; box-shadow: 0 4px 20px rgba(254,197,92,.45); }
+.floating-btn--featured:hover { background: #e6a93a; color: var(--dark) !important; box-shadow: 0 6px 28px rgba(254,197,92,.55); }
 
 @media (max-width: 600px) {
   .floating-btns { right: .75rem; bottom: 1.25rem; }
