@@ -129,6 +129,7 @@
     .tc-emoji { width: 42px; height: 42px; background: var(--light); border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 1.35rem; flex-shrink: 0; }
     .tc-title-wrap { flex: 1; min-width: 0; }
     .tc-name { font-size: 1rem; font-weight: 700; color: var(--dark); line-height: 1.25; }
+    .tc-name a { color: inherit; text-decoration: none; }
     .tc-cat { font-size: .72rem; font-weight: 600; color: var(--primary); letter-spacing: .02em; margin-top: .18rem; text-transform: uppercase; }
 
     .tc-body { display: flex; flex-direction: column; gap: .4rem; }
@@ -808,7 +809,7 @@
           <div class="tc-header">
             <div class="tc-emoji">${tool.emoji}</div>
             <div class="tc-title-wrap">
-              <div class="tc-name">${tool.name}</div>
+              <div class="tc-name"><a href="${tool.url}" target="_blank" rel="nofollow noopener noreferrer">${tool.name}</a></div>
               <div class="tc-cat">${tool.catLabel}</div>
             </div>
           </div>
