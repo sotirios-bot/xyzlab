@@ -48,6 +48,10 @@
     .feat-hero .cta-btn { display: inline-block; background: var(--featured-gold); color: var(--dark); font-weight: 700; font-size: 1.05rem; padding: .9rem 2.4rem; border-radius: 50px; box-shadow: 0 4px 20px rgba(254,197,92,.45); transition: background .2s, box-shadow .2s, transform .2s; text-decoration: none; }
     .feat-hero .cta-btn:hover { background: var(--featured-gold-dark); box-shadow: 0 6px 28px rgba(254,197,92,.55); transform: translateY(-2px); }
     .feat-hero-btns { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
+    @media (max-width: 540px) {
+      .feat-hero-btns { flex-direction: column; align-items: stretch; }
+      .feat-hero-btns .cta-btn { width: 100%; text-align: center; }
+    }
     .feat-hero .cta-btn--secondary { background: transparent; border: 2px solid var(--featured-gold); color: var(--dark); box-shadow: none; }
     .feat-hero .cta-btn--secondary:hover { background: rgba(254,197,92,.12); box-shadow: none; transform: translateY(-2px); }
     .feat-cta .feat-hero-btns { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
