@@ -78,6 +78,11 @@
     .dir-hero h1 { font-size: clamp(1.6rem, 4vw, 2.5rem); font-weight: 800; color: var(--dark); line-height: 1.2; margin-bottom: .75rem; }
     .dir-hero h1 .highlight { color: var(--primary); }
     .dir-hero p { font-size: 1rem; color: var(--mid); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6; }
+    .dir-hero-cta { display: none; flex-direction: column; gap: .55rem; margin: -.25rem auto 1.25rem; max-width: 300px; width: 100%; }
+    .dir-hero-cta a { display: block; padding: .75rem 1rem; border-radius: 50px; font-size: .88rem; font-weight: 700; text-align: center; text-decoration: none; }
+    .dir-hero-cta .dir-cta-featured { background: var(--secondary); color: var(--dark); }
+    .dir-hero-cta .dir-cta-update { background: transparent; border: 2px solid var(--border); color: var(--dark); }
+    @media (max-width: 600px) { .dir-hero-cta { display: flex; } }
 
     /* ── Category search dropdown ── */
     .cat-filter-wrap { display: flex; justify-content: center; padding: 1.5rem 0 0; }
@@ -241,6 +246,10 @@
     <div class="dir-hero">
       <h1>Meilleurs <span class="highlight">Outils IA</span> pour les Marketeurs Digitaux</h1>
       <p>Répertoire sélectionné d'outils IA pour les marketeurs digitaux, filtré par catégorie, fonctionnalités clés et meilleur usage de chaque outil.</p>
+      <div class="dir-hero-cta">
+        <a href="/fr/ai-tools/get-featured/" class="dir-cta-featured">⭐ Se mettre en avant →</a>
+        <a href="/fr/ai-tools/get-featured/" class="dir-cta-update">✏️ Mettre à jour →</a>
+      </div>
       <div class="cat-filter-wrap">
         <div class="cat-select-wrap" id="cat-select">
           <button class="cat-select-btn" id="cat-select-btn" aria-expanded="false" aria-haspopup="listbox">
@@ -307,7 +316,7 @@
 
     <!-- CTA BANNER -->
     <div class="dir-cta">
-      <h2>Besoin de quelqu'un pour gérer vos campagnes ?</h2>
+      <h2>Prêt à vous mettre en avant ?</h2>
       <p>15+ ans de gestion PPC et SEO sur Google, Meta, LinkedIn, TikTok et plus.</p>
       <a href="/#contact" class="btn">Travaillez avec nous →</a>
     </div>

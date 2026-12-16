@@ -76,6 +76,11 @@
     .dir-hero h1 { font-size: clamp(1.6rem, 4vw, 2.5rem); font-weight: 800; color: var(--dark); line-height: 1.2; margin-bottom: .75rem; }
     .dir-hero h1 .highlight { color: var(--primary); }
     .dir-hero p { font-size: 1rem; color: var(--mid); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6; }
+    .dir-hero-cta { display: none; flex-direction: column; gap: .55rem; margin: -.25rem auto 1.25rem; max-width: 300px; width: 100%; }
+    .dir-hero-cta a { display: block; padding: .75rem 1rem; border-radius: 50px; font-size: .88rem; font-weight: 700; text-align: center; text-decoration: none; }
+    .dir-hero-cta .dir-cta-featured { background: var(--secondary); color: var(--dark); }
+    .dir-hero-cta .dir-cta-update { background: transparent; border: 2px solid var(--border); color: var(--dark); }
+    @media (max-width: 600px) { .dir-hero-cta { display: flex; } }
 
     .cat-filter-wrap { display: flex; justify-content: center; padding: 1.5rem 0 0; }
     .cat-select-wrap { position: relative; display: inline-block; }
@@ -234,6 +239,10 @@
     <div class="dir-hero">
       <h1>Beste <span class="highlight">KI-Tools</span> für digitale Marketer</h1>
       <p>Kuratiertes Verzeichnis von KI-Tools für digitale Marketer, gefiltert nach Kategorie, wichtigsten Funktionen und Einsatzmöglichkeiten.</p>
+      <div class="dir-hero-cta">
+        <a href="/de/ai-tools/get-featured/" class="dir-cta-featured">⭐ Jetzt featuren →</a>
+        <a href="/de/ai-tools/get-featured/" class="dir-cta-update">✏️ Listing aktualisieren →</a>
+      </div>
       <div class="cat-filter-wrap">
         <div class="cat-select-wrap" id="cat-select">
           <button class="cat-select-btn" id="cat-select-btn" aria-expanded="false" aria-haspopup="listbox">
@@ -300,7 +309,7 @@
 
     <!-- CTA BANNER -->
     <div class="dir-cta">
-      <h2>Jemanden für deine Kampagnen gesucht?</h2>
+      <h2>Bereit, featured zu werden?</h2>
       <p>15+ Jahre Erfahrung in PPC und SEO bei Google, Meta, LinkedIn, TikTok und mehr.</p>
       <a href="/#contact" class="btn">Kontakt aufnehmen →</a>
     </div>
