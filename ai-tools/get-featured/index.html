@@ -11,17 +11,17 @@
   <!-- End Google Tag Manager -->
   <link rel="icon" type="image/png" href="/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Get Featured in the AI Tools Directory | XYZ Lab</title>
-  <meta name="description" content="Feature your AI tool in the XYZ Lab directory. Get a top-of-list placement, bigger listing with your logo, custom description and tags — seen by digital marketers worldwide." />
+  <title>Get Featured in Best AI Tools | XYZ Lab</title>
+  <meta name="description" content="Feature your AI tool in the XYZ Lab directory. Get a top-of-list placement, bigger listing with your logo, custom description and tags, seen by digital marketers worldwide." />
   <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
   <link rel="canonical" href="https://xyzlab.com/ai-tools/get-featured/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xyzlab.com/ai-tools/get-featured/" />
-  <meta property="og:title" content="Get Featured in the AI Tools Directory | XYZ Lab" />
+  <meta property="og:title" content="Get Featured in Best AI Tools | XYZ Lab" />
   <meta property="og:description" content="Feature your AI tool in the XYZ Lab directory. Top-of-list placement, bigger listing with your logo, custom description and tags." />
   <meta property="og:image" content="https://xyzlab.com/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Get Featured in the AI Tools Directory | XYZ Lab" />
+  <meta name="twitter:title" content="Get Featured in Best AI Tools | XYZ Lab" />
   <meta name="twitter:description" content="Feature your AI tool in the XYZ Lab directory. Top-of-list placement, bigger listing with your logo, custom description and tags." />
   <meta name="twitter:image" content="https://xyzlab.com/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,6 +30,9 @@
   <link rel="stylesheet" href="/style.css?v=3" />
   <style>
     :root { --featured-gold: #fec55c; --featured-gold-dark: #e6a93a; --featured-bg: #fffbf0; }
+
+    /* ── Page wrapper ── */
+    .page-wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding: 1.5rem 1.25rem 0; }
 
     /* ── Breadcrumb tweak ── */
     .feat-breadcrumb { padding-top: .25rem; margin-bottom: 0; }
@@ -47,37 +50,41 @@
 
     /* ── Example section ── */
     .feat-example { max-width: 820px; margin: 0 auto 3rem; }
-    .feat-example > h2 { font-size: 1.35rem; font-weight: 800; color: var(--dark); margin-bottom: .4rem; text-align: center; }
-    .feat-example > .subhead { text-align: center; font-size: .9rem; color: var(--mid); margin-bottom: 1.75rem; }
     .example-label { font-size: .75rem; font-weight: 700; color: var(--mid); margin: 1.25rem 0 .55rem; letter-spacing: .05em; text-transform: uppercase; display: flex; align-items: center; gap: .4rem; }
+
+    /* ── Bullet list (above example) ── */
+    .feat-bullets { list-style: none; padding: 0; margin: 0 0 2rem; display: flex; flex-direction: column; gap: .5rem; max-width: 580px; margin-left: auto; margin-right: auto; }
+    .feat-bullets li { display: flex; align-items: baseline; gap: .55rem; font-size: 1rem; color: var(--dark); line-height: 1.45; }
+    .feat-bullets li strong { font-weight: 700; }
 
     /* ── Featured card ── */
     .feat-card-wrap { position: relative; }
     .feat-card-badge { position: absolute; top: -12px; left: 1.25rem; background: var(--featured-gold); color: var(--dark); font-size: .72rem; font-weight: 800; padding: .22rem .85rem; border-radius: 50px; letter-spacing: .05em; z-index: 1; }
 
     .tool-card--featured {
-      border: 2px solid var(--featured-gold);
+      border: 2.5px solid var(--featured-gold);
       border-radius: var(--radius);
       background: var(--featured-bg);
-      box-shadow: 0 6px 32px rgba(254,197,92,.22);
-      padding: 1.4rem 1.3rem 1.2rem;
+      box-shadow: 0 8px 40px rgba(254,197,92,.28);
+      padding: 1.75rem 1.5rem 1.5rem;
       display: flex;
       flex-direction: column;
-      gap: .7rem;
+      gap: .8rem;
     }
     @media (min-width: 541px) {
-      .tool-card--featured { flex-direction: row; align-items: stretch; gap: 0; padding: 1.1rem 1.3rem; }
+      .tool-card--featured { flex-direction: row; align-items: stretch; gap: 0; padding: 1.4rem 1.5rem; }
     }
 
     .tfc-header { display: flex; align-items: flex-start; gap: .9rem; }
-    .tfc-logo { width: 120px; height: 50px; border-radius: 10px; background: #fff; border: 1.5px solid rgba(254,197,92,.5); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; padding: .4rem .6rem; }
+    .tfc-logo { width: 64px; height: 64px; border-radius: 12px; background: #fff; border: 1.5px solid rgba(254,197,92,.5); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
     .tfc-logo img { width: 100%; height: 100%; object-fit: contain; }
     .tfc-title-wrap { flex: 1; min-width: 0; }
-    .tfc-name { font-size: 1.15rem; font-weight: 800; color: var(--dark); line-height: 1.2; }
+    .tfc-name { font-size: 1.3rem; font-weight: 800; color: var(--dark); line-height: 1.2; }
     .tfc-cat { font-size: .75rem; font-weight: 600; color: var(--primary); letter-spacing: .02em; margin-top: .2rem; text-transform: uppercase; }
 
-    .tfc-body { display: flex; flex-direction: column; gap: .45rem; }
-    .tfc-desc { font-size: .9rem; color: var(--mid); line-height: 1.65; margin: 0; }
+    .tfc-body { display: flex; flex-direction: column; gap: .5rem; }
+    .tfc-desc { font-size: .95rem; color: var(--mid); line-height: 1.65; margin: 0; }
+    .tfc-desc strong { color: var(--dark); }
     .tfc-tags { display: flex; flex-wrap: wrap; gap: .3rem; }
     .tfc-tag { font-size: .72rem; font-weight: 500; padding: .22rem .6rem; border-radius: 50px; background: rgba(254,197,92,.18); color: #7a5500; border: 1px solid rgba(254,197,92,.5); }
 
@@ -90,7 +97,7 @@
     .tfc-link:hover { text-decoration: underline; }
 
     @media (min-width: 541px) {
-      .tfc-header { min-width: 220px; max-width: 220px; padding-right: 1.1rem; border-right: 1px solid rgba(254,197,92,.5); align-items: flex-start; align-self: center; }
+      .tfc-header { min-width: 230px; max-width: 230px; padding-right: 1.1rem; border-right: 1px solid rgba(254,197,92,.5); align-items: flex-start; align-self: center; }
       .tfc-body { flex: 1; min-width: 0; padding: 0 1.25rem; justify-content: center; }
       .tfc-side { width: 155px; flex: 0 0 155px; border-left: 1px solid rgba(254,197,92,.5); padding-left: 1.1rem; justify-content: center; align-items: flex-end; }
       .tfc-footer { flex-direction: column; align-items: flex-end; gap: .4rem; }
@@ -131,14 +138,16 @@
     }
     .example-regular-cards { display: flex; flex-direction: column; gap: .5rem; }
 
-    /* ── Benefits ── */
-    .feat-benefits { max-width: 700px; margin: 0 auto 3rem; }
-    .feat-benefits h2 { font-size: 1.35rem; font-weight: 800; color: var(--dark); margin-bottom: 1.25rem; text-align: center; }
-    .feat-benefit-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .6rem; }
-    .feat-benefit-list li { display: flex; align-items: flex-start; gap: .9rem; background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; }
-    .feat-benefit-list li .icon { width: 36px; height: 36px; border-radius: 9px; background: var(--featured-bg); border: 1.5px solid var(--featured-gold); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
-    .feat-benefit-list li .text strong { display: block; font-size: .95rem; font-weight: 700; color: var(--dark); line-height: 1.3; }
-    .feat-benefit-list li .text span { font-size: .84rem; color: var(--mid); line-height: 1.5; }
+    /* ── How It Works ── */
+    .feat-howitworks { max-width: 700px; margin: 0 auto 3rem; }
+    .feat-howitworks h2 { font-size: 1.35rem; font-weight: 800; color: var(--dark); margin-bottom: 1.25rem; text-align: center; }
+    .feat-steps { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .6rem; }
+    .feat-step { display: flex; align-items: flex-start; gap: 1rem; background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; }
+    .feat-step .step-num { width: 32px; height: 32px; border-radius: 50%; background: var(--featured-bg); border: 1.5px solid var(--featured-gold); display: flex; align-items: center; justify-content: center; font-size: .82rem; font-weight: 800; color: var(--featured-gold-dark); flex-shrink: 0; }
+    .feat-step .step-text { display: flex; flex-direction: column; gap: .2rem; padding-top: .35rem; }
+    .feat-step .step-text strong { font-size: .95rem; font-weight: 700; color: var(--dark); line-height: 1.4; }
+    .feat-step .step-text a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    .feat-step .step-text a:hover { text-decoration: underline; }
 
     /* ── CTA block ── */
     .feat-cta { background: var(--dark); border-radius: 16px; padding: 2.75rem 2rem; text-align: center; max-width: 700px; margin: 0 auto 4rem; }
@@ -220,13 +229,19 @@
     <div class="feat-hero">
       <h1>Get Your Tool Featured<br>in the list of <span class="highlight">Best AI Tools!</span></h1>
       <p>Stand out as a featured listing! Put your tool at the top of the list with <strong>a bigger card, your logo, and custom messaging written for digital marketers.</strong></p>
-      <a href="mailto:hello@xyzlab.com?subject=Featured%20Listing%20in%20AI%20Tools%20Directory" class="cta-btn">⭐ Get Featured →</a>
+      <a href="https://buy.stripe.com/dRm14hcgUe7Xe4Tey8eUU00" class="cta-btn" target="_blank" rel="noopener">⭐ Get Featured →</a>
     </div>
 
     <!-- EXAMPLE (shown first) -->
     <div class="feat-example">
-      <h2>What it looks like</h2>
-      <p class="subhead">Featured listings appear at the top, visually distinct from every other entry.</p>
+
+      <ul class="feat-bullets">
+        <li>🥇 <strong>RESERVE the Top 1 Position</strong> (first comes, first serve)</li>
+        <li>📐 Bigger, more prominent featured card</li>
+        <li>✏️ Customise your logo and tool description</li>
+        <li>⭐ Add unique selling points</li>
+        <li>⚠️ <strong>ONLY 3 featured listings</strong> per category available</li>
+      </ul>
 
       <p class="example-label">⭐ Featured listing</p>
       <div class="feat-card-wrap">
@@ -234,7 +249,7 @@
         <div class="tool-card--featured">
           <div class="tfc-header">
             <div class="tfc-logo">
-              <img src="/xyz-lab-logo.png" alt="XYZ Lab" />
+              <img src="/xyz-lab-logo.png" alt="Your Logo" />
             </div>
             <div class="tfc-title-wrap">
               <div class="tfc-name">Your Tool Name</div>
@@ -242,7 +257,7 @@
             </div>
           </div>
           <div class="tfc-body">
-            <p class="tfc-desc"><strong>Your custom tool description</strong> written to resonate with digital marketers — highlighting your key differentiator and primary use case in one compelling sentence.</p>
+            <p class="tfc-desc">Your custom tool description written by <strong>YOU</strong>, to resonate with your audience.</p>
             <div class="tfc-tags">
               <span class="tfc-tag">Custom Tag 1</span>
               <span class="tfc-tag">Custom Tag 2</span>
@@ -271,7 +286,7 @@
             </div>
           </div>
           <div class="erc-body">
-            <p class="erc-desc"><strong>Standard tool entry</strong> with a default emoji, standard description and preset tags — no customisation.</p>
+            <p class="erc-desc"><strong>Standard tool entry</strong> with a default emoji, standard description and preset tags, no customisation.</p>
             <div class="erc-tags">
               <span class="erc-tag">Tag A</span>
               <span class="erc-tag">Tag B</span>
@@ -309,53 +324,42 @@
       </div>
     </div>
 
-    <!-- BENEFITS -->
-    <div class="feat-benefits">
-      <h2>What you get with a Featured Listing</h2>
-      <ul class="feat-benefit-list">
-        <li>
-          <div class="icon">🏆</div>
-          <div class="text">
-            <strong>Top of the list placement</strong>
-            <span>Your tool appears first in the directory, before all other listings — in every category filter it belongs to.</span>
+    <!-- HOW IT WORKS -->
+    <div class="feat-howitworks">
+      <h2>How It Works</h2>
+      <ol class="feat-steps">
+        <li class="feat-step">
+          <div class="step-num">1</div>
+          <div class="step-text">
+            <strong>Click on the ⭐ Get Featured → button</strong>
           </div>
         </li>
-        <li>
-          <div class="icon">📐</div>
-          <div class="text">
-            <strong>Bigger listing</strong>
-            <span>Featured cards are visually larger with a highlighted gold border and background — immediately noticeable as you scroll.</span>
+        <li class="feat-step">
+          <div class="step-num">2</div>
+          <div class="step-text">
+            <strong>Complete payment to reserve your spot</strong>
           </div>
         </li>
-        <li>
-          <div class="icon">🖼️</div>
-          <div class="text">
-            <strong>Your logo</strong>
-            <span>Your brand logo replaces the generic emoji icon, giving your tool a professional, recognisable presence.</span>
+        <li class="feat-step">
+          <div class="step-num">3</div>
+          <div class="step-text">
+            <strong>Reply to the email with your company's info and requested changes</strong>
           </div>
         </li>
-        <li>
-          <div class="icon">✏️</div>
-          <div class="text">
-            <strong>Customise your description</strong>
-            <span>We write (or you provide) a compelling description tailored to digital marketers — the exact audience browsing this directory.</span>
+        <li class="feat-step">
+          <div class="step-num">4</div>
+          <div class="step-text">
+            <strong>Your featured listing will be live within 1-3 business days!</strong>
           </div>
         </li>
-        <li>
-          <div class="icon">🏷️</div>
-          <div class="text">
-            <strong>Customise your tags</strong>
-            <span>Choose the tags that best match your tool's features and use cases, so the right marketers find you when filtering.</span>
-          </div>
-        </li>
-      </ul>
+      </ol>
     </div>
 
     <!-- CTA -->
     <div class="feat-cta">
       <h2>Ready to get featured?</h2>
-      <p>Send us a message and we'll set up your featured listing. We'll confirm pricing and availability, and have your tool live within 48 hours.</p>
-      <a href="mailto:hello@xyzlab.com?subject=Featured%20Listing%20in%20AI%20Tools%20Directory" class="cta-btn">⭐ Get Featured →</a>
+      <p>Reserve your spot now. Payment handled securely via Stripe, and your listing goes live within 1-3 business days.</p>
+      <a href="https://buy.stripe.com/dRm14hcgUe7Xe4Tey8eUU00" class="cta-btn" target="_blank" rel="noopener">⭐ Get Featured →</a>
     </div>
 
   </div><!-- /page-wrap -->
