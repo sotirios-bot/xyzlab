@@ -76,6 +76,7 @@ if (form) {
 (function() {
   var TRANSLATED = new Set([
     'ai-tools',
+    'ai-tools/get-featured',
     'ai-search-visibility-audit-template',
     'ai-traffic-tracking-template',
     'campaign-utm-builder',
@@ -109,7 +110,7 @@ if (form) {
   var langMatch = path.match(/^\/(de|es|fr|pt|ru)\//);
   var currentLang = langMatch ? langMatch[1] : 'en';
   var afterLang = langMatch ? path.slice(langMatch[0].length) : path.slice(1);
-  var slug = afterLang.split('/')[0] || '';
+  var slug = afterLang.replace(/\/$/, '') || '';
 
   if (!TRANSLATED.has(slug)) return;
 
