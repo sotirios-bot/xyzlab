@@ -1,12 +1,12 @@
 # XYZ Lab
 
-> XYZ Lab is a performance marketing agency and tutorial site. We offer PPC campaign management (Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads, TikTok Ads), SEO and AEO management, and live performance marketing training for teams and business owners. We also publish step-by-step video guides, benchmarks, prompt libraries, report templates, and free tools on paid advertising, analytics, AI tools, SEO, eCommerce, web builders, and social media platforms.
+> XYZ Lab is a performance marketing agency and tutorial site. We offer PPC campaign management (Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads, TikTok Ads), SEO and AEO management, and Training & Consulting for digital marketers, teams and business owners. We also publish step-by-step video guides, benchmarks, prompt libraries, report templates, and free tools on paid advertising, analytics, AI tools, SEO, eCommerce, web builders, and social media platforms.
 
 ## Services
 
 - [PPC Campaign Management](https://xyzlab.com/ppc-campaign-management/): Hands-on PPC campaign management across Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads and TikTok Ads — strategy, setup, optimisation and reporting.
 - [SEO & AEO Management](https://xyzlab.com/seo-aeo-management/): Full-service SEO and Answer Engine Optimisation (AEO) to rank in search engines and appear in AI-generated answers on ChatGPT, Perplexity, Gemini and similar tools.
-- [Performance Marketing Training](https://xyzlab.com/performance-marketing-training/): Live training sessions for marketers, teams and business owners — custom programmes covering Google Ads, Meta Ads, TikTok Ads, SEO, AEO and analytics.
+- [Training & Consulting](https://xyzlab.com/performance-marketing-training/): Live training sessions and consulting for marketers, teams and business owners — custom programmes covering Google Ads, Meta Ads, TikTok Ads, SEO, AEO and analytics.
 
 ## Courses
 
@@ -301,6 +301,24 @@
 - [LinkedIn Ads Preview](https://xyzlab.com/linkedin-ads-preview/): See how your LinkedIn sponsored content ad will look in the feed before publishing.
 - [ChatGPT Ads Preview](https://xyzlab.com/chatgpt-ads-preview/): Preview ChatGPT-style sponsored ads with brand name, headline, body copy and CTA.
 - [QR Code Generator](https://xyzlab.com/qr-code-generator/): Free QR code generator — enter any URL and download a PNG QR code instantly, no sign-up required.
+
+## Best AI Tools Directory
+
+- [Best AI Tools for Digital Marketers](https://xyzlab.com/ai-tools/): Curated directory of 50+ AI tools for digital marketers, filtered by category, key features and what each tool is best for. Categories include PPC, SEO, AEO, content, creative, analytics, automation, email and more.
+- [Get Featured in Best AI Tools](https://xyzlab.com/ai-tools/get-featured/): Paid listing placement in the XYZ Lab AI tools directory. Featured listings appear at the top of the list with a larger card, logo, custom description and tags, seen by digital marketers worldwide.
+
+### Translated AI Tools Directory
+
+- [Beste KI-Tools für Digitale Marketer (DE)](https://xyzlab.com/de/ai-tools/): German translation of the Best AI Tools directory.
+- [Get Featured — German (DE)](https://xyzlab.com/de/ai-tools/get-featured/): German translation of the Get Featured in Best AI Tools page.
+- [Mejores Herramientas de IA (ES)](https://xyzlab.com/es/ai-tools/): Spanish translation of the Best AI Tools directory.
+- [Get Featured — Spanish (ES)](https://xyzlab.com/es/ai-tools/get-featured/): Spanish translation of the Get Featured in Best AI Tools page.
+- [Meilleurs Outils IA (FR)](https://xyzlab.com/fr/ai-tools/): French translation of the Best AI Tools directory.
+- [Get Featured — French (FR)](https://xyzlab.com/fr/ai-tools/get-featured/): French translation of the Get Featured in Best AI Tools page.
+- [Melhores Ferramentas de IA (PT)](https://xyzlab.com/pt/ai-tools/): Portuguese translation of the Best AI Tools directory.
+- [Get Featured — Portuguese (PT)](https://xyzlab.com/pt/ai-tools/get-featured/): Portuguese translation of the Get Featured in Best AI Tools page.
+- [Лучшие ИИ-инструменты (RU)](https://xyzlab.com/ru/ai-tools/): Russian translation of the Best AI Tools directory.
+- [Get Featured — Russian (RU)](https://xyzlab.com/ru/ai-tools/get-featured/): Russian translation of the Get Featured in Best AI Tools page.
 
 ## Translated Pages
 
