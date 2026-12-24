@@ -1,0 +1,3 @@
+{"category": "BusinessApplication", "og_image": "/assets/img/og-utm-{lang}.png",
+ "scripts": ["assets/tools/campaign-url.js", "assets/tools/ga4-channel.js"],
+ "data": {"ga4": "channels.json"}, "merge": {"channels": ["ga4", "rules"]}}

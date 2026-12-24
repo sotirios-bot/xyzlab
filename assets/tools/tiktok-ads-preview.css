@@ -1,0 +1,118 @@
+/* TikTok Ads Preview. Form extras first, then the ad.
+   The ad is laid out at 360 x 640 (1 px here = 3 px at 1080 x 1920) and scaled to the column by the script. */
+
+/* ---------- form ---------- */
+.tt-tight { margin-top: -.6rem; }
+.tt-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.tt-card { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .65rem; padding: .4rem .55rem; border: 1px solid var(--border); border-radius: 12px; background: #fff; font-size: .84rem; color: var(--mid); }
+.tt-card-info { flex: 1 1 7rem; display: grid; line-height: 1.35; }
+.tt-card-info b { color: var(--dark); font-weight: 700; }
+.tt-thumb { flex: 0 0 auto; width: 34px; height: 50px; border-radius: 5px; background: #0b0b0d center / contain no-repeat; }
+.tt-photo { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.tt-photo-view, .tt-face { border-radius: 50%; background: #c3cad4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 24 24' fill='%23fff'%3E%3Ccircle cx='12' cy='9.4' r='4.1'/%3E%3Cpath d='M3.6 24c.5-5.300 3.700-8.300 8.400-8.300s7.900 3 8.400 8.300z'/%3E%3C/svg%3E") center / cover no-repeat; }
+.tt-photo-view { width: 49px; height: 49px; border: 1px solid var(--border); position: relative; }
+.tt-photo-view::after { content: ''; position: absolute; inset: 7px; border: 1px dashed rgba(13, 27, 42, .55); }
+.tt-photo-view:not([style*=url])::after { display: none; }
+.tt-file { position: relative; }
+.tt-file input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.tt-file:focus-within { outline: 3px solid var(--primary); outline-offset: 2px; }
+
+/* ---------- preview column ---------- */
+.tt-preview { grid-template: auto 1fr / minmax(0, 1fr) minmax(0, 12.4rem); gap: 1rem 1.3rem; align-items: start; }
+.tt-main { min-width: 0; display: grid; gap: .7rem; justify-items: center; }
+.tt-side { min-width: 0; display: grid; gap: .8rem; grid-area: 1 / 2 / 3; }
+.tt-side .actions { display: grid; }
+.tt-side .actions button { padding-inline: .8rem; }   /* keeps the longest label, Russian, on one line */
+.tt-main .preview-note { width: 100%; max-width: 376px; }
+.tt-opens { overflow-wrap: anywhere; }
+.tt-preview .checks > summary { position: relative; padding-right: 2.4rem; }
+.tt-preview .checks > summary::after { position: absolute; right: 1.1rem; top: 1rem; }
+.tt-fit { position: relative; width: min(100%, 376px); aspect-ratio: 376 / 656; }
+.tt-player { width: 100%; max-width: 376px; display: flex; align-items: center; gap: .55rem; }
+.tt-player input[type=range] { flex: 1 1 4rem; min-width: 0; }
+.tt-player .icon-btn { width: 2.4rem; height: 2.4rem; display: inline-flex; align-items: center; justify-content: center; }
+.tt-player .icon-btn:hover:not(:disabled) { border-color: var(--btn); color: var(--ink); }
+.tt-steps { justify-content: center; }
+.tt-clock { font-size: .84rem; color: var(--mid); white-space: nowrap; font-variant-numeric: tabular-nums; }
+#tt-play:not([data-on]) .tt-i-pause, #tt-play[data-on] .tt-i-play, #tt-mute:not([data-on]) .tt-i-sound, #tt-mute[data-on] .tt-i-muted { display: none; }
+@media (min-width: 861px) { .tt-fit { width: max(13.5rem, min(100%, 376px, (100vh - 16.5rem) * .573)); } }
+@media (max-width: 599px) { .tt-preview { grid-template: none / minmax(0, 1fr); } .tt-side { grid-area: auto; } .tt-side .actions { display: flex; } }
+
+/* ---------- the ad ---------- */
+.tt-phone { position: absolute; left: 0; top: 0; width: 376px; height: 656px; padding: 8px; border-radius: 36px; background: #15161a; transform: scale(var(--s, .87)); transform-origin: 0 0; }
+.tt-ad { position: relative; width: 360px; height: 640px; border-radius: 28px; overflow: hidden; background: #000; color: #fff; text-align: start; font: 400 15px/20px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif; }
+.tt-ad p { margin: 0; }
+.tt-ad svg { flex: 0 0 auto; max-width: none; }
+
+.tt-creative { position: absolute; inset: 0; overflow: hidden; background: #000; }
+.tt-creative[tabindex] { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.tool-page main .tt-creative:focus-visible { outline-offset: -5px; border-radius: 28px; }
+.tt-track { display: flex; height: 100%; transition: transform .25s ease; }
+.tt-track.tt-drag { transition: none; }
+.tt-slide { position: relative; flex: 0 0 360px; height: 640px; }
+.tt-media { position: absolute; display: block; background-position: center; background-repeat: no-repeat; background-size: 100% 100%; }
+.tt-empty, .tt-ghost { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; font-size: 14px; line-height: 19px; color: #d7dbe2; background: #23262d; background-image: linear-gradient(160deg, #343842, #1a1c22); }
+.tt-empty { position: absolute; inset: 0; padding: 0 74px 90px; }
+.tt-ghost { padding: 0 62px; }
+
+.tt-shade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgba(0, 0, 0, .42), rgba(0, 0, 0, 0) 110px, rgba(0, 0, 0, 0) 310px, rgba(0, 0, 0, .42) 490px, rgba(0, 0, 0, .78)); }
+.tt-safe { position: absolute; left: 0; top: 0; pointer-events: none; }
+.tt-ad:not([data-safe]) .tt-safe, .tt-ad:not([data-safe]) .tt-safe-tag { display: none; }
+.tt-safe-tag { position: absolute; font-size: 10px; line-height: 14px; font-weight: 700; padding: 1px 7px 2px; background: #5dffb0; color: #06331f; pointer-events: none; white-space: nowrap; }
+
+.tt-status { position: absolute; top: 0; left: 0; right: 0; height: 28px; padding: 9px 18px 0 22px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; line-height: 16px; font-weight: 700; direction: ltr; pointer-events: none; }
+.tt-tabs { position: absolute; top: 34px; left: 0; right: 0; height: 38px; display: flex; align-items: flex-start; justify-content: center; gap: 18px; font-size: 16px; line-height: 24px; font-weight: 600; color: rgba(255, 255, 255, .78); pointer-events: none; text-shadow: 0 1px 2px rgba(0, 0, 0, .3); }
+.tt-tabs .tt-on { position: relative; color: #fff; font-weight: 700; }
+.tt-tabs .tt-on::after { content: ''; position: absolute; left: 50%; bottom: -6px; width: 24px; height: 3px; margin-left: -12px; border-radius: 2px; background: #fff; }
+.tt-live, .tt-search { position: absolute; top: 0; }
+.tt-live { inset-inline-start: 14px; }
+.tt-search { inset-inline-end: 14px; }
+
+.tt-rail { position: absolute; inset-inline-end: 7px; bottom: 60px; width: 48px; display: flex; flex-direction: column; align-items: center; gap: 13px; pointer-events: none; }
+.tt-rail > div { display: flex; flex-direction: column; align-items: center; }
+.tt-rail b { font-size: 12px; line-height: 15px; font-weight: 600; text-shadow: 0 1px 2px rgba(0, 0, 0, .45); }
+.tt-who { position: relative; width: 48px; height: 48px; margin-bottom: 6px; }
+.tt-who .tt-face { width: 48px; height: 48px; border: 1.5px solid #fff; }
+.tt-follow { position: absolute; left: 13px; bottom: -10px; width: 22px; height: 22px; border-radius: 50%; background: #ea1f4a; display: none; align-items: center; justify-content: center; }
+.tt-ad[data-type=spark] .tt-follow { display: flex; }
+.tt-disc { width: 46px; height: 46px; border-radius: 50%; background: #1d1f24; border: 1px solid #3b3e46; justify-content: center; }
+.tt-disc .tt-face { width: 26px; height: 26px; }
+.tt-ad[data-playing] .tt-disc { animation: tt-spin 6s linear infinite; }
+@keyframes tt-spin { to { transform: rotate(360deg); } }
+
+.tt-info { position: absolute; inset-inline-start: 12px; bottom: 58px; width: 276px; padding-top: 5px; }
+.tt-dots { width: 336px; margin-bottom: 12px; display: flex; justify-content: center; gap: 4px; }
+.tt-dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, .45); }
+.tt-dots.tt-many { gap: 2px; }
+.tt-dots.tt-many i { width: 4px; height: 4px; }
+.tt-dots .tt-on { background: #fff; }
+.tt-name { font-size: 17px; line-height: 22px; font-weight: 700; white-space: nowrap; overflow: hidden; text-shadow: 0 1px 2px rgba(0, 0, 0, .45); }
+.tt-cap { margin-top: 3px !important; overflow-wrap: anywhere; white-space: pre-line; text-shadow: 0 1px 2px rgba(0, 0, 0, .45); }
+.tt-cap:empty { display: none; }
+.tt-cap[data-open] { max-height: 300px; overflow-y: auto; }
+.tt-cap .tt-at { font-weight: 700; }
+.tt-more { font: inherit; font-weight: 700; color: #fff; background: none; border: 0; padding: 0; cursor: pointer; white-space: nowrap; text-shadow: inherit; }
+.tt-ph { opacity: .72; font-weight: 400; }
+.tt-label { display: inline-block; margin-top: 7px; padding: 1px 7px 2px; border-radius: 4px; background: rgba(90, 93, 102, .78); font-size: 12px; line-height: 16px; font-weight: 500; }
+.tt-music-line { display: flex; align-items: center; gap: 6px; margin-top: 7px !important; font-size: 13px; line-height: 18px; text-shadow: 0 1px 2px rgba(0, 0, 0, .45); }
+.tt-sound { display: block; width: 257px; font-size: 13px; line-height: 18px; white-space: nowrap; overflow: hidden; }
+.tt-cta { display: flex; align-items: center; justify-content: center; gap: 7px; height: 40px; margin-top: 10px; border-radius: 6px; background: var(--cta, #c9203f); font-size: 15px; line-height: 20px; font-weight: 700; }
+.tt-ad[dir=rtl] .tt-cta svg { transform: scaleX(-1); }
+
+.tt-nav { position: absolute; left: 0; right: 0; bottom: 0; height: 49px; display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; border-top: 1px solid rgba(255, 255, 255, .16); pointer-events: none; }
+.tt-nav span { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10px; line-height: 13px; font-weight: 600; color: rgba(255, 255, 255, .86); }
+.tt-nav i { font-style: normal; white-space: nowrap; }
+.tt-nav .tt-on { color: #fff; }
+.tt-ad[lang=ar] .tt-nav i { font-size: 8.5px; }
+
+/* measures how much of a text fits; same type as the ad, never visible */
+.tt-ruler { position: absolute; left: 0; top: 0; width: 276px; visibility: hidden; pointer-events: none; }
+.tt-ruler.tt-ad { height: auto; border-radius: 0; }
+.tt-ruler .tt-cap { margin: 0 !important; }
+
+/* a copy of the phone at full size, only while a PNG is made */
+.tt-export { position: absolute; left: -9999px; top: 0; width: 376px; }
+.tt-export .tt-phone { position: relative; transform: none; }
+.tt-export .tt-ad .tt-disc { animation: none; }
+.tt-export-note { font: 400 12px/18px Arial, sans-serif; color: #4a5568; text-align: center; padding: 10px 8px 0; }
+body.client-view .tt-ph { display: none; }

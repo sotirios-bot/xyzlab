@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "title": "Générateur d'UTM gratuit : URL de campagne GA4 | XYZ Lab",
+  "description": "Voyez dans quel canal GA4 arrivera votre lien avant de le partager. Générateur d'UTM gratuit : balises nettoyées, modèles et mode groupé. Sans inscription.",
+  "name": "Générateur d'UTM pour campagnes", "alt": "Créateur d'URL de campagne pour GA4", "crumb": "Générateur d'UTM",
+  "features": ["Prévision du canal par défaut de GA4", "Nettoyage automatique des majuscules et des espaces", "Modèles pour Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads, e-mail, réseaux sociaux et QR codes", "Les variables des plateformes restent intactes", "Jusqu'à 500 liens à la fois, avec export CSV", "QR code pour chaque lien de campagne", "Historique conservé uniquement dans le navigateur", "Aucun compte nécessaire"]
+ },
+ "h1": "<span class=\"highlight\">Générateur d'UTM</span> gratuit pour vos campagnes GA4",
+ "tagline": "Des balises propres, et le canal GA4 avant la publication.",
+ "intro": "Le générateur d'UTM de XYZ Lab est un créateur d'URL de campagne gratuit : il ajoute des balises UTM à n'importe quel lien, les nettoie et prévoit le canal GA4 dans lequel elles arriveront. Il fonctionne dans votre navigateur, sans compte, pour un lien ou pour des centaines.",
+ "f": {
+  "preset": "Commencer par un canal", "p_email": "E-mail", "p_social": "Social organique", "p_qr": "QR code ou imprimé",
+  "url": "Lien du site web", "url_h": "La page sur laquelle vos visiteurs doivent arriver.",
+  "src": "Source de la campagne", "src_h": "D'où vient le visiteur : site, application ou lieu.", "med": "Support de la campagne", "med_h": "Le type de trafic, par exemple cpc ou email.",
+  "cmp": "Nom de la campagne", "cmp_ph": "soldes-ete", "cmp_h": "Le même nom partout, pour pouvoir comparer les canaux.",
+  "con": "Version de l'annonce ou du lien", "con_ph": "banniere-bleue", "con_h": "Distingue deux liens d'une même campagne.", "trm": "Mot clé", "trm_ph": "chaussures running", "trm_h": "Pour la recherche payante. Les espaces sont conservés.",
+  "adv": "Avancé : ID de campagne et plateforme", "cid": "ID de la campagne", "cid_h": "Nécessaire si vous importez des données de coût dans GA4. Utilisez-y le même ID.", "plt": "Plateforme d'achat", "plt_h": "L'outil dans lequel la campagne est achetée, par exemple Search Ads 360.",
+  "tidy": "Nettoyer mes balises", "tidy_h": "Minuscules, pas d'espaces en trop, tirets entre les mots. Les variables ne sont jamais modifiées.",
+  "result": "Votre lien de campagne", "copy": "Copier le lien", "qr": "Créer un QR code", "ga4": "GA4 le classera probablement dans ce canal", "ga4_note": "Une prévision selon les règles publiées par Google. Les groupes de canaux personnalisés de votre compte peuvent différer.",
+  "bulk": "Baliser plusieurs liens à la fois", "many": "Un lien par ligne", "many_h": "Tous les liens reçoivent les balises du formulaire ci-dessus. 500 liens au maximum.", "many_r": "Liens balisés", "many_c": "Tout copier", "csv": "Télécharger le CSV",
+  "hist": "Liens récents", "hist_clear": "Vider la liste", "hist_h": "Vos 10 derniers liens sont enregistrés uniquement sur cet appareil."
+ },
+ "what": {"h": "Que sont les paramètres UTM ?", "p1": "Les paramètres UTM sont de courtes balises à la fin d'un lien. Ils indiquent à Google Analytics 4 d'où vient un visiteur. Sans eux, les visites issues des e-mails, des applications et de nombreuses annonces apparaissent en Direct ou Referral, et vous ne voyez pas quelle campagne a fonctionné.",
+  "p2": "Chaque lien de campagne a besoin de trois balises : source, support et campagne. Les autres sont facultatives.", "c1": "Balise", "c2": "Ce qu'elle indique", "c3": "Exemple",
+  "rows": [{"a": "utm_source", "b": "Le site, l'application ou le lieu d'où vient le visiteur. Obligatoire.", "c": "facebook, newsletter"}, {"a": "utm_medium", "b": "Le type de trafic. GA4 s'en sert pour choisir le canal. Obligatoire.", "c": "cpc, paid-social, email"}, {"a": "utm_campaign", "b": "Le nom de votre campagne. Obligatoire.", "c": "soldes-ete"}, {"a": "utm_id", "b": "L'ID de votre campagne, pour importer des données de coût.", "c": "se-2041"}, {"a": "utm_term", "b": "Le mot clé payant.", "c": "chaussures running"}, {"a": "utm_content", "b": "La version de l'annonce ou du lien.", "c": "banniere-bleue"}, {"a": "utm_source_platform", "b": "La plateforme sur laquelle la campagne est achetée.", "c": "search-ads-360"}]},
+ "ch": {"h": "Dans quel canal GA4 arrivera mon lien ?", "p1": "GA4 classe chaque visite dans un canal d'après la source, le support et le nom de la campagne. Les règles sont vérifiées de haut en bas, et la première qui correspond l'emporte. Le générateur ci-dessus utilise les mêmes règles.",
+  "p2": "Un « support payant » est <code>ppc</code>, <code>retargeting</code>, tout ce qui commence par <code>paid</code> et tout ce qui contient <code>cp</code>, comme <code>cpc</code>, <code>cpm</code> et <code>cpv</code>.",
+  "c1": "Canal", "c2": "Règle dans GA4", "c3": "Exemple : source / support", "un": "Aucune règle ne correspond. C'est normal pour les QR codes et les imprimés, car GA4 n'a pas de canal pour eux.",
+  "src": "Dernière vérification le 23 décembre 2026, d'après la page de Google sur le <a href=\"https://support.google.com/analytics/answer/9756891?hl=fr\" target=\"_blank\" rel=\"noopener\">groupe de canaux par défaut</a> et sa liste de sites connus."},
+ "channels": {
+  "direct": {"rule": "La source est <code>(direct)</code> et le support est <code>(none)</code> ou <code>(not set)</code>. C'est GA4 qui l'attribue."},
+  "cross": {"rule": "Le nom de la campagne contient <code>cross-network</code>, comme pour Performance Max."},
+  "pshop": {"rule": "La source est un site d'achat connu, ou le nom de la campagne contient <code>shop</code> ou <code>shopping</code>, avec un support payant."},
+  "psearch": {"rule": "La source est un moteur de recherche connu, avec un support payant."},
+  "psocial": {"rule": "La source est un réseau social connu, avec un support payant. <code>facebook</code> compte, <code>meta</code> non."},
+  "pvideo": {"rule": "La source est un site de vidéo connu, avec un support payant."},
+  "display": {"rule": "Le support est <code>display</code>, <code>banner</code>, <code>expandable</code>, <code>interstitial</code> ou <code>cpm</code>."},
+  "pother": {"rule": "Un support payant, mais aucun moteur de recherche, réseau social, site de vidéo ou d'achat connu. Les annonces ChatGPT arrivent ici."},
+  "oshop": {"rule": "La source est un site d'achat connu, ou le nom de la campagne contient <code>shop</code> ou <code>shopping</code>."},
+  "osocial": {"rule": "La source est un réseau social connu, ou le support est <code>social</code>, <code>social-network</code>, <code>social-media</code> ou <code>sm</code>."},
+  "ovideo": {"rule": "La source est un site de vidéo connu, ou le support contient <code>video</code>."},
+  "osearch": {"rule": "La source est un moteur de recherche connu, ou le support est <code>organic</code>."},
+  "ai": {"rule": "Le support est <code>ai-assistant</code>. GA4 l'attribue aux visites venues d'assistants qu'il connaît, comme ChatGPT."},
+  "referral": {"rule": "Le support est <code>referral</code>, <code>app</code> ou <code>link</code>."},
+  "email": {"rule": "La source ou le support est <code>email</code>, <code>e-mail</code>, <code>e_mail</code> ou <code>e mail</code>."},
+  "affiliates": {"rule": "Le support est <code>affiliate</code>."},
+  "audio": {"rule": "Le support est <code>audio</code>."},
+  "sms": {"rule": "La source ou le support est <code>sms</code>."},
+  "push": {"rule": "Le support se termine par <code>push</code>, ou contient <code>mobile</code> ou <code>notification</code>, ou la source est <code>firebase</code>."}
+ },
+ "set": {"h": "Combinaisons UTM pour les canaux courants", "p": "Une seule convention pour toute l'équipe garde vos rapports propres. Voici la mienne, et les modèles ci-dessus l'appliquent.", "c1": "Où se trouve le lien", "c2": "Source / support", "c3": "Variables à ajouter",
+  "rows": [
+   {"a": "Google Ads", "b": "google / cpc", "c": "<code>{keyword}</code> comme terme, <code>{creative}</code> comme contenu, <code>{campaignid}</code> comme ID. Le marquage automatique est en général préférable.", "d": "Paid Search"},
+   {"a": "Meta Ads", "b": "facebook / paid-social", "c": "<code>{{campaign.name}}</code>, <code>{{adset.name}}</code>, <code>{{ad.name}}</code>", "d": "Paid Social"},
+   {"a": "LinkedIn Ads", "b": "linkedin / paid-social", "c": "<code>{{CAMPAIGN_NAME}}</code>, <code>{{CREATIVE_ID}}</code>", "d": "Paid Social"},
+   {"a": "TikTok Ads", "b": "tiktok / paid-social", "c": "<code>__CAMPAIGN_NAME__</code>, <code>__AID_NAME__</code>, <code>__CID_NAME__</code>", "d": "Paid Social"},
+   {"a": "Newsletter", "b": "newsletter / email", "c": "Aucune. Donnez à la campagne le nom du numéro ou du sujet.", "d": "Email"},
+   {"a": "Publications sur les réseaux sociaux", "b": "instagram / social", "c": "Aucune. Utilisez le nom du réseau comme source.", "d": "Organic Social"},
+   {"a": "QR code ou imprimé", "b": "flyer / qr", "c": "Aucune. Donnez à chaque emplacement sa propre source.", "d": "Unassigned"}]},
+ "best": {"h": "Quatre habitudes pour des données de campagne propres", "rows": [
+  {"a": "Tout en minuscules", "b": "GA4 affiche Google et google comme deux sources."},
+  {"a": "Des tirets, pas d'espaces", "b": "Les espaces deviennent %20 et rendent le lien difficile à lire."},
+  {"a": "Une seule liste de supports", "b": "Deux orthographes pour la même chose coupent votre rapport en deux."},
+  {"a": "Pas de balises sur vos liens internes", "b": "Elles mêlent des données de campagne à des visites venues d'ailleurs."}]},
+ "cmp": {"h": "XYZ Lab ou le Campaign URL Builder de Google ?", "p": "Les deux sont gratuits et créent des liens corrects. La différence tient à ce qui se passe autour du lien.", "c1": "Fonction",
+  "rows": [{"a": "Résultat pendant la saisie", "b": "Oui", "c": "Oui"}, {"a": "ID de campagne", "b": "Oui", "c": "Oui"}, {"a": "Affiche le canal GA4 attendu", "b": "Oui", "c": "Non"}, {"a": "Nettoie majuscules et espaces", "b": "Oui", "c": "Non"}, {"a": "Modèles pour les plateformes publicitaires", "b": "Oui", "c": "Non"}, {"a": "Plusieurs liens à la fois", "b": "Oui, jusqu'à 500", "c": "Non"}, {"a": "QR code du lien", "b": "Oui", "c": "Non"}, {"a": "Raccourcisseur de liens", "b": "Non", "c": "Oui"}, {"a": "Liens vers Google Play", "b": "Non", "c": "Oui"}],
+  "note": "Comparaison du 22 décembre 2026."},
+ "faq": [
+  {"q": "Qu'est-ce qu'un paramètre UTM ?", "a": "Un paramètre UTM est une balise dans un lien qui indique à Google Analytics 4 d'où vient un visiteur. Les principaux sont <strong>utm_source</strong>, <strong>utm_medium</strong> et <strong>utm_campaign</strong>. <strong>utm_term</strong>, <strong>utm_content</strong> et <strong>utm_id</strong> sont facultatifs."},
+  {"q": "Quelle est la différence entre la source et le support ?", "a": "La source est le lieu, le support est le type de trafic. Pour une annonce Facebook, la source est <code>facebook</code> et le support <code>paid-social</code>. GA4 a besoin des deux pour choisir le bon canal."},
+  {"q": "Faut-il indiquer facebook ou meta comme source ?", "a": "Indiquez <code>facebook</code> ou <code>instagram</code>. GA4 compare la source à une liste de sites connus, et <code>meta</code> n'y figure pas. Avec <code>meta</code> et un support payant, vos visites arrivent dans Paid Other au lieu de Paid Social."},
+  {"q": "Pourquoi GA4 affiche-t-il ma campagne en Unassigned ?", "a": "Aucune règle de canal ne correspond à vos balises. La cause habituelle est un support que GA4 ne connaît pas, comme <code>newsletter</code> au lieu de <code>email</code>. Pour les QR codes et les imprimés, c'est normal, car GA4 n'a pas de canal pour eux."},
+  {"q": "Faut-il des balises UTM pour Google Ads ?", "a": "En général, non. Le marquage automatique de Google Ads transmet plus de détails à GA4. Si un lien porte aussi des balises UTM, GA4 y lit la source du trafic. Ajoutez-les seulement si un autre outil en a besoin, et remplissez-les alors toutes."},
+  {"q": "Les valeurs UTM doivent-elles être en minuscules ?", "a": "Oui. GA4 considère <code>Google</code> et <code>google</code> comme deux sources différentes. Le générateur met vos balises en minuscules, sauf si vous désactivez cette option."},
+  {"q": "Puis-je utiliser des balises UTM pour des liens à l'intérieur de mon site ?", "a": "Mieux vaut éviter. GA4 n'ouvre pas de nouvelle session, mais associe la nouvelle campagne aux événements qui suivent. La visite a alors deux origines, et vos rapports perdent en fiabilité."},
+  {"q": "Les paramètres UTM ont-ils un effet sur le SEO ?", "a": "Pas directement. Ajoutez une balise canonical vers l'adresse propre, pour que les moteurs de recherche sachent quelle version afficher."},
+  {"q": "Où trouver les campagnes UTM dans GA4 ?", "a": "Ouvrez Rapports, puis Acquisition et Acquisition de trafic. Choisissez la dimension Source/Support de la session ou Campagne associée à la session."},
+  {"q": "Ce générateur d'UTM est-il gratuit et confidentiel ?", "a": "Oui. Il n'y a ni compte ni limite. Les liens sont créés dans votre navigateur, et vos 10 derniers sont enregistrés uniquement sur cet appareil. Je n'envoie jamais vos liens ni vos noms de campagne à un outil d'analyse."}
+ ],
+ "js": {
+  "out_empty": "Saisissez un lien pour commencer.", "need": "Il manque encore : {list}.", "n_u": "lien du site web", "n_src": "source", "n_med": "support", "n_cmp": "nom de la campagne", "changed": "Modifié",
+  "e_u": "Saisissez le lien du site web.", "e_url": "Cela ne ressemble pas à une adresse web. Exemple : https://example.com", "e_scheme": "Seuls les liens qui commencent par http:// ou https:// peuvent être balisés.", "e_src": "Ajoutez une source, par exemple facebook.", "e_med": "Ajoutez un support, par exemple cpc ou email.", "e_cmp": "Ajoutez un nom de campagne.",
+  "c_https": "https:// a été ajouté à votre lien.", "c_replaced": "Votre lien contenait déjà {key}={old}. Cette valeur a été remplacée.", "c_clean": "{from} est devenu {to}", "w_case": "GA4 distingue majuscules et minuscules. Le nettoyage est désactivé, vérifiez donc votre orthographe.", "w_auto": "Pour Google Ads, le marquage automatique est en général préférable. Les balises UTM prennent sa place dans GA4.",
+  "ga4_empty": "Ajoutez une source et un support pour voir le canal.", "ga4_macro": "La plateforme remplit cette valeur à chaque clic, et le canal en dépend.", "ga4_said": "Canal GA4 : {channel}.", "fix_source": "Utiliser {value} : {channel}", "fix_medium": "Utiliser {value} : {channel}",
+  "why": {
+   "paid_search": "{source} figure sur la liste Google des moteurs de recherche, et {medium} est un support payant.", "paid_social": "{source} figure sur la liste Google des réseaux sociaux, et {medium} est un support payant.", "paid_video": "{source} figure sur la liste Google des sites de vidéo, et {medium} est un support payant.", "paid_shopping": "{source} figure sur la liste Google des sites d'achat, et {medium} est un support payant.",
+   "paid_campaign": "Le nom de la campagne contient « shop », et {medium} est un support payant.", "paid": "{medium} est un support payant, mais {source} ne figure pas sur la liste Google des moteurs de recherche, réseaux sociaux, sites de vidéo et d'achat.",
+   "list_search": "{source} figure sur la liste Google des moteurs de recherche, et {medium} n'est pas un support payant.", "list_social": "{source} figure sur la liste Google des réseaux sociaux, et {medium} n'est pas un support payant.", "list_video": "{source} figure sur la liste Google des sites de vidéo, et {medium} n'est pas un support payant.", "list_shopping": "{source} figure sur la liste Google des sites d'achat, et {medium} n'est pas un support payant.",
+   "cross": "Le nom de la campagne contient cross-network.", "campaign": "Le nom de la campagne contient « shop ».", "medium": "GA4 a une règle propre au support {medium}.", "source": "GA4 a une règle propre à la source {source}.", "both": "GA4 utilise ces valeurs pour les visites sans balises. Choisissez autre chose pour une campagne.",
+   "offline": "GA4 n'a pas de canal pour les QR codes et les imprimés, c'est donc normal. Analysez par source et support, ou créez un groupe de canaux personnalisé.", "none": "Aucune règle de GA4 ne correspond au support {medium} : ces visites n'auront pas de canal."
+  },
+  "preset": {
+   "google": "Dans Google Ads, le marquage automatique est en général le premier choix, car il transmet plus de détails à GA4. Utilisez ces balises si un autre outil en a besoin.", "meta": "Collez uniquement la partie située après le point d'interrogation dans le champ des paramètres d'URL de votre annonce. Meta remplit les variables à chaque clic.", "linkedin": "LinkedIn remplit à chaque clic les variables écrites en majuscules. Vous pouvez aussi les définir une fois pour toutes dans Campaign Manager, dans les paramètres de suivi d'URL.",
+   "tiktok": "TikTok remplit les variables à chaque clic. Vérifiez que TikTok n'ajoute pas en plus ses propres balises UTM.", "email": "Gardez la même source pour chaque envoi et donnez à la campagne le nom du sujet.", "social": "Remplacez la source par le réseau sur lequel vous publiez. Le support social arrive toujours dans Organic Social.", "qr": "Prenez l'emplacement comme source, par exemple flyer ou vitrine. Une fois le lien prêt, transformez-le en QR code."
+  },
+  "insert": "Insérer {value}", "copy": "Copier", "edit": "Modifier", "copied_link": "Lien copié.", "hist_loaded": "Lien chargé dans le formulaire.", "hist_cleared": "Liste vidée.",
+  "bulk_tags": "Remplissez ci-dessus la source, le support et le nom de la campagne pour baliser ces liens.", "bulk_sum": "Liens prêts : {ok}. Problèmes : {bad}.", "bulk_line": "Ligne {n} : « {text} » n'est pas une adresse web.", "bulk_max": "Seules les {max} premières lignes sont utilisées.", "bulk_copied": "Liens copiés : {n}."
+ }
+}

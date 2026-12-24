@@ -1,0 +1,23 @@
+/* QR code generator: content, preview, options. On phones the preview sits right below the content. */
+.qr-grid { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); grid-template-areas: "content preview" "options preview"; grid-template-rows: auto 1fr; row-gap: 1rem; }
+.qr-content { grid-area: content; display: grid; gap: 1rem; min-width: 0; align-content: start; }
+.qr-fields { display: grid; gap: .9rem; }
+.qr-options { grid-area: options; display: grid; gap: .7rem; align-content: start; min-width: 0; }
+.qr-preview { grid-area: preview; position: sticky; top: 5.4rem; display: grid; gap: .8rem; justify-items: stretch; background: var(--soft); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem; min-width: 0; }
+.qr-stage { justify-self: center; width: min(100%, 260px); min-height: 260px; display: flex; align-items: center; justify-content: center; }
+.qr-stage svg { width: 100%; height: auto; display: block; box-shadow: 0 0 0 1px var(--border); border-radius: 4px; }
+.qr-empty { width: 100%; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1.5rem; border: 2px dashed var(--line-strong); border-radius: 10px; color: var(--mid); font-size: .92rem; line-height: 1.5; background: #fff; }
+.qr-scan { display: flex; justify-content: center; align-items: center; gap: .5rem; font-size: .88rem; font-weight: 600; color: var(--dark); text-align: start; }
+.qr-notes { list-style: none; display: grid; gap: .4rem; }
+.qr-notes:empty { display: none; }
+.qr-notes li { display: flex; gap: .5rem; align-items: baseline; font-size: .85rem; line-height: 1.45; color: var(--dark); }
+.qr-ready { display: grid; gap: .8rem; }
+.qr-ready .actions > * { flex: 1 1 calc(50% - .5rem); }
+.qr-box { display: grid; gap: .8rem; padding: .9rem; background: var(--soft); border: 1px solid var(--border); border-radius: 10px; }
+.qr-box code { display: block; padding: .5rem .65rem; background: #fff; border: 1px solid var(--border); }
+.qr-colour { display: flex; align-items: center; gap: .6rem; }
+.qr-dist { font-size: 1.05rem; font-weight: 700; color: var(--dark); }
+@media (max-width: 860px) {
+  .qr-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "content" "preview" "options"; grid-template-rows: none; }
+  .qr-preview { position: static; }
+}

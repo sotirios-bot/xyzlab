@@ -1,0 +1,78 @@
+# XYZ Lab
+
+> XYZ Lab is the performance marketing company of Sotirios Seridis in Singapore. It offers live training and consulting, PPC campaign management (Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads, TikTok Ads) and SEO and AEO management. Clients work directly with Sotirios, a senior specialist with 15+ years of experience at WPP, HAVAS, Omnicom and Meta. The site also has seven free tools in six languages: five ad preview tools, a UTM builder and a QR code generator. None of them needs an account. Free video tutorials are on YouTube at https://www.youtube.com/@xyzl.
+
+## Services
+
+- [Training & Consulting](https://xyzlab.com/performance-marketing-training/): Live performance marketing training for marketers, teams and business owners on Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads, Google Analytics and Tag Manager, SEO and AEO, data storytelling and reporting, and building websites and tools with AI. Online, or in person in Singapore. $400 USD for 3 hours with one topic, or $800 USD for 6 hours with up to 3 topics, for the whole team, with slides and recording.
+- [PPC Advertising](https://xyzlab.com/ppc-campaign-management/): Hands-on PPC campaign management across Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads and TikTok Ads, from strategy and setup to optimisation and reporting. $300 USD a month per channel, ad spend not included. Month to month, with 30 days' notice.
+- [SEO & AEO](https://xyzlab.com/seo-aeo-management/): Hands-on SEO and Answer Engine Optimisation (AEO) to rank in search engines and get found in AI answers from ChatGPT, Perplexity, Gemini and similar tools. $200 to $300 USD a month per service. Month to month, with 30 days' notice.
+
+## Free tools
+
+- [Google Ads Preview](https://xyzlab.com/google-ads-preview/): Free Google Ads preview tool for responsive search ads. Shows up to 15 headlines and 4 descriptions in a desktop and mobile search result, with pinning, shuffled combinations, ten ad assets (sitelinks, callouts, structured snippets, price, promotion, call, location, image, business name and logo, seller rating), copy checks, a share link, and PNG and CSV export.
+- [ChatGPT Ads Preview](https://xyzlab.com/chatgpt-ads-preview/): Free ChatGPT ads preview tool. Shows an ad below a ChatGPT answer in four formats (compact image, carousel, hero image, product card), checks OpenAI's character limits (headline 50, description 100) and image sizes, compares up to five versions, and downloads a PNG without an account.
+- [Meta Ads Preview](https://xyzlab.com/meta-ads-preview/): Free Meta Ads preview tool. Shows image, video and carousel ads in seven placements (Facebook Feed, Stories, Reels and right column, Instagram Feed, Stories and Reels) with safe areas, crop position and length guides. Up to five variations of each text, a share link and PNG export. Files stay in the browser.
+- [TikTok Ads Preview](https://xyzlab.com/tiktok-ads-preview/): Free TikTok ads preview tool. Plays a video or shows an image or carousel in a For You feed mockup, with caption, call to action, Spark Ad view and a safe area that follows the caption length, plus file checks, a share link and PNG export. Files stay in the browser.
+- [LinkedIn Ads Preview](https://xyzlab.com/linkedin-ads-preview/): Free LinkedIn ads preview tool. Shows single image, carousel, document, video and Thought Leader ads on desktop and mobile, with LinkedIn's length limits and image shapes, up to five versions side by side, a share link and PNG export. Files stay in the browser.
+- [UTM Builder](https://xyzlab.com/campaign-utm-builder/): Free UTM and campaign URL builder for GA4, without sign-up. Adds and cleans UTM tags, predicts the GA4 default channel a link will land in, has presets for Google, Meta, LinkedIn and TikTok Ads, keeps ad platform placeholders intact, tags up to 500 links at once with CSV export, and turns a link into a QR code. Includes a reference table of all GA4 default channels.
+- [QR Code Generator](https://xyzlab.com/qr-code-generator/): Free QR code generator without sign-up, watermark or expiry. Makes static codes for links, text, Wi-Fi, contact cards, email, phone and SMS, and downloads them as SVG or as PNG with 512 to 2048 pixels. Can add GA4 campaign tags, colours, a logo and a frame, and checks that the finished code can be read. Codes cannot be edited after printing.
+
+## Translated pages
+
+### German (de)
+
+- [Google Ads Preview](https://xyzlab.com/de/google-ads-preview/): The same tool in German.
+- [ChatGPT Ads Preview](https://xyzlab.com/de/chatgpt-ads-preview/): The same tool in German.
+- [Meta Ads Preview](https://xyzlab.com/de/meta-ads-preview/): The same tool in German.
+- [TikTok Ads Preview](https://xyzlab.com/de/tiktok-ads-preview/): The same tool in German.
+- [LinkedIn Ads Preview](https://xyzlab.com/de/linkedin-ads-preview/): The same tool in German.
+- [UTM Builder](https://xyzlab.com/de/campaign-utm-builder/): The same tool in German.
+- [QR Code Generator](https://xyzlab.com/de/qr-code-generator/): The same tool in German.
+
+### Spanish (es)
+
+- [Google Ads Preview](https://xyzlab.com/es/google-ads-preview/): The same tool in Spanish.
+- [ChatGPT Ads Preview](https://xyzlab.com/es/chatgpt-ads-preview/): The same tool in Spanish.
+- [Meta Ads Preview](https://xyzlab.com/es/meta-ads-preview/): The same tool in Spanish.
+- [TikTok Ads Preview](https://xyzlab.com/es/tiktok-ads-preview/): The same tool in Spanish.
+- [LinkedIn Ads Preview](https://xyzlab.com/es/linkedin-ads-preview/): The same tool in Spanish.
+- [UTM Builder](https://xyzlab.com/es/campaign-utm-builder/): The same tool in Spanish.
+- [QR Code Generator](https://xyzlab.com/es/qr-code-generator/): The same tool in Spanish.
+
+### French (fr)
+
+- [Google Ads Preview](https://xyzlab.com/fr/google-ads-preview/): The same tool in French.
+- [ChatGPT Ads Preview](https://xyzlab.com/fr/chatgpt-ads-preview/): The same tool in French.
+- [Meta Ads Preview](https://xyzlab.com/fr/meta-ads-preview/): The same tool in French.
+- [TikTok Ads Preview](https://xyzlab.com/fr/tiktok-ads-preview/): The same tool in French.
+- [LinkedIn Ads Preview](https://xyzlab.com/fr/linkedin-ads-preview/): The same tool in French.
+- [UTM Builder](https://xyzlab.com/fr/campaign-utm-builder/): The same tool in French.
+- [QR Code Generator](https://xyzlab.com/fr/qr-code-generator/): The same tool in French.
+
+### Portuguese (Brazil) (pt)
+
+- [Google Ads Preview](https://xyzlab.com/pt/google-ads-preview/): The same tool in Portuguese.
+- [ChatGPT Ads Preview](https://xyzlab.com/pt/chatgpt-ads-preview/): The same tool in Portuguese.
+- [Meta Ads Preview](https://xyzlab.com/pt/meta-ads-preview/): The same tool in Portuguese.
+- [TikTok Ads Preview](https://xyzlab.com/pt/tiktok-ads-preview/): The same tool in Portuguese.
+- [LinkedIn Ads Preview](https://xyzlab.com/pt/linkedin-ads-preview/): The same tool in Portuguese.
+- [UTM Builder](https://xyzlab.com/pt/campaign-utm-builder/): The same tool in Portuguese.
+- [QR Code Generator](https://xyzlab.com/pt/qr-code-generator/): The same tool in Portuguese.
+
+### Russian (ru)
+
+- [Google Ads Preview](https://xyzlab.com/ru/google-ads-preview/): The same tool in Russian.
+- [ChatGPT Ads Preview](https://xyzlab.com/ru/chatgpt-ads-preview/): The same tool in Russian.
+- [Meta Ads Preview](https://xyzlab.com/ru/meta-ads-preview/): The same tool in Russian.
+- [TikTok Ads Preview](https://xyzlab.com/ru/tiktok-ads-preview/): The same tool in Russian.
+- [LinkedIn Ads Preview](https://xyzlab.com/ru/linkedin-ads-preview/): The same tool in Russian.
+- [UTM Builder](https://xyzlab.com/ru/campaign-utm-builder/): The same tool in Russian.
+- [QR Code Generator](https://xyzlab.com/ru/qr-code-generator/): The same tool in Russian.
+
+## About and contact
+
+- [About Sotirios Seridis](https://xyzlab.com/#about): Founder & Head of Product Marketing.
+- [Client reviews](https://xyzlab.com/#reviews): Nine reviews with names and roles.
+- [Contact](https://xyzlab.com/#contact): WhatsApp +65 9426 0742, hello@xyzlab.com, 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914.
+- [The Walkthrough](https://xyzlab.beehiiv.com/): Free weekly newsletter with performance marketing tips and tutorials.

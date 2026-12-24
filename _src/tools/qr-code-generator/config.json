@@ -1,0 +1,2 @@
+{"category": "DesignApplication", "params": ["url", "size"], "og_image": "/assets/img/og-qr-{lang}.png",
+ "scripts": ["assets/vendor/qrcode-generator-1.4.4.min.js", "assets/tools/campaign-url.js"]}

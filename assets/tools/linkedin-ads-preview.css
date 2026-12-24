@@ -1,0 +1,180 @@
+/* LinkedIn Ads Preview Tool: editor extras and the ad mock-up. Shared look: tools.css.
+   The mock-up uses plain hex colours only, because the PNG export cannot read newer colour functions. */
+
+/* ---------- layout ---------- */
+.tool-grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 2rem; }
+.li-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem 1.2rem; margin-bottom: 1rem; }
+.li-vers { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.li-vers .hint { margin-left: .2rem; }
+body:not(.li-one) .li-vers .hint { display: none; }
+.panel > summary .opt { font-weight: 500; color: var(--mid); }
+.li-dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: #d64545; box-shadow: 0 0 0 2px #fff; }
+body.client-view.li-one .li-top { display: none; }
+.li-block { display: grid; gap: .8rem; min-width: 0; }
+.li-brand, .li-options { align-items: start; }
+.li-options { border-top: 1px solid var(--border); padding-top: 1rem; }
+.li-options .switch { padding-top: 1.55rem; }
+.li-warn { color: var(--warn); font-weight: 600; }
+.li-ruler { position: absolute; left: -9999px; top: 0; visibility: hidden; font: 400 14px/20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; }
+.li-ruler-b { font-weight: 600; }
+
+/* ---------- upload fields ---------- */
+.dropzone > svg { margin-bottom: .1rem; }
+.field.drag > .dropzone, .li-stage.drag { border-color: var(--btn); background: var(--primary-light); }
+.li-busy strong::after { content: ''; display: inline-block; width: .8rem; height: .8rem; margin-left: .45rem; vertical-align: -.1rem; border: 2px solid var(--btn); border-right-color: transparent; border-radius: 50%; animation: li-spin .8s linear infinite; }
+@keyframes li-spin { to { transform: rotate(360deg); } }
+.filebar { flex-wrap: nowrap; }
+.filebar > .li-thumb { flex: 0 0 2.75rem; height: 2.75rem; border-radius: 6px; background: #e8edf2 center / contain no-repeat; display: flex; align-items: center; justify-content: center; }
+.li-file-text { flex: 1 1 6rem; min-width: 0; display: grid; }
+.li-file-text b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.li-file-line { font-size: .8rem; line-height: 1.4; }
+.li-brand .filebar { flex-wrap: wrap; gap: .5rem; }
+.li-brand .filebar .btn-quiet { flex: 1 1 auto; padding: .35rem .5rem; min-height: 2.1rem; font-size: .84rem; }
+.li-fit .row-2 { align-items: start; }
+.li-fit { display: grid; gap: .7rem; border: 1px solid #f3dc9d; background: #fffaf0; border-radius: 10px; padding: .8rem .9rem; }
+.li-fit-msg { font-size: .87rem; line-height: 1.5; color: var(--dark); }
+
+/* ---------- carousel editor ---------- */
+.li-cards { display: grid; gap: .6rem; }
+.li-cardrow { border: 1px solid var(--border); border-radius: 10px; background: #fff; padding: .6rem .7rem .7rem; display: grid; gap: .5rem; }
+.li-card-top { display: flex; align-items: center; gap: .5rem; font-size: .88rem; color: var(--dark); }
+.li-card-top .hint { margin-left: auto; }
+.li-card-top > .icon-btn { margin-left: .2rem; }
+.li-card-top .hint:empty { display: inline; }
+.li-card-body { display: grid; grid-template-columns: 5.6rem minmax(0, 1fr); gap: .75rem; }
+.li-card-fields { display: grid; gap: .5rem; min-width: 0; }
+.li-card-pic { width: 5.6rem; height: 5.6rem; padding: 0; align-content: center; background: #fff center / contain no-repeat; }
+.li-card-pic.li-has { border-style: solid; border-color: var(--border); background-color: #eef2f5; }
+.li-card-side { display: grid; gap: .3rem; align-content: start; }
+.li-text-btn { justify-self: center; background: none; border: 0; padding: .15rem 0; font: 600 .82rem/1.4 var(--font); color: var(--ink); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.checks-list:empty { display: none; }
+
+/* ---------- preview pane ---------- */
+.li-tools { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
+.li-note { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; background: #e9f1fd; border: 1px solid #bcd3f5; border-radius: 10px; padding: .65rem .85rem; color: #143a75; font-size: .88rem; line-height: 1.5; }
+.li-note p { flex: 1 1 14rem; }
+.li-actions { align-items: stretch; min-width: 0; }
+.li-actions .li-dl { min-width: 0; max-width: 100%; }
+@media (min-width: 861px) { body:not(.client-view) .li-actions { position: sticky; bottom: 0; z-index: 3; background: #fff; padding: .55rem 0; margin: -.55rem 0; } }   /* always in reach while a tall ad scrolls */
+.li-dl { display: inline-flex; min-width: 0; }
+.tool-page .li-dl select { width: auto; max-width: 12.5rem; border-color: var(--btn); border-right: 0; border-radius: 12px 0 0 12px; font-weight: 600; font-size: .87rem; padding: .4rem .5rem .4rem .7rem; }
+.li-dl .btn-main { border-radius: 0 12px 12px 0; }
+.li-copy { display: inline-flex; align-items: center; gap: .4rem; }
+.li-copy .hint { white-space: nowrap; }
+.li-copy .btn-quiet { padding: .4rem .65rem; font-size: .84rem; }
+.li-tips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.li-head.li-alone { padding-bottom: 12px; }
+.li-stage { border-radius: 12px; padding: 16px; min-width: 0; display: flex; justify-content: center; border: 1px solid var(--border); }
+/* html2canvas measures the text baseline with a small <img> it adds to <body>. The site's "img { display: block }" would push all exported text down. */
+body.exporting > div > img { display: inline !important; }
+.li-export { position: absolute; left: -12000px; top: 0; display: flex; align-items: flex-start; gap: 24px; }
+
+/* ---------- side by side ---------- */
+.li-compare { margin-top: 1.8rem; border-top: 1px solid var(--border); padding-top: 1.3rem; }
+.li-row { display: flex; align-items: flex-start; gap: 20px; overflow-x: auto; margin-top: .8rem; padding: 16px; border: 1px solid var(--border); border-radius: 12px; }
+.li-mini { flex: 0 0 auto; max-width: 100%; }
+.li-mini-top { display: flex; align-items: center; justify-content: space-between; gap: .6rem; min-height: 2.6rem; padding-bottom: .4rem; color: var(--li-ink); font-size: .9rem; }
+.li-mini-top .btn-quiet { min-height: 2rem; padding: .25rem .7rem; font-size: .82rem; }
+.li-on .li-card { box-shadow: 0 0 0 2px var(--btn); }
+.li-row .li-card { border-radius: 8px; }
+
+/* ---------- the ad ---------- */
+.li-theme-light { --li-page: #f4f2ee; --li-bg: #ffffff; --li-ink: #191919; --li-sub: #666666; --li-line: #e0dfdc; --li-bar: #edf3f8; --li-bar-sub: #5e6670; --li-blue: #0a66c2; --li-frame: #e8ebee; }
+.li-theme-dark { --li-page: #000000; --li-bg: #1b1f23; --li-ink: #e9e9ea; --li-sub: #a4a5a7; --li-line: #3b3f44; --li-bar: #38434f; --li-bar-sub: #c3c9cf; --li-blue: #71b7fb; --li-frame: #2b3138; }
+.li-stage, .li-row { background: var(--li-page); }
+.li-card { max-width: 100%; background: var(--li-bg); color: var(--li-ink); border: 1px solid var(--li-line); border-radius: 8px; overflow: hidden; font: 400 14px/20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif; text-align: left; }
+.li-stage .li-mobile, .li-export .li-mobile { border-radius: 0; border-left: 0; border-right: 0; }
+.li-head { display: flex; align-items: flex-start; gap: 8px; padding: 12px 16px 0; }
+.li-logo { flex: 0 0 48px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: var(--li-frame) center / contain no-repeat; }
+.li-logo.li-has { background-color: #ffffff; }
+.li-round { border-radius: 50%; }
+.li-round.li-has { background-size: cover; }
+.li-who { flex: 1 1 auto; min-width: 0; padding-top: 2px; overflow-wrap: anywhere; }
+.li-name { font-weight: 600; line-height: 19px; }
+.li-sub { font-size: 12px; line-height: 16px; color: var(--li-sub); }
+.li-empty { color: var(--li-sub); font-weight: 400; }
+.li-text { padding: 8px 16px 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.li-link { color: var(--li-blue); font-weight: 600; }
+.li-more { background: none; border: 0; padding: 0; font: inherit; color: var(--li-sub); }
+button.li-more { cursor: pointer; }
+button.li-more:hover { color: var(--li-blue); text-decoration: underline; }
+
+.li-media { position: relative; width: 100%; background: var(--li-frame) center / contain no-repeat; overflow: hidden; }
+.li-pic[data-crop=on] { cursor: grab; }
+.li-hole { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 10px; text-align: center; color: var(--li-sub); font-size: 13px; line-height: 18px; }
+.li-bar { display: flex; align-items: center; gap: 12px; padding: 10px 16px; background: var(--li-bar); }
+.li-bar-text { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+.li-hl { font-weight: 600; }
+.li-hl:empty, .li-slide-hl:empty { min-height: 20px; }
+.li-site { font-size: 12px; line-height: 16px; color: var(--li-bar-sub); }
+.li-bar .li-empty { color: var(--li-bar-sub); }
+.li-cta { flex: 0 0 auto; border: 1px solid var(--li-blue); border-radius: 16px; padding: 5px 15px; color: var(--li-blue); font-weight: 600; white-space: nowrap; }
+.li-counts { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0 10px; margin: 0 16px; padding: 8px 0; font-size: 12px; line-height: 16px; color: var(--li-sub); }
+.li-faces { display: inline-flex; align-items: center; gap: 2px; }
+.li-faces span { margin-left: 4px; }
+.li-sample span { border: 1px dashed var(--li-sub); border-radius: 4px; padding: 0 6px; }
+.li-mobile .li-counts { gap: 5px 10px; }
+.li-mobile .li-sample { order: 1; flex: 1 1 100%; }
+.li-acts { display: flex; justify-content: space-between; gap: 2px; padding: 6px 12px; }
+.li-counts + .li-acts { border-top: 1px solid var(--li-line); }
+.li-act { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; gap: 6px; min-width: 0; padding: 8px 2px; color: var(--li-sub); font-weight: 600; }
+.li-act svg { flex: 0 0 auto; }
+.li-mobile .li-acts { padding-left: 8px; padding-right: 8px; }
+.li-mobile .li-act { flex: 1 1 auto; min-width: auto; flex-direction: column; gap: 3px; padding: 5px 1px; font-size: 12px; line-height: 15px; font-weight: 400; text-align: center; white-space: nowrap; }   /* long labels get more room */
+/* on a phone the desktop ad stacks icon and label too, so no language is cut off */
+@media (max-width: 480px) { .li-acts, .li-mobile .li-acts { padding-left: 4px; padding-right: 4px; } .li-act, .li-mobile .li-act { flex: 1 1 auto; min-width: auto; flex-direction: column; gap: 3px; padding: 5px 1px; font-size: 11px; line-height: 15px; font-weight: 400; white-space: nowrap; } }
+@media (max-width: 350px) { .li-act, .li-mobile .li-act { font-size: 9.5px; } }
+
+/* carousel */
+.li-car { background: none; padding: 4px 0 8px; }
+.li-track { display: flex; gap: 8px; overflow-x: auto; padding: 0 16px; scroll-padding: 0 16px; scroll-snap-type: x proximity; scrollbar-width: none; }
+.li-track::-webkit-scrollbar { display: none; }
+.li-still { overflow: hidden; }
+.li-slide { flex: 0 0 auto; border: 1px solid var(--li-line); border-radius: 8px; overflow: hidden; scroll-snap-align: start; background: var(--li-bg); }
+.li-slide-pic { position: relative; aspect-ratio: 1 / 1; background: var(--li-frame) center / contain no-repeat; }
+.li-slide-hl { min-height: 60px; padding: 10px 12px; font-weight: 600; overflow-wrap: anywhere; }
+.li-arrow { position: absolute; top: 50%; width: 40px; height: 40px; margin-top: -20px; border: 0; border-radius: 50%; background: #3d4247; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.li-arrow:hover { background: #0a66c2; }
+.li-car .li-arrow { margin-top: -50px; }
+.li-prev { left: 10px; }
+.li-next { right: 10px; }
+
+/* document */
+.li-doc-page { position: absolute; inset: 0; background: center / contain no-repeat; }
+.li-doc-count { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); border-radius: 14px; background: #24292e; color: #ffffff; font-size: 12px; line-height: 16px; font-weight: 600; padding: 5px 12px; font-variant-numeric: tabular-nums; }
+
+/* video */
+.li-vid.li-has { background-color: #000000; }
+.li-vid video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }
+.li-play { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border: 0; border-radius: 50%; background: #24292e; display: flex; align-items: center; justify-content: center; }
+button.li-play, .li-vbtn { cursor: pointer; }
+.li-vbar { position: absolute; left: 10px; right: 10px; bottom: 10px; display: flex; justify-content: space-between; }
+.li-vbtn { width: 36px; height: 36px; border: 0; border-radius: 50%; background: #24292e; display: flex; align-items: center; justify-content: center; }
+.li-arrow:focus-visible, .li-play:focus-visible, .li-vbtn:focus-visible { outline: 3px solid #ffffff !important; outline-offset: 0; box-shadow: 0 0 0 6px var(--primary); border-radius: 50% !important; }
+
+/* ---------- small screens ---------- */
+@media (max-width: 860px) {
+  .mode-tabs { top: 68px; }          /* below the sticky site header */
+  .tool-grid { grid-template-columns: minmax(0, 1fr); }
+  .li-stage { padding: 12px 16px; }
+  .li-compare { margin-top: 1.1rem; }
+  .tool-grid[data-mode=edit] + .li-compare { display: none; }
+  .tool-wrap:has(> .tool-grid[data-mode=preview]) .li-top .edit-only, .li-one .tool-wrap:has(> .tool-grid[data-mode=preview]) .li-top { display: none; }
+}
+@media (max-width: 480px) {
+  .li-tips { grid-template-columns: minmax(0, 1fr); }
+  .li-brand, .li-options { grid-template-columns: minmax(0, 1fr); }
+  .li-options .switch { padding-top: 0; }
+  .li-top { gap: .5rem; margin: 1rem 0 0; }
+  .li-top .hint { display: none; }
+  .li-top .actions { flex: 1 1 100%; }
+  .filebar { flex-wrap: wrap; gap: .5rem; }
+  .li-file-text { flex-basis: calc(100% - 4rem); }
+  .filebar .btn-quiet { flex: 1 1 auto; min-height: 2.3rem; }
+  .li-stage { padding: 12px 0; border-left: 0; border-right: 0; border-radius: 0; margin: 0 -1.25rem; }
+  .li-stage .li-card { border-radius: 0; border-left: 0; border-right: 0; }
+  .li-row { padding: 12px; gap: 14px; }
+  .li-dl { display: contents; }   /* menu in its own row, download and share side by side, like the other tools */
+  .tool-page .li-dl select { flex: 1 1 100%; max-width: none; min-height: 2.6rem; font: 500 1rem/1.45 var(--font); padding: .55rem .75rem; border: 1.5px solid var(--line-strong); border-radius: 10px; }
+  .li-dl .btn-main { flex: 1 1 auto; border-radius: 12px; }
+}

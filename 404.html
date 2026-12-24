@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    // Route /ai-tools/{cat}/ and /{lang}/ai-tools/{cat}/ direct-URL hits back to the directory
+    (function() {
+      var p = location.pathname;
+      var m = p.match(/^\/ai-tools\/([a-z0-9-]+)\/?$/);
+      if (m) {
+        try { sessionStorage.setItem('aiToolsCat', m[1]); } catch(e) {}
+        location.replace('/ai-tools/');
+        return;
+      }
+      var ml = p.match(/^\/(de|es|fr|pt|ru)\/ai-tools\/([a-z0-9-]+)\/?$/);
+      if (ml) {
+        try { sessionStorage.setItem('aiToolsCat', ml[2]); } catch(e) {}
+        location.replace('/' + ml[1] + '/ai-tools/');
+      }
+    })();
+  </script>
+  <meta charset="UTF-8" />  <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WXGTNNN');</script>
+<!-- End Google Tag Manager -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Page Not Found | XYZ Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=27da0813" />
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXGTNNN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <header class="nav-wrapper">
+    <a class="skip" href="#main">Skip to content</a>
+    <nav class="nav container" aria-label="Menu">
+      <a href="/" class="logo"><img src="/assets/img/logo-112.png" alt="XYZ Lab" class="logo-img" width="46" height="46" /></a>
+      <a class="nav-wa" href="https://wa.me/6594260742" target="_blank" rel="noopener" aria-label="Message me on WhatsApp"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#whatsapp"/></svg></a>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#menu"/></svg><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#x"/></svg></button>
+      <ul class="nav-links" id="nav-links">
+        <li class="nav-has-menu"><button type="button" class="nav-link" aria-expanded="false" aria-controls="menu-services">Services<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#chevron-down"/></svg></button><ul class="nav-menu" id="menu-services"><li><a href="/performance-marketing-training/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#graduation-cap"/></svg>Training &amp; Consulting</a></li><li><a href="/ppc-campaign-management/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#mouse-pointer-click"/></svg>PPC Advertising</a></li><li><a href="/seo-aeo-management/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#trending-up"/></svg>SEO &amp; AEO</a></li></ul></li>
+        <li class="nav-has-menu"><button type="button" class="nav-link" aria-expanded="false" aria-controls="menu-tools">Free Tools<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#chevron-down"/></svg></button><div class="nav-menu nav-menu--groups" id="menu-tools"><div><p class="nav-group" id="menu-ads">Ad previews</p><ul aria-labelledby="menu-ads"><li><a href="/google-ads-preview/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#search"/></svg>Google Ads Preview</a></li><li><a href="/chatgpt-ads-preview/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#bot"/></svg>ChatGPT Ads Preview</a></li><li><a href="/meta-ads-preview/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#thumbs-up"/></svg>Meta Ads Preview</a></li><li><a href="/tiktok-ads-preview/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#music"/></svg>TikTok Ads Preview</a></li><li><a href="/linkedin-ads-preview/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#briefcase-business"/></svg>LinkedIn Ads Preview</a></li></ul></div><div><p class="nav-group" id="menu-links">Links and QR codes</p><ul aria-labelledby="menu-links"><li><a href="/campaign-utm-builder/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#link"/></svg>UTM Builder</a></li><li><a href="/qr-code-generator/"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#qr-code"/></svg>QR Code Generator</a></li></ul></div></div></li>
+        <li><a class="nav-link" href="/#about">About</a></li>
+        <li><a class="nav-link" href="/#reviews">Reviews</a></li>
+        <li><a class="nav-link" href="/#contact">Contact</a></li>
+        <li><a class="btn btn-primary btn-sm" href="/#contact">Let&#x27;s talk</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section section--warm">
+      <div class="container not-found">
+        <p class="code"><span class="highlight">404</span></p>
+        <p class="badge">Page not found</p>
+        <h1>Oops, this page doesn't exist</h1>
+        <p class="lead">The page you're looking for may have moved or never existed. Head back home.</p>
+        <a class="btn btn-primary" href="/">Back to home</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><p>Performance marketing training and campaign management, directly from one senior specialist with 15+ years of experience. Free tutorials are on my <a href="https://www.youtube.com/@xyzl" target="_blank" rel="noopener">YouTube channel</a>.</p></div>
+      <div class="footer-col"><h2 class="footer-h">Services</h2><ul><li><a href="/performance-marketing-training/">Training &amp; Consulting</a></li><li><a href="/ppc-campaign-management/">PPC Advertising</a></li><li><a href="/seo-aeo-management/">SEO &amp; AEO</a></li></ul></div>
+      <div class="footer-col"><h2 class="footer-h">Free Tools</h2><ul><li><a href="/google-ads-preview/">Google Ads Preview</a></li><li><a href="/chatgpt-ads-preview/">ChatGPT Ads Preview</a></li><li><a href="/meta-ads-preview/">Meta Ads Preview</a></li><li><a href="/tiktok-ads-preview/">TikTok Ads Preview</a></li><li><a href="/linkedin-ads-preview/">LinkedIn Ads Preview</a></li><li><a href="/campaign-utm-builder/">UTM Builder</a></li><li><a href="/qr-code-generator/">QR Code Generator</a></li></ul></div>
+      <div class="footer-col"><h2 class="footer-h">Company</h2><ul><li><a href="/#about">About</a></li><li><a href="/#reviews">Reviews</a></li><li><a href="/#contact">Contact</a></li><li><a href="mailto:hello@xyzlab.com">hello@xyzlab.com</a></li><li><a href="/terms/">Terms &amp; Conditions</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div>
+      <div class="footer-col"><h2 class="footer-h">Follow</h2><ul><li><a href="https://www.youtube.com/@xyzl" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://xyzlab.beehiiv.com/" target="_blank" rel="noopener">Newsletter</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="year">2027</span> XYZ Lab Pte. Ltd. All rights reserved. Made with love in Singapore.</p>
+        <p>XYZ Lab Pte. Ltd. &nbsp;&middot;&nbsp; 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 &nbsp;&middot;&nbsp; <a href="mailto:hello@xyzlab.com">hello@xyzlab.com</a></p>
+      </div>
+    </div>
+    <a class="wa-float" href="https://wa.me/6594260742" target="_blank" rel="noopener" aria-label="Message me on WhatsApp"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg?v=5fca8425#whatsapp"/></svg><span>WhatsApp</span></a>
+  </footer>
+
+  <script src="/main.js?v=982debe3"></script>
+</body>
+</html>

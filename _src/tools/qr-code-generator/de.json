@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "title": "Kostenloser QR-Code-Generator: ohne Anmeldung, PNG & SVG",
+  "description": "Kostenloser QR-Code-Generator ohne Anmeldung, Wasserzeichen und Ablaufdatum. PNG oder SVG herunterladen, mit GA4-Tracking, eigenen Farben und Logo.",
+  "name": "QR-Code-Generator", "alt": "QR-Code-Generator mit UTM-Tracking", "crumb": "QR-Code-Generator",
+  "features": ["PNG-Download mit 512, 1024 und 2048 Pixeln", "SVG-Download für den Druck", "Kampagnen-Tracking für Google Analytics 4", "Inhalte: Link, Text, WLAN, Kontakt, E-Mail, Telefon, SMS", "Eigene Farben, Logo und Rahmen mit Text", "Automatische Lesbarkeitsprüfung", "Hilfe für die Druckgröße", "Kein Konto, kein Wasserzeichen, kein Ablaufdatum"]
+ },
+ "h1": "Kostenloser <span class=\"highlight\">QR-Code-Generator</span>",
+ "tagline": "Ohne Anmeldung. Ohne Wasserzeichen. Ohne Ablaufdatum.",
+ "intro": "Der QR-Code-Generator von XYZ Lab macht aus einem Link, einem Text, WLAN-Zugangsdaten oder Kontaktdaten einen QR-Code, den Sie kostenlos und ohne Konto als PNG oder SVG herunterladen. Die Codes sind statisch: Sie laufen nie ab, lassen sich nach dem Druck aber nicht mehr ändern.",
+ "f": {
+  "type": "Was soll der Code öffnen?", "t_url": "Link", "t_text": "Text", "t_wifi": "WLAN", "t_card": "Kontakt", "t_email": "E-Mail", "t_phone": "Telefon", "t_sms": "SMS",
+  "url": "Webadresse", "utm": "Scans in GA4 verfolgen", "utm_hint": "Ergänzt Kampagnen-Tags, damit Google Analytics zeigt, welcher Code den Besuch gebracht hat.",
+  "src": "Quelle", "src_ph": "flyer, verpackung, schaufenster", "med": "Medium", "cmp": "Kampagne", "cmp_ph": "sommeraktion", "result": "Der Code öffnet diesen Link",
+  "utm_note": "GA4 kann das Medium qr unter „Unassigned“ führen. Werten Sie nach Quelle und Medium aus oder legen Sie eine eigene Channelgruppe an.", "utm_more": "Weitere Tags nötig? Zum UTM-Builder.",
+  "text": "Ihr Text", "ssid": "Name des Netzwerks (SSID)", "sec": "Sicherheit", "open": "Kein Passwort", "pass": "Passwort", "show": "Passwort anzeigen", "hid": "Das Netzwerk ist verborgen",
+  "first": "Vorname", "last": "Nachname", "org": "Unternehmen", "job": "Position", "tel": "Telefonnummer", "mail": "E-Mail-Adresse", "web": "Website",
+  "to": "E-Mail an", "subj": "Betreff", "body": "Nachricht",
+  "private": "Ihre Inhalte bleiben in Ihrem Browser. Ich speichere sie nicht und sende sie nicht an Analysedienste.",
+  "size": "PNG-Größe", "png": "PNG herunterladen", "svg": "SVG herunterladen", "copy": "Bild kopieren", "test": "Scannen Sie den Code mit Ihrem eigenen Smartphone, bevor Sie ihn drucken oder veröffentlichen.",
+  "design": "Farben, Logo und Rahmen", "fg": "Farbe des Codes", "bg": "Hintergrund", "logo": "Logo", "logo_add": "Logo hinzufügen", "max": "bis 5 MB", "frame": "Rahmen mit Text", "ftext": "Text unter dem Code", "design_reset": "Design zurücksetzen",
+  "print": "Wie groß muss ich drucken?", "dist": "Scan-Abstand", "cm": "cm", "m": "m", "unit": "Einheit", "dist_note": "Eine Faustregel, keine Garantie: ein Zehntel des Scan-Abstands, aber nie unter 2,5 cm."
+ },
+ "how": {"h": "QR-Code in drei Schritten erstellen", "steps": [
+  "<strong>Inhalt wählen.</strong> Fügen Sie einen Link ein oder wählen Sie Text, WLAN, Kontakt, E-Mail, Telefon oder SMS. Der Code erscheint schon beim Tippen.",
+  "<strong>Design anpassen, wenn Sie möchten.</strong> Legen Sie die Farben fest, fügen Sie ein Logo oder einen Rahmen hinzu. Die Prüfung zeigt Ihnen, ob der Code noch lesbar ist.",
+  "<strong>Herunterladen und testen.</strong> Nehmen Sie SVG für den Druck und PNG für Bildschirme, und scannen Sie den Code dann mit Ihrem Smartphone."]},
+ "track": {"h": "QR-Code-Scans in GA4 verfolgen", "p1": "Ein QR-Code öffnet einen Link. Sie können ihn also wie jeden anderen Kampagnenlink messen. Aktivieren Sie <strong>Scans in GA4 verfolgen</strong> und geben Sie an, wo der Code steht. Ein Beispiel für eine Tischkarte im Restaurant:",
+  "c1": "Feld", "c2": "Beispiel", "c3": "Was es Ihnen sagt",
+  "rows": [{"a": "Quelle", "b": "tischkarte", "c": "Wo der Code steht"}, {"a": "Medium", "b": "qr", "c": "Dass der Besuch über einen QR-Code kam"}, {"a": "Kampagne", "b": "sommerkarte", "c": "Zu welcher Kampagne er gehört"}],
+  "result": "Der Code öffnet dann diesen Link:", "url": "https://example.com/karte?utm_source=tischkarte&amp;utm_medium=qr&amp;utm_campaign=sommerkarte",
+  "p2": "Öffnen Sie in GA4 <strong>Berichte</strong>, dann <strong>Akquisition</strong> und <strong>Neu generierte Zugriffe</strong>, und wählen Sie bei den Sitzungs-Dimensionen <strong>Quelle/Medium</strong>. Die Besuche erscheinen als <code>tischkarte / qr</code>.",
+  "p3": "Zwei Dinge sollten Sie wissen. Google hat keinen eigenen Channel für <code>qr</code>, deshalb können diese Besuche im Channel-Bericht als <strong>Unassigned</strong> erscheinen. Und GA4 zählt Besuche, keine Scans: Wer den Code scannt, aber vor dem Laden der Seite abbricht, wird nicht gezählt.",
+  "p4": "Sie brauchen auch Term, Content oder eine Kampagnen-ID?", "link": "Erstellen Sie den Link mit dem UTM-Builder"},
+ "uses": {"h": "Drei Einsätze im Marketing, mit Tags zum Übernehmen", "p": "Geben Sie jedem Ort eine eigene Quelle. Dann können Sie alle in einem Bericht vergleichen.",
+  "c1": "Wo", "c2": "Quelle / Medium / Kampagne", "c3": "Wohin der Link führen sollte",
+  "rows": [{"a": "Verpackung", "b": "verpackung / qr / nachbestellung", "c": "Eine kurze Anleitung oder die Seite zum Nachbestellen. Überlegen Sie, wo Ihre Kunden beim Scannen sind."}, {"a": "Messestand", "b": "messe / qr / produktdemo", "c": "Eine Seite mit einer einzigen Aktion, etwa eine Demo buchen. Sie muss auch mit mobilen Daten schnell laden."}, {"a": "Printanzeige", "b": "stadtmagazin / qr / fruehlingsangebot", "c": "Genau das Angebot aus der Anzeige, nicht die Startseite."}]},
+ "static": {"h": "Statischer oder dynamischer QR-Code: Welcher passt?", "p1": "Die Codes auf dieser Seite sind <strong>statisch</strong>. Ihr Inhalt steckt direkt im Muster, deshalb funktioniert der Code eigenständig und läuft nie ab. Der Preis dafür: Nach dem Druck können Sie ihn nicht mehr ändern.",
+  "p2": "Ein <strong>dynamischer</strong> Code enthält einen Kurzlink, der auf Ihre Seite weiterleitet. Sie können das Ziel später ändern und jeden Scan zählen, aber der Code funktioniert nicht mehr, wenn der Dienst oder Ihr Tarif endet.",
+  "a_h": "Nehmen Sie einen statischen Code", "a": "Der Link bleibt gleich, oder der Code muss jahrelang ohne Abo funktionieren.", "b_h": "Zahlen Sie für einen dynamischen Code", "b": "Das Ziel kann sich nach dem Druck ändern, oder Sie brauchen Scan-Zahlen nach Ort und Gerät.", "c_h": "Der Mittelweg", "c": "Drucken Sie einen kurzen Link auf Ihrer eigenen Domain. Ändert sich das Ziel, leiten Sie ihn selbst um."},
+ "versus": {
+  "h": "XYZ Lab oder QRFY: Welcher QR-Code-Generator passt?",
+  "p": "QRFY verkauft dynamische Codes im Abo und bietet auch kostenlose statische Codes an. Diese Seite erstellt statische Codes, kostenlos und ohne Konto. Die Angaben zu QRFY stammen von der Website des Anbieters, Stand 23. Dezember 2026.",
+  "c1": "Worauf es ankommt",
+  "rows": [
+   {
+    "a": "Konto",
+    "b": "Nicht nötig",
+    "c": "Für den Download nötig, mit Google oder E-Mail"
+   },
+   {
+    "a": "Preis",
+    "b": "Kostenlos",
+    "c": "Statische Codes sind kostenlos. Dynamische Codes sind 7 Tage kostenlos, danach ab 19 US-Dollar im Monat bei jährlicher Zahlung von 228 US-Dollar, zuzüglich MwSt."
+   },
+   {
+    "a": "Link nach dem Druck ändern",
+    "b": "Nein",
+    "c": "Ja, mit einem dynamischen Code"
+   },
+   {
+    "a": "Zahlen",
+    "b": "Besuche, in Ihrem eigenen Google Analytics",
+    "c": "Scans, Orte und Geräte, mit einem dynamischen Code"
+   },
+   {
+    "a": "Wie lange der Code funktioniert",
+    "b": "Solange Ihre Seite online ist",
+    "c": "Statische Codes: unbegrenzt. Dynamische Codes: solange Testphase oder Abo läuft"
+   },
+   {
+    "a": "Dateiformate",
+    "b": "PNG und SVG",
+    "c": "JPG, PNG, SVG und EPS"
+   },
+   {
+    "a": "Viele Codes auf einmal",
+    "b": "Nein, einer nach dem anderen",
+    "c": "Ja, in den kostenpflichtigen Tarifen"
+   }
+  ],
+  "end": "Nehmen Sie QRFY, wenn sich der Link nach dem Druck ändern kann oder wenn Sie Scan-Zahlen oder viele Codes auf einmal brauchen. Bleiben Sie hier, wenn der Link feststeht und Sie die Datei sofort haben möchten."
+ },
+ "print": {"h": "Druckratgeber für QR-Codes", "rows": [
+  {"a": "Größe", "b": "Mindestens 2,5 cm breit. Bei größerem Abstand teilen Sie den Scan-Abstand durch 10: Ein Plakat, das aus 1,5 m gescannt wird, braucht einen 15 cm breiten Code."},
+  {"a": "Kontrast", "b": "Dunkler Code auf hellem Grund. Viele Scanner können helle Codes auf dunklem Grund nicht lesen."},
+  {"a": "Rand", "b": "Lassen Sie den hellen Rand um den Code frei. Er ist vier Quadrate breit und in jedem Download schon enthalten."},
+  {"a": "Dateiformat", "b": "SVG für den Druck, denn es bleibt in jeder Größe scharf. Ein PNG mit 2048 Pixeln reicht für Bildschirme, Dokumente und kleine Drucke."},
+  {"a": "Untergrund", "b": "Platzieren Sie den Code auf einer ebenen Fläche, nicht über Falten, engen Rundungen oder glänzender Folie."},
+  {"a": "Test", "b": "Drucken Sie zuerst ein Exemplar und scannen Sie es mit einem iPhone und einem Android-Gerät, aus dem tatsächlichen Scan-Abstand."}]},
+ "faq": [
+  {"q": "Ist dieser QR-Code-Generator wirklich kostenlos?", "a": "Ja. Es gibt keine Anmeldung, kein Wasserzeichen und keine Begrenzung bei der Anzahl der Codes."},
+  {"q": "Laufen diese QR-Codes ab?", "a": "Nein. Der Inhalt steckt im Muster selbst. Der Code funktioniert also, solange die Seite dahinter online ist."},
+  {"q": "Kann ich einen QR-Code nach dem Druck ändern?", "a": "Nein. Das sind statische Codes. Wenn sich das Ziel ändern kann, drucken Sie einen Link auf Ihrer eigenen Domain, den Sie umleiten können, oder nutzen Sie einen kostenpflichtigen Dienst für dynamische Codes."},
+  {"q": "Welche Datei eignet sich für den Druck?", "a": "SVG. Es bleibt in jeder Größe scharf. Ein vergrößertes kleines PNG gewinnt keine Details. Nehmen Sie das PNG mit 2048 Pixeln nur, wenn Ihre Druckerei kein SVG annimmt."},
+  {"q": "Sehe ich, wie viele Menschen meinen QR-Code gescannt haben?", "a": "Sie sehen Besuche, keine Scans. Mit aktiviertem Kampagnen-Tracking zeigt Google Analytics 4 jeden Besuch, den der Code bringt. Wer scannt, aber vor dem Laden der Seite abbricht, wird nicht gezählt."},
+  {"q": "Was kann ein QR-Code enthalten?", "a": "Einen Link, einfachen Text, WLAN-Zugangsdaten, Kontaktdaten, eine E-Mail, eine Telefonnummer oder eine SMS. Je kürzer der Inhalt, desto einfacher und leichter lesbar ist der Code."},
+  {"q": "Wie wird ein QR-Code gut lesbar?", "a": "Halten Sie den Inhalt kurz, nehmen Sie einen dunklen Code auf hellem Grund, lassen Sie den Rand frei und drucken Sie ihn mindestens 2,5 cm breit. Testen Sie ihn dann mit zwei verschiedenen Smartphones."},
+  {"q": "Werden meine Inhalte irgendwohin hochgeladen?", "a": "Nein. Der Code entsteht in Ihrem Browser. Was Sie eingeben, wird weder an mich noch an Analysedienste gesendet. Teilen lassen sich nur Links, niemals WLAN-Daten, Kontakte oder Texte."}
+ ],
+ "js": {
+  "empty": "Ihr QR-Code erscheint hier, während Sie tippen.", "note": "Hinweis", "scanme": "Jetzt scannen", "alt": "QR-Code: {what}", "w_text": "Ihr Text", "w_wifi": "WLAN {name}", "w_card": "Kontaktdaten von {name}", "w_mail": "E-Mail an {name}", "w_tel": "Anruf bei {name}", "w_sms": "SMS an {name}",
+  "e_url": "Das sieht nicht nach einer Webadresse aus. Beispiel: https://example.com", "e_scheme": "Hier funktionieren nur Adressen, die mit http:// oder https:// beginnen.", "e_src": "Geben Sie eine Quelle an, damit GA4 diesen Code von anderen unterscheiden kann.", "e_ssid": "Geben Sie den Namen des Netzwerks ein.", "e_pass": "Geben Sie das Passwort ein oder wählen Sie „Kein Passwort“.", "e_name": "Geben Sie einen Namen oder ein Unternehmen ein.", "e_mail": "Geben Sie eine vollständige E-Mail-Adresse ein.", "e_tel": "Geben Sie eine Telefonnummer ein.",
+  "e_long": "Zu lang für einen QR-Code: {n} von höchstens {max} Zeichen. Kürzen Sie den Inhalt.", "e_long_logo": "Zu lang für einen QR-Code mit Logo: {n} von höchstens {max} Zeichen. Kürzen Sie den Inhalt oder entfernen Sie das Logo.", "too_long": "Es gibt keinen Code, weil der Inhalt zu lang ist.",
+  "e_logo": "Bitte wählen Sie ein Bild im Format PNG, JPG oder WebP.", "e_logo_size": "Das Logo ist größer als 5 MB.",
+  "n_https": "https:// wurde vor Ihre Adresse gesetzt.", "n_replaced": "Ihr Link hatte schon Kampagnen-Tags. Sie wurden ersetzt.", "n_tagged": "Ihr Link hat schon Kampagnen-Tags. Sie bleiben unverändert.", "n_plus": "Ergänzen Sie die Ländervorwahl, zum Beispiel +49, damit die Nummer auch im Ausland funktioniert.",
+  "w_inverted": "Der Code ist heller als der Hintergrund. Viele Scanner können das nicht lesen.", "w_contrast": "Der Kontrast beträgt nur {n} zu 1. Nehmen Sie einen dunkleren Code oder einen helleren Hintergrund.", "w_dense": "Der Code ist mit {n} × {n} Quadraten sehr dicht. Kürzen Sie den Inhalt oder drucken Sie den Code größer.",
+  "scan_wait": "Code wird geprüft…", "scan_ok": "Prüfung bestanden. Der Code wird exakt gelesen.", "scan_bad": "Die Prüfung konnte diesen Code nicht lesen. Nehmen Sie kräftigere Farben, ein kleineres Logo oder weniger Inhalt.", "said_ready": "Ihr QR-Code ist fertig. Prüfung bestanden.",
+  "img_copied": "Bild kopiert.", "img_failed": "Ihr Browser hat das Kopieren nicht erlaubt. Bitte laden Sie das PNG herunter.", "no_logo": "Ihr Logo ist nicht im Link enthalten.", "design_done": "Design zurückgesetzt.", "dist_out": "Drucken Sie den Code mindestens {size} breit."
+ }
+}

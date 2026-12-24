@@ -1,0 +1,44 @@
+/* UTM builder: form, result, extras. On phones the result sits right below the form. */
+.utm-grid { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); grid-template-areas: "main side" "more side"; grid-template-rows: auto 1fr; row-gap: 1rem; }
+.utm-main { grid-area: main; display: grid; gap: 1rem; align-content: start; min-width: 0; }
+.utm-more { grid-area: more; display: grid; gap: .7rem; align-content: start; min-width: 0; }
+.utm-side { grid-area: side; min-width: 0; }
+.utm-result { position: sticky; top: 5.4rem; display: grid; gap: .85rem; background: var(--soft); border: 1px solid var(--border); border-radius: 14px; padding: 1.15rem; }
+.utm-presets { display: flex; flex-wrap: wrap; gap: .4rem; }
+.utm-presets [aria-pressed=true] { background: var(--btn); border-color: var(--btn); color: #fff; }
+.utm-presets [aria-pressed=true]::before { content: '✓'; font-weight: 800; }
+.utm-note { font-size: .86rem; line-height: 1.55; color: var(--dark); background: var(--soft); border: 1px solid var(--border); border-radius: 12px; padding: .6rem .8rem; margin-top: .3rem; }
+.req { color: var(--err); }
+.utm-macro { display: flex; flex-wrap: wrap; gap: .35rem; }
+.utm-macro:empty { display: none; }
+.utm-macro button { font: 600 .8rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink); background: #fff; border: 1px dashed var(--btn); border-radius: 6px; padding: .28rem .5rem; min-height: 1.75rem; cursor: pointer; overflow-wrap: anywhere; text-align: left; }
+.utm-macro button:hover { background: var(--primary-light); }
+.combo { position: relative; }
+.combo ul { position: absolute; z-index: 30; left: 0; right: 0; top: 4.35rem; max-height: 15.5rem; overflow-y: auto; list-style: none; padding: .3rem; background: #fff; border: 1.5px solid var(--line-strong); border-radius: 8px; box-shadow: var(--shadow); }
+.combo li { display: flex; justify-content: space-between; align-items: center; gap: .6rem; padding: .5rem .6rem; border-radius: 6px; font-size: .92rem; color: var(--dark); cursor: pointer; }
+.combo li small { color: var(--mid); font-size: .78rem; text-align: right; }
+.combo li[aria-selected=true], .combo li:hover { background: var(--primary-light); }
+.utm-out { font: 500 .92rem/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #fff; border: 1.5px solid var(--line-strong); border-radius: 12px; padding: .75rem .85rem; overflow-wrap: anywhere; color: #22303f; min-height: 4.4rem; }
+.utm-out.is-empty { font-family: var(--font); color: var(--mid); }
+.utm-out b { font-weight: 700; }
+.utm-out .k0 b { color: #06776c; } .utm-out .k1 b { color: #8a4b00; } .utm-out .k2 b { color: #a31852; } .utm-out .k3 b { color: #5a3ab8; }
+.utm-ga4 { border: 1.5px solid var(--border); border-left-width: 6px; border-radius: 10px; background: #fff; padding: .85rem 1rem; display: grid; gap: .3rem; font-size: .9rem; line-height: 1.55; color: var(--dark); }
+.utm-ga4-l { font-size: .82rem; font-weight: 600; color: var(--mid); }
+.utm-ga4-n { font-size: 1.35rem; font-weight: 800; line-height: 1.25; }
+.utm-ga4[data-state=ok] { border-left-color: #1e7a3c; }
+.utm-ga4[data-state=warn] { border-left-color: #c07a00; }
+.utm-ga4[data-state=empty] .utm-ga4-n { color: var(--mid); }
+.utm-changes { list-style: none; display: grid; gap: .35rem; }
+.utm-changes:empty { display: none; }
+.utm-changes li { display: flex; gap: .5rem; align-items: baseline; font-size: .86rem; line-height: 1.5; color: var(--dark); }
+.utm-hist { list-style: none; display: grid; gap: .6rem; }
+.utm-hist li { display: grid; gap: .4rem; padding-bottom: .6rem; border-bottom: 1px solid var(--border); }
+.utm-hist code { background: none; padding: 0; font-weight: 500; }
+.utm-bad { list-style: none; display: grid; gap: .2rem; font-size: .86rem; color: var(--err); margin: .3rem 0 .6rem; }
+.utm-bad:empty { display: none; }
+#bulk-text { font: 500 .85rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; overflow-x: auto; }
+@media (max-width: 860px) {
+  .utm-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "main" "side" "more"; grid-template-rows: none; }
+  .utm-result { position: static; }
+}
+@media (max-width: 520px) { .utm-main .row-2 { grid-template-columns: 1fr; } }

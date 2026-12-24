@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "title": "Gerador de UTM grátis: URLs de campanha para GA4 | XYZ Lab",
+  "description": "Veja em qual canal do GA4 seu link vai cair antes de compartilhar. Gerador de UTM grátis com limpeza de tags, modelos prontos e modo em massa. Sem cadastro.",
+  "name": "Gerador de UTM para campanhas", "alt": "Criador de URL de campanha para GA4", "crumb": "Gerador de UTM",
+  "features": ["Previsão do canal padrão do GA4", "Limpeza automática de maiúsculas e espaços", "Modelos para Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads, e-mail, redes sociais e QR Codes", "Os parâmetros dinâmicos das plataformas ficam intactos", "Até 500 links de uma vez, com download em CSV", "QR Code para cada link de campanha", "Histórico salvo só no navegador", "Sem conta"]
+ },
+ "h1": "<span class=\"highlight\">Gerador de UTM</span> grátis para campanhas no GA4",
+ "tagline": "Tags limpas, e o canal do GA4 antes de publicar.",
+ "intro": "O gerador de UTM da XYZ Lab é um criador de URL de campanha gratuito que adiciona tags UTM a qualquer link, limpa essas tags e prevê em qual canal do GA4 elas vão cair. Funciona no seu navegador, sem conta, para um link ou para centenas.",
+ "f": {
+  "preset": "Comece por um canal", "p_email": "E-mail", "p_social": "Social orgânico", "p_qr": "QR Code ou impresso",
+  "url": "Link do site", "url_h": "A página à qual seus visitantes devem chegar.",
+  "src": "Origem da campanha", "src_h": "De onde vem o visitante: site, aplicativo ou lugar.", "med": "Mídia da campanha", "med_h": "O tipo de tráfego, por exemplo cpc ou email.",
+  "cmp": "Nome da campanha", "cmp_ph": "promocao-verao", "cmp_h": "O mesmo nome em todo lugar, para você comparar canais.",
+  "con": "Versão do anúncio ou link", "con_ph": "banner-azul", "con_h": "Diferencia dois links da mesma campanha.", "trm": "Palavra-chave", "trm_ph": "tênis de corrida", "trm_h": "Para busca paga. Os espaços são mantidos.",
+  "adv": "Avançado: ID da campanha e plataforma", "cid": "ID da campanha", "cid_h": "Necessário se você importa dados de custo para o GA4. Use o mesmo ID lá.", "plt": "Plataforma de compra", "plt_h": "A ferramenta em que a campanha é comprada, como o Search Ads 360.",
+  "tidy": "Limpar minhas tags", "tidy_h": "Letras minúsculas, sem espaços sobrando, hífens entre as palavras. Os parâmetros dinâmicos nunca mudam.",
+  "result": "Seu link de campanha", "copy": "Copiar link", "qr": "Criar QR Code", "ga4": "O GA4 deve mostrar isto no canal", "ga4_note": "Uma previsão com base nas regras publicadas pelo Google. Grupos de canais personalizados da sua conta podem ser diferentes.",
+  "bulk": "Tags em vários links de uma vez", "many": "Um link por linha", "many_h": "Todos recebem as tags do formulário acima. Até 500 links.", "many_r": "Links com tags", "many_c": "Copiar tudo", "csv": "Baixar CSV",
+  "hist": "Links recentes", "hist_clear": "Limpar a lista", "hist_h": "Seus últimos 10 links ficam salvos só neste dispositivo."
+ },
+ "what": {"h": "O que são parâmetros UTM?", "p1": "Parâmetros UTM são tags curtas no fim de um link. Eles dizem ao Google Analytics 4 de onde veio um visitante. Sem eles, visitas de e-mails, aplicativos e muitos anúncios aparecem como Direct ou Referral, e você não vê qual campanha funcionou.",
+  "p2": "Todo link de campanha precisa de três tags: origem, mídia e campanha. As outras são opcionais.", "c1": "Tag", "c2": "O que ela informa", "c3": "Exemplo",
+  "rows": [{"a": "utm_source", "b": "O site, aplicativo ou lugar de onde vem o visitante. Obrigatória.", "c": "facebook, newsletter"}, {"a": "utm_medium", "b": "O tipo de tráfego. O GA4 usa esta tag para escolher o canal. Obrigatória.", "c": "cpc, paid-social, email"}, {"a": "utm_campaign", "b": "O nome da sua campanha. Obrigatória.", "c": "promocao-verao"}, {"a": "utm_id", "b": "O ID da sua campanha, para importar dados de custo.", "c": "pv-2041"}, {"a": "utm_term", "b": "A palavra-chave paga.", "c": "tênis de corrida"}, {"a": "utm_content", "b": "A versão do anúncio ou do link.", "c": "banner-azul"}, {"a": "utm_source_platform", "b": "A plataforma em que a campanha é comprada.", "c": "search-ads-360"}]},
+ "ch": {"h": "Em qual canal do GA4 meu link vai cair?", "p1": "O GA4 coloca cada visita em um canal de acordo com a origem, a mídia e o nome da campanha. As regras são verificadas de cima para baixo, e vale a primeira que corresponder. O gerador acima usa as mesmas regras.",
+  "p2": "Uma “mídia paga” é <code>ppc</code>, <code>retargeting</code>, tudo o que começa com <code>paid</code> e tudo o que contém <code>cp</code>, como <code>cpc</code>, <code>cpm</code> e <code>cpv</code>.",
+  "c1": "Canal", "c2": "Regra no GA4", "c3": "Exemplo: origem / mídia", "un": "Nenhuma regra corresponde. É normal para QR Codes e impressos, porque o GA4 não tem um canal para eles.",
+  "src": "Última verificação em 23 de dezembro de 2026, com a página do Google sobre o <a href=\"https://support.google.com/analytics/answer/9756891?hl=pt-BR\" target=\"_blank\" rel=\"noopener\">grupo de canais padrão</a> e a lista de sites conhecidos."},
+ "channels": {
+  "direct": {"rule": "A origem é <code>(direct)</code> e a mídia é <code>(none)</code> ou <code>(not set)</code>. Quem define é o próprio GA4."},
+  "cross": {"rule": "O nome da campanha contém <code>cross-network</code>, como na Performance Max."},
+  "pshop": {"rule": "Um site de compras conhecido como origem, ou <code>shop</code> ou <code>shopping</code> no nome da campanha, com uma mídia paga."},
+  "psearch": {"rule": "Um buscador conhecido como origem, com uma mídia paga."},
+  "psocial": {"rule": "Uma rede social conhecida como origem, com uma mídia paga. <code>facebook</code> conta, <code>meta</code> não."},
+  "pvideo": {"rule": "Um site de vídeo conhecido como origem, com uma mídia paga."},
+  "display": {"rule": "A mídia é <code>display</code>, <code>banner</code>, <code>expandable</code>, <code>interstitial</code> ou <code>cpm</code>."},
+  "pother": {"rule": "Uma mídia paga, mas nenhum buscador, rede social, site de vídeo ou de compras conhecido. Os anúncios do ChatGPT caem aqui."},
+  "oshop": {"rule": "Um site de compras conhecido como origem, ou <code>shop</code> ou <code>shopping</code> no nome da campanha."},
+  "osocial": {"rule": "Uma rede social conhecida como origem, ou a mídia <code>social</code>, <code>social-network</code>, <code>social-media</code> ou <code>sm</code>."},
+  "ovideo": {"rule": "Um site de vídeo conhecido como origem, ou uma mídia que contém <code>video</code>."},
+  "osearch": {"rule": "Um buscador conhecido como origem, ou a mídia <code>organic</code>."},
+  "ai": {"rule": "A mídia é <code>ai-assistant</code>. O GA4 a define para visitas de assistentes que conhece, como o ChatGPT."},
+  "referral": {"rule": "A mídia é <code>referral</code>, <code>app</code> ou <code>link</code>."},
+  "email": {"rule": "A origem ou a mídia é <code>email</code>, <code>e-mail</code>, <code>e_mail</code> ou <code>e mail</code>."},
+  "affiliates": {"rule": "A mídia é <code>affiliate</code>."},
+  "audio": {"rule": "A mídia é <code>audio</code>."},
+  "sms": {"rule": "A origem ou a mídia é <code>sms</code>."},
+  "push": {"rule": "A mídia termina em <code>push</code>, ou contém <code>mobile</code> ou <code>notification</code>, ou a origem é <code>firebase</code>."}
+ },
+ "set": {"h": "Combinações de UTM para os canais mais comuns", "p": "Uma única convenção para toda a equipe mantém seus relatórios limpos. Esta é a minha, e os modelos acima já a preenchem.", "c1": "Onde o link fica", "c2": "Origem / mídia", "c3": "Parâmetros dinâmicos que você pode adicionar",
+  "rows": [
+   {"a": "Google Ads", "b": "google / cpc", "c": "<code>{keyword}</code> como termo, <code>{creative}</code> como conteúdo, <code>{campaignid}</code> como ID. A codificação automática costuma ser a melhor opção.", "d": "Paid Search"},
+   {"a": "Meta Ads", "b": "facebook / paid-social", "c": "<code>{{campaign.name}}</code>, <code>{{adset.name}}</code>, <code>{{ad.name}}</code>", "d": "Paid Social"},
+   {"a": "LinkedIn Ads", "b": "linkedin / paid-social", "c": "<code>{{CAMPAIGN_NAME}}</code>, <code>{{CREATIVE_ID}}</code>", "d": "Paid Social"},
+   {"a": "TikTok Ads", "b": "tiktok / paid-social", "c": "<code>__CAMPAIGN_NAME__</code>, <code>__AID_NAME__</code>, <code>__CID_NAME__</code>", "d": "Paid Social"},
+   {"a": "Newsletter", "b": "newsletter / email", "c": "Nenhum. Dê à campanha o nome da edição ou do tema.", "d": "Email"},
+   {"a": "Posts em redes sociais", "b": "instagram / social", "c": "Nenhum. Use o nome da rede como origem.", "d": "Organic Social"},
+   {"a": "QR Code ou impresso", "b": "flyer / qr", "c": "Nenhum. Dê a cada lugar uma origem própria.", "d": "Unassigned"}]},
+ "best": {"h": "Quatro hábitos para dados de campanha limpos", "rows": [
+  {"a": "Escreva tudo em minúsculas", "b": "O GA4 mostra Google e google como duas origens."},
+  {"a": "Use hífens, não espaços", "b": "Espaços viram %20 e deixam o link difícil de ler."},
+  {"a": "Defina uma única lista de mídias", "b": "Duas grafias para a mesma coisa dividem seu relatório em dois."},
+  {"a": "Nada de tags dentro do seu site", "b": "Elas misturam dados de campanha com visitas que vieram de outro lugar."}]},
+ "cmp": {"h": "XYZ Lab ou o Campaign URL Builder do Google?", "p": "Os dois são gratuitos e criam links corretos. A diferença está no que acontece em volta do link.", "c1": "Recurso",
+  "rows": [{"a": "Resultado enquanto você digita", "b": "Sim", "c": "Sim"}, {"a": "ID da campanha", "b": "Sim", "c": "Sim"}, {"a": "Mostra o canal esperado no GA4", "b": "Sim", "c": "Não"}, {"a": "Limpa maiúsculas e espaços", "b": "Sim", "c": "Não"}, {"a": "Modelos para plataformas de anúncios", "b": "Sim", "c": "Não"}, {"a": "Vários links de uma vez", "b": "Sim, até 500", "c": "Não"}, {"a": "QR Code do link", "b": "Sim", "c": "Não"}, {"a": "Encurtador de links", "b": "Não", "c": "Sim"}, {"a": "Links para o Google Play", "b": "Não", "c": "Sim"}],
+  "note": "Comparação feita em 22 de dezembro de 2026."},
+ "faq": [
+  {"q": "O que é um parâmetro UTM?", "a": "Um parâmetro UTM é uma tag em um link que diz ao Google Analytics 4 de onde veio um visitante. Os principais são <strong>utm_source</strong>, <strong>utm_medium</strong> e <strong>utm_campaign</strong>. <strong>utm_term</strong>, <strong>utm_content</strong> e <strong>utm_id</strong> são opcionais."},
+  {"q": "Qual é a diferença entre origem e mídia?", "a": "A origem é o lugar, a mídia é o tipo de tráfego. Em um anúncio do Facebook, a origem é <code>facebook</code> e a mídia é <code>paid-social</code>. O GA4 precisa das duas para escolher o canal certo."},
+  {"q": "Devo usar facebook ou meta como origem?", "a": "Use <code>facebook</code> ou <code>instagram</code>. O GA4 compara a origem com uma lista de sites conhecidos, e <code>meta</code> não está nela. Com <code>meta</code> e uma mídia paga, suas visitas caem em Paid Other, e não em Paid Social."},
+  {"q": "Por que o GA4 mostra minha campanha como Unassigned?", "a": "Nenhuma regra de canal corresponde às suas tags. O motivo mais comum é uma mídia que o GA4 não conhece, como <code>newsletter</code> no lugar de <code>email</code>. Para QR Codes e impressos é normal, porque o GA4 não tem um canal para eles."},
+  {"q": "Preciso de tags UTM no Google Ads?", "a": "Normalmente não. A codificação automática do Google Ads envia mais detalhes ao GA4. Se o link também tiver tags UTM, o GA4 tira delas a origem do tráfego. Adicione as tags só se outra ferramenta precisar e, nesse caso, preencha todas."},
+  {"q": "Os valores UTM devem ficar em minúsculas?", "a": "Sim. O GA4 trata <code>Google</code> e <code>google</code> como duas origens diferentes. O gerador converte suas tags para minúsculas, a menos que você desligue essa opção."},
+  {"q": "Posso usar tags UTM em links dentro do meu próprio site?", "a": "Melhor não. O GA4 não inicia uma nova sessão, mas registra a nova campanha nos eventos seguintes. A visita passa a ter duas origens, e os relatórios deixam de ser confiáveis."},
+  {"q": "Parâmetros UTM afetam o SEO?", "a": "Não diretamente. Adicione uma tag canonical que aponte para o endereço limpo, para os buscadores saberem qual versão mostrar."},
+  {"q": "Onde encontro as campanhas UTM no GA4?", "a": "Abra Relatórios, depois Aquisição e Aquisição de tráfego. Escolha a dimensão Origem / mídia da sessão ou Campanha da sessão."},
+  {"q": "Este gerador de UTM é gratuito e privado?", "a": "Sim. Não há conta nem limite. Os links são criados no seu navegador, e os últimos 10 ficam salvos só neste dispositivo. Nunca envio seus links ou nomes de campanha para ferramentas de análise."}
+ ],
+ "js": {
+  "out_empty": "Digite um link para começar.", "need": "Ainda falta: {list}.", "n_u": "link do site", "n_src": "origem", "n_med": "mídia", "n_cmp": "nome da campanha", "changed": "Alterado",
+  "e_u": "Digite um link do site.", "e_url": "Isto não parece um endereço de site. Exemplo: https://example.com", "e_scheme": "Só links que começam com http:// ou https:// podem receber tags.", "e_src": "Adicione uma origem, como facebook.", "e_med": "Adicione uma mídia, como cpc ou email.", "e_cmp": "Adicione um nome de campanha.",
+  "c_https": "https:// foi adicionado ao seu link.", "c_replaced": "Seu link já tinha {key}={old}. O valor foi substituído.", "c_clean": "{from} virou {to}", "w_case": "O GA4 diferencia maiúsculas de minúsculas. A limpeza está desligada, então confira a grafia.", "w_auto": "No Google Ads, a codificação automática costuma ser a melhor opção. As tags UTM tomam o lugar dela no GA4.",
+  "ga4_empty": "Adicione origem e mídia para ver o canal.", "ga4_macro": "A plataforma preenche esse valor a cada clique, e o canal depende dele.", "ga4_said": "Canal do GA4: {channel}.", "fix_source": "Usar {value}: {channel}", "fix_medium": "Usar {value}: {channel}",
+  "why": {
+   "paid_search": "{source} está na lista de buscadores do Google, e {medium} é uma mídia paga.", "paid_social": "{source} está na lista de redes sociais do Google, e {medium} é uma mídia paga.", "paid_video": "{source} está na lista de sites de vídeo do Google, e {medium} é uma mídia paga.", "paid_shopping": "{source} está na lista de sites de compras do Google, e {medium} é uma mídia paga.",
+   "paid_campaign": "O nome da campanha contém “shop”, e {medium} é uma mídia paga.", "paid": "{medium} é uma mídia paga, mas {source} não está na lista do Google de buscadores, redes sociais, sites de vídeo e de compras.",
+   "list_search": "{source} está na lista de buscadores do Google, e {medium} não é uma mídia paga.", "list_social": "{source} está na lista de redes sociais do Google, e {medium} não é uma mídia paga.", "list_video": "{source} está na lista de sites de vídeo do Google, e {medium} não é uma mídia paga.", "list_shopping": "{source} está na lista de sites de compras do Google, e {medium} não é uma mídia paga.",
+   "cross": "O nome da campanha contém cross-network.", "campaign": "O nome da campanha contém “shop”.", "medium": "O GA4 tem uma regra própria para a mídia {medium}.", "source": "O GA4 tem uma regra própria para a origem {source}.", "both": "É assim que o GA4 marca visitas sem tags. Escolha outra coisa para uma campanha.",
+   "offline": "O GA4 não tem um canal para QR Codes e impressos, então isso é normal. Analise por origem e mídia ou crie um grupo de canais personalizado.", "none": "Nenhuma regra do GA4 corresponde à mídia {medium}, então essas visitas ficam sem canal."
+  },
+  "preset": {
+   "google": "No Google Ads, a codificação automática costuma ser a primeira opção, porque envia mais detalhes ao GA4. Use estas tags se outra ferramenta precisar delas.", "meta": "Cole só a parte depois do ponto de interrogação no campo de parâmetros de URL do anúncio. A Meta preenche os valores a cada clique.", "linkedin": "O LinkedIn preenche a cada clique os parâmetros em letras maiúsculas. Você também pode defini-los uma vez no Campaign Manager, nos parâmetros de rastreamento de URL.",
+   "tiktok": "O TikTok preenche os parâmetros a cada clique. Confira se o TikTok não adiciona também as próprias tags UTM.", "email": "Mantenha a mesma origem em todos os envios e dê à campanha o nome do tema.", "social": "Troque a origem pela rede em que você publica. A mídia social sempre cai em Organic Social.", "qr": "Use o lugar como origem, por exemplo flyer ou vitrine. Com o link pronto, transforme-o em um QR Code."
+  },
+  "insert": "Inserir {value}", "copy": "Copiar", "edit": "Editar", "copied_link": "Link copiado.", "hist_loaded": "Link carregado no formulário.", "hist_cleared": "Lista limpa.",
+  "bulk_tags": "Preencha acima a origem, a mídia e o nome da campanha para adicionar as tags a estes links.", "bulk_sum": "Links prontos: {ok}. Problemas: {bad}.", "bulk_line": "Linha {n}: “{text}” não é um endereço de site.", "bulk_max": "Só as primeiras {max} linhas são usadas.", "bulk_copied": "Links copiados: {n}."
+ }
+}

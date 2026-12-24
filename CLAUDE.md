@@ -1,0 +1,47 @@
+# XYZ Lab, project notes
+
+## Standing rules (from Sotirios)
+
+- No em dashes anywhere on the site. Use a comma.
+- Page titles use `|` as separator, never a dash, and no dates or years.
+- The language switcher lives in the header only, with flag images. Never put one inside a page.
+- On a translated page every link goes to the same language where that page exists, and no English text is left.
+- Services menu order: Training & Consulting first.
+- His title is "Founder & Head of Product Marketing".
+- No pop-ups or banners on the site unless he asks for one.
+- No "in Singapore" in titles, descriptions or other meta data (decided on 6 December 2026).
+
+## One way to write it (checked on all pages, December 2026)
+
+- Tools in this order everywhere (menu, footer, cards, sitemap, `llms.txt`): Google, ChatGPT, Meta, TikTok, LinkedIn, UTM Builder, QR Code Generator (`SLUG` in `_src/build.py`). Ad channels in texts about his services: Google, ChatGPT, Meta, LinkedIn, TikTok.
+- Main headings (H1) of the five ad tools, approved by him on 24 December 2026: "X Ads Preview Tool", "X Ads Vorschau-Tool", "Herramienta de vista previa de X Ads", "Outil de prévisualisation X Ads", "Ferramenta de pré-visualização de X Ads", "Инструмент предпросмотра X Ads". H1s stay as they are unless he says so.
+- Employers: WPP, HAVAS (capitals), Omnicom, Facebook (Meta), in this order.
+- XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914.
+- Prices always with USD. A new price goes into the home page cards, the service page and `llms.txt`.
+- Headings, labels and lists in sentence case, only product and course names keep capitals. "eCommerce", "mockup", sizes as "1200 × 1200 px".
+- Home and service pages: every section heading has one yellow highlight. Tool pages: only the main heading.
+- Terms page: section 4 covers the free tools, section 5 the three paid services. When its text changes, change "Last updated" too.
+- Training: 3 hours for 1 topic ($400 USD), 6 hours for up to 3 topics ($800 USD).
+- The number "100+ companies" always goes with the word "trained".
+- The Portuguese texts are Brazilian, with the flag of Brazil.
+- Every FAQ is one block in the structured data (JSON-LD, no microdata), word for word like the page.
+- The year in the footer is set in `_src/build.py`; `main.js` only ever raises it.
+- This repository is public, and this file can be opened on the site. Keep private decisions out of it, and out of commit messages.
+
+## Design system (redesign, December 2026)
+
+- All colours, shapes and spacing are variables at the top of `style.css`. Use them, never new values.
+- Navy only in the header, the footer and the package summary. Other sections alternate white and cream (`.section`, `.section--warm`).
+- Never white text on `#08bfad` (2.3:1). That teal is for navy backgrounds only.
+- One primary button per section. Text for visitors says "I", not "we".
+- Icons come from `assets/icons.svg` (Lucide). No emoji as icons. One exception, his own words: "Spend Smarter. Grow Faster 🚀" on the home page. To add one, put the Lucide file into `_src/icons` and build.
+- `Contact` and `Newsletter` must stay in the text of their links and buttons, and WhatsApp, YouTube and Beehiiv must stay plain links: Tag Manager counts those clicks.
+
+## Tool pages are generated
+
+Header, footer and the tool pages come from `_src/` (see `_src/README.md`). Edit there and run `python3 _src/build.py`.
+Never edit a generated `index.html`. After a change, check all six languages.
+
+## Forwarding
+
+`/utm-builder` (folder and `.html`) forwards to `/campaign-utm-builder/`. Check on 10 January 2027 in Search Console whether anyone still uses it, then remove it.

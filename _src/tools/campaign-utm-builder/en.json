@@ -1,0 +1,100 @@
+{
+ "_same": ["set.rows.b", "what.rows.a", "what.rows.c", "cmp.rows.b", "cmp.rows.c", "set.rows.d"],
+ "meta": {
+  "title": "Free UTM Builder & Campaign URL Builder for GA4 | XYZ Lab",
+  "description": "See which GA4 channel your link lands in before you share it. Free UTM builder with tag clean-up, ad platform presets and bulk mode. No sign-up.",
+  "name": "Campaign UTM Builder", "alt": "Campaign URL Builder for GA4", "crumb": "UTM Builder",
+  "features": ["Prediction of the GA4 default channel", "Automatic clean-up of upper case and spaces", "Presets for Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads, email, social and QR codes", "Ad platform placeholders stay intact", "Tag up to 500 links at once with CSV download", "QR code for every campaign link", "History saved only in the browser", "No account needed"]
+ },
+ "h1": "Free <span class=\"highlight\">UTM Builder</span> for GA4 Campaign URLs",
+ "tagline": "Clean tags, and the GA4 channel before you publish.",
+ "intro": "XYZ Lab's UTM builder is a free campaign URL builder that adds UTM tags to any link, cleans them up and predicts the GA4 channel they will land in. It works in your browser without an account, for one link or for hundreds.",
+ "f": {
+  "preset": "Start with a channel", "p_email": "Email", "p_social": "Organic social", "p_qr": "QR code or print",
+  "url": "Website link", "url_h": "The page your visitors should reach.",
+  "src": "Campaign source", "src_h": "Where the visitor comes from: the site, app or place.", "med": "Campaign medium", "med_h": "The kind of traffic, such as cpc or email.",
+  "cmp": "Campaign name", "cmp_ph": "summer-sale", "cmp_h": "The same name everywhere, so you can compare channels.",
+  "con": "Ad or link version", "con_ph": "blue-banner", "con_h": "Tells two links in one campaign apart.", "trm": "Keyword", "trm_ph": "running shoes", "trm_h": "For paid search. Spaces are kept.",
+  "adv": "Advanced: campaign ID and platform", "cid": "Campaign ID", "cid_h": "Needed if you import cost data into GA4. Use the same ID there.", "plt": "Buying platform", "plt_h": "The tool the campaign is bought in, such as Search Ads 360.",
+  "tidy": "Clean up my tags", "tidy_h": "Lower case, no extra spaces, hyphens between words. Placeholders are never changed.",
+  "result": "Your campaign link", "copy": "Copy link", "qr": "Create QR code", "ga4": "GA4 will likely report this as", "ga4_note": "A prediction based on Google's published rules. Custom channel groups in your account can differ.",
+  "bulk": "Tag many links at once", "many": "One link per line", "many_h": "All links get the tags from the form above. Up to 500 links.", "many_r": "Tagged links", "many_c": "Copy all", "csv": "Download CSV",
+  "hist": "Recent links", "hist_clear": "Clear list", "hist_h": "Your last 10 links are saved on this device only."
+ },
+ "what": {"h": "What are UTM parameters?", "p1": "UTM parameters are short tags at the end of a link. They tell Google Analytics 4 where a visitor came from. Without them, visits from emails, apps and many ads show up as Direct or Referral, and you cannot see which campaign worked.",
+  "p2": "Three tags are needed for every campaign link: source, medium and campaign. The others are optional.", "c1": "Tag", "c2": "What it says", "c3": "Example",
+  "rows": [{"a": "utm_source", "b": "The site, app or place the visitor comes from. Needed.", "c": "facebook, newsletter"}, {"a": "utm_medium", "b": "The kind of traffic. GA4 uses it to pick the channel. Needed.", "c": "cpc, paid-social, email"}, {"a": "utm_campaign", "b": "The name of your campaign. Needed.", "c": "summer-sale"}, {"a": "utm_id", "b": "The ID of your campaign, for cost data imports.", "c": "smr-2041"}, {"a": "utm_term", "b": "The paid keyword.", "c": "running shoes"}, {"a": "utm_content", "b": "The ad or link version.", "c": "blue-banner"}, {"a": "utm_source_platform", "b": "The platform the campaign is bought in.", "c": "search-ads-360"}]},
+ "ch": {"h": "Which GA4 channel will my link land in?", "p1": "GA4 sorts every visit into a channel by its source, medium and campaign name. It checks the rules from top to bottom, and the first match wins. The builder above uses the same rules.",
+  "p2": "A “paid medium” is <code>ppc</code>, <code>retargeting</code>, anything that starts with <code>paid</code> or anything that contains <code>cp</code>, such as <code>cpc</code>, <code>cpm</code> and <code>cpv</code>.",
+  "c1": "Channel", "c2": "GA4 rule", "c3": "Example: source / medium", "un": "No rule matches. This is normal for QR codes and print, because GA4 has no channel for them.",
+  "src": "Last checked on 23 December 2026 against Google's <a href=\"https://support.google.com/analytics/answer/9756891\" target=\"_blank\" rel=\"noopener\">default channel group page</a> and its list of known sites."},
+ "channels": {
+  "direct": {"rule": "Source is <code>(direct)</code> and the medium is <code>(none)</code> or <code>(not set)</code>. GA4 sets this itself."},
+  "cross": {"rule": "The campaign name contains <code>cross-network</code>, such as Performance Max."},
+  "pshop": {"rule": "A known shopping site as source, or <code>shop</code> or <code>shopping</code> in the campaign name, with a paid medium."},
+  "psearch": {"rule": "A known search engine as source, with a paid medium."},
+  "psocial": {"rule": "A known social site as source, with a paid medium. <code>facebook</code> counts, <code>meta</code> does not."},
+  "pvideo": {"rule": "A known video site as source, with a paid medium."},
+  "display": {"rule": "Medium is <code>display</code>, <code>banner</code>, <code>expandable</code>, <code>interstitial</code> or <code>cpm</code>."},
+  "pother": {"rule": "A paid medium, but no known search, social, video or shopping site. ChatGPT Ads land here."},
+  "oshop": {"rule": "A known shopping site as source, or <code>shop</code> or <code>shopping</code> in the campaign name."},
+  "osocial": {"rule": "A known social site as source, or the medium <code>social</code>, <code>social-network</code>, <code>social-media</code> or <code>sm</code>."},
+  "ovideo": {"rule": "A known video site as source, or a medium that contains <code>video</code>."},
+  "osearch": {"rule": "A known search engine as source, or the medium <code>organic</code>."},
+  "ai": {"rule": "Medium is <code>ai-assistant</code>. GA4 sets it for visits from assistants it knows, such as ChatGPT."},
+  "referral": {"rule": "Medium is <code>referral</code>, <code>app</code> or <code>link</code>."},
+  "email": {"rule": "Source or medium is <code>email</code>, <code>e-mail</code>, <code>e_mail</code> or <code>e mail</code>."},
+  "affiliates": {"rule": "Medium is <code>affiliate</code>."},
+  "audio": {"rule": "Medium is <code>audio</code>."},
+  "sms": {"rule": "Source or medium is <code>sms</code>."},
+  "push": {"rule": "Medium ends in <code>push</code>, or contains <code>mobile</code> or <code>notification</code>, or the source is <code>firebase</code>."}
+ },
+ "set": {"h": "UTM setups for common channels", "p": "One convention for the whole team keeps your reports clean. This is the one I use, and the presets above fill it in.", "c1": "Where the link goes", "c2": "Source / medium", "c3": "Placeholders you can add",
+  "rows": [
+   {"a": "Google Ads", "b": "google / cpc", "c": "<code>{keyword}</code> as term, <code>{creative}</code> as content, <code>{campaignid}</code> as ID. Auto-tagging is normally the better choice.", "d": "Paid Search"},
+   {"a": "Meta Ads", "b": "facebook / paid-social", "c": "<code>{{campaign.name}}</code>, <code>{{adset.name}}</code>, <code>{{ad.name}}</code>", "d": "Paid Social"},
+   {"a": "LinkedIn Ads", "b": "linkedin / paid-social", "c": "<code>{{CAMPAIGN_NAME}}</code>, <code>{{CREATIVE_ID}}</code>", "d": "Paid Social"},
+   {"a": "TikTok Ads", "b": "tiktok / paid-social", "c": "<code>__CAMPAIGN_NAME__</code>, <code>__AID_NAME__</code>, <code>__CID_NAME__</code>", "d": "Paid Social"},
+   {"a": "Newsletter", "b": "newsletter / email", "c": "None. Name the campaign after the issue or the topic.", "d": "Email"},
+   {"a": "Social media posts", "b": "instagram / social", "c": "None. Use the name of the network as source.", "d": "Organic Social"},
+   {"a": "QR code or print", "b": "flyer / qr", "c": "None. Give every place its own source.", "d": "Unassigned"}]},
+ "best": {"h": "Four habits for clean campaign data", "rows": [
+  {"a": "Write everything in lower case", "b": "GA4 lists Google and google as two sources."},
+  {"a": "Use hyphens, not spaces", "b": "Spaces turn into %20 and make links hard to read."},
+  {"a": "Agree on one list of mediums", "b": "Two spellings for the same thing split your report in two."},
+  {"a": "Keep tags off links inside your site", "b": "They mix campaign data into visits that came from somewhere else."}]},
+ "cmp": {"h": "XYZ Lab or Google's Campaign URL Builder?", "p": "Both are free and build correct links. The difference is what happens around the link.", "c1": "Feature",
+  "rows": [{"a": "Result while you type", "b": "Yes", "c": "Yes"}, {"a": "Campaign ID", "b": "Yes", "c": "Yes"}, {"a": "Shows the expected GA4 channel", "b": "Yes", "c": "No"}, {"a": "Cleans upper case and spaces", "b": "Yes", "c": "No"}, {"a": "Presets for ad platforms", "b": "Yes", "c": "No"}, {"a": "Many links at once", "b": "Yes, up to 500", "c": "No"}, {"a": "QR code for the link", "b": "Yes", "c": "No"}, {"a": "Link shortener", "b": "No", "c": "Yes"}, {"a": "Links to Google Play", "b": "No", "c": "Yes"}],
+  "note": "Compared on 22 December 2026."},
+ "faq": [
+  {"q": "What is a UTM parameter?", "a": "A UTM parameter is a tag in a link that tells Google Analytics 4 where a visitor came from. The main ones are <strong>utm_source</strong>, <strong>utm_medium</strong> and <strong>utm_campaign</strong>. <strong>utm_term</strong>, <strong>utm_content</strong> and <strong>utm_id</strong> are optional."},
+  {"q": "What is the difference between source and medium?", "a": "The source is the place, the medium is the kind of traffic. For a Facebook ad the source is <code>facebook</code> and the medium is <code>paid-social</code>. GA4 needs both to pick the right channel."},
+  {"q": "Should I use facebook or meta as the source?", "a": "Use <code>facebook</code> or <code>instagram</code>. GA4 compares the source with a list of known sites, and <code>meta</code> is not on it. With <code>meta</code> and a paid medium, your visits land in Paid Other instead of Paid Social."},
+  {"q": "Why does GA4 show my campaign as Unassigned?", "a": "No channel rule matches your tags. The usual reason is a medium that GA4 does not know, such as <code>newsletter</code> instead of <code>email</code>. For QR codes and print it is normal, because GA4 has no channel for them."},
+  {"q": "Do I need UTM tags for Google Ads?", "a": "Usually not. Auto-tagging in Google Ads sends more detail to GA4. If a link also has UTM tags, GA4 takes the traffic source from the tags. Add them only if another tool needs them, and then fill in all of them."},
+  {"q": "Should UTM values be lower case?", "a": "Yes. GA4 keeps <code>Google</code> and <code>google</code> as two different sources. The builder changes your tags to lower case unless you switch that off."},
+  {"q": "Can I use UTM tags on links inside my own website?", "a": "Better not. GA4 does not start a new session for them, but it records the new campaign with the events that follow. Your visit then has two origins, and reports become hard to trust."},
+  {"q": "Do UTM parameters affect SEO?", "a": "Not directly. Add a canonical tag that points to the clean address, so search engines know which version to show."},
+  {"q": "Where do I find UTM campaigns in GA4?", "a": "Open Reports, then Acquisition and Traffic acquisition. Choose Session source / medium or Session campaign as the dimension."},
+  {"q": "Is this UTM builder free and private?", "a": "Yes. There is no account and no limit. Links are built in your browser, and your last 10 are saved on this device only. I never send your links or campaign names to analytics."}
+ ],
+ "js": {
+  "out_empty": "Enter a website link to start.", "need": "Still needed: {list}.", "n_u": "website link", "n_src": "source", "n_med": "medium", "n_cmp": "campaign name", "changed": "Changed",
+  "e_u": "Enter a website link.", "e_url": "This does not look like a web address. Example: https://example.com", "e_scheme": "Only links that start with http:// or https:// can be tagged.", "e_src": "Add a source, such as facebook.", "e_med": "Add a medium, such as cpc or email.", "e_cmp": "Add a campaign name.",
+  "c_https": "Added https:// to your link.", "c_replaced": "Your link already had {key}={old}. It was replaced.", "c_clean": "{from} became {to}", "w_case": "GA4 counts upper and lower case as different values. Clean-up is off, so check your spelling.", "w_auto": "For Google Ads, auto-tagging is normally the better choice. UTM tags take its place in GA4.",
+  "ga4_empty": "Add a source and a medium to see the channel.", "ga4_macro": "The ad platform fills in this value on each click, so the channel depends on it.", "ga4_said": "GA4 channel: {channel}.", "fix_source": "Use {value} instead: {channel}", "fix_medium": "Use {value} instead: {channel}",
+  "why": {
+   "paid_search": "{source} is a search engine on Google's list, and {medium} is a paid medium.", "paid_social": "{source} is a social site on Google's list, and {medium} is a paid medium.", "paid_video": "{source} is a video site on Google's list, and {medium} is a paid medium.", "paid_shopping": "{source} is a shopping site on Google's list, and {medium} is a paid medium.",
+   "paid_campaign": "The campaign name contains “shop”, and {medium} is a paid medium.", "paid": "{medium} is a paid medium, but {source} is not on Google's list of search, social, video or shopping sites.",
+   "list_search": "{source} is a search engine on Google's list, and {medium} is not a paid medium.", "list_social": "{source} is a social site on Google's list, and {medium} is not a paid medium.", "list_video": "{source} is a video site on Google's list, and {medium} is not a paid medium.", "list_shopping": "{source} is a shopping site on Google's list, and {medium} is not a paid medium.",
+   "cross": "The campaign name contains cross-network.", "campaign": "The campaign name contains “shop”.", "medium": "GA4 has its own rule for the medium {medium}.", "source": "GA4 has its own rule for the source {source}.", "both": "GA4 uses this for visits without any tags. Choose something else for a campaign.",
+   "offline": "GA4 has no channel for QR codes and print, so this is normal. Report by source and medium, or build a custom channel group.", "none": "No GA4 rule matches the medium {medium}, so these visits get no channel."
+  },
+  "preset": {
+   "google": "Auto-tagging is normally the first choice in Google Ads, because it sends more detail to GA4. Use these tags if another tool needs them.", "meta": "Paste only the part after the question mark into the URL parameters field of your ad. Meta fills in the placeholders on each click.", "linkedin": "LinkedIn fills in placeholders in capital letters on each click. You can also set them once in Campaign Manager under URL tracking parameters.",
+   "tiktok": "TikTok fills in the placeholders on each click. Check that TikTok does not add its own UTM tags as well.", "email": "Keep the source the same for every issue and name the campaign after the topic.", "social": "Change the source to the network you post on. The medium social always lands in Organic Social.", "qr": "Use the place as the source, such as flyer or shop-window. When the link is ready, turn it into a QR code."
+  },
+  "insert": "Insert {value}", "copy": "Copy", "edit": "Edit", "copied_link": "Link copied.", "hist_loaded": "Link loaded into the form.", "hist_cleared": "List cleared.",
+  "bulk_tags": "Fill in source, medium and campaign name above to tag these links.", "bulk_sum": "Links ready: {ok}. Problems: {bad}.", "bulk_line": "Line {n}: “{text}” is not a web address.", "bulk_max": "Only the first {max} lines are used.", "bulk_copied": "Links copied: {n}."
+ }
+}

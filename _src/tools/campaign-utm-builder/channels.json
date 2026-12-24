@@ -1,0 +1,391 @@
+{
+ "checked": "2026-12-23",
+ "list": "2026-12-23",
+ "sources": {
+  "search": [
+   "google",
+   "bing",
+   "yahoo",
+   "duckduckgo",
+   "baidu",
+   "yandex",
+   "naver",
+   "ask",
+   "aol",
+   "msn",
+   "seznam",
+   "qwant",
+   "rambler",
+   "daum"
+  ],
+  "social": [
+   "facebook",
+   "facebook.com",
+   "m.facebook.com",
+   "l.facebook.com",
+   "lm.facebook.com",
+   "fb",
+   "ig",
+   "instagram",
+   "instagram.com",
+   "l.instagram.com",
+   "linkedin",
+   "linkedin.com",
+   "lnkd.in",
+   "tiktok",
+   "tiktok.com",
+   "twitter",
+   "twitter.com",
+   "t.co",
+   "pinterest",
+   "pinterest.com",
+   "reddit",
+   "reddit.com",
+   "snapchat",
+   "snapchat.com",
+   "whatsapp",
+   "whatsapp.com",
+   "quora",
+   "quora.com",
+   "messenger",
+   "messenger.com",
+   "wechat",
+   "weibo",
+   "line",
+   "xing",
+   "xing.com",
+   "vk.com",
+   "blogger",
+   "medium.com",
+   "social",
+   "tumblr",
+   "tumblr.com",
+   "stackoverflow.com"
+  ],
+  "video": [
+   "youtube",
+   "youtube.com",
+   "m.youtube.com",
+   "vimeo",
+   "vimeo.com",
+   "twitch",
+   "twitch.tv",
+   "dailymotion",
+   "dailymotion.com",
+   "wistia",
+   "netflix",
+   "hulu",
+   "ted"
+  ],
+  "shopping": [
+   "amazon",
+   "amazon.com",
+   "amazon.co.uk",
+   "ebay",
+   "ebay.com",
+   "etsy",
+   "etsy.com",
+   "walmart",
+   "walmart.com",
+   "shopify",
+   "alibaba",
+   "mercadolibre"
+  ]
+ },
+ "paid": "^(.*cp.*|ppc|retargeting|paid.*)$",
+ "shopping": "^(.*(([^a-df-z]|^)shop|shopping).*)$",
+ "rules": [
+  {
+   "id": "direct",
+   "name": "Direct",
+   "s": "(direct)",
+   "m": "(none)",
+   "test": {
+    "source": [
+     "(direct)"
+    ],
+    "and_medium": [
+     "(none)",
+     "(not set)"
+    ]
+   }
+  },
+  {
+   "id": "cross",
+   "name": "Cross-network",
+   "s": "google",
+   "m": "cpc",
+   "test": {
+    "campaign_has": "cross-network"
+   }
+  },
+  {
+   "id": "pshop",
+   "name": "Paid Shopping",
+   "s": "google",
+   "m": "cpc",
+   "test": {
+    "list": "shopping",
+    "campaign_shop": true,
+    "paid": true
+   }
+  },
+  {
+   "id": "psearch",
+   "name": "Paid Search",
+   "s": "google",
+   "m": "cpc",
+   "test": {
+    "list": "search",
+    "paid": true
+   }
+  },
+  {
+   "id": "psocial",
+   "name": "Paid Social",
+   "s": "facebook",
+   "m": "paid-social",
+   "test": {
+    "list": "social",
+    "paid": true
+   }
+  },
+  {
+   "id": "pvideo",
+   "name": "Paid Video",
+   "s": "youtube",
+   "m": "cpv",
+   "test": {
+    "list": "video",
+    "paid": true
+   }
+  },
+  {
+   "id": "display",
+   "name": "Display",
+   "s": "google",
+   "m": "display",
+   "test": {
+    "medium": [
+     "display",
+     "banner",
+     "expandable",
+     "interstitial",
+     "cpm"
+    ]
+   }
+  },
+  {
+   "id": "pother",
+   "name": "Paid Other",
+   "s": "chatgpt",
+   "m": "cpc",
+   "test": {
+    "paid": true
+   }
+  },
+  {
+   "id": "oshop",
+   "name": "Organic Shopping",
+   "s": "amazon",
+   "m": "listing",
+   "test": {
+    "list": "shopping",
+    "campaign_shop": true
+   }
+  },
+  {
+   "id": "osocial",
+   "name": "Organic Social",
+   "s": "instagram",
+   "m": "social",
+   "test": {
+    "list": "social",
+    "or_medium": [
+     "social",
+     "social-network",
+     "social-media",
+     "sm",
+     "social network",
+     "social media"
+    ]
+   }
+  },
+  {
+   "id": "ovideo",
+   "name": "Organic Video",
+   "s": "youtube",
+   "m": "video",
+   "test": {
+    "list": "video",
+    "medium_re": "^(.*video.*)$"
+   }
+  },
+  {
+   "id": "osearch",
+   "name": "Organic Search",
+   "s": "google",
+   "m": "organic",
+   "test": {
+    "list": "search",
+    "or_medium": [
+     "organic"
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "AI Assistant",
+   "s": "chatgpt.com",
+   "m": "ai-assistant",
+   "test": {
+    "medium": [
+     "ai-assistant"
+    ]
+   }
+  },
+  {
+   "id": "referral",
+   "name": "Referral",
+   "s": "partner-site",
+   "m": "referral",
+   "test": {
+    "medium": [
+     "referral",
+     "app",
+     "link"
+    ]
+   }
+  },
+  {
+   "id": "email",
+   "name": "Email",
+   "s": "newsletter",
+   "m": "email",
+   "test": {
+    "either": [
+     "email",
+     "e-mail",
+     "e_mail",
+     "e mail"
+    ]
+   }
+  },
+  {
+   "id": "affiliates",
+   "name": "Affiliates",
+   "s": "partner-name",
+   "m": "affiliate",
+   "test": {
+    "medium": [
+     "affiliate"
+    ]
+   }
+  },
+  {
+   "id": "audio",
+   "name": "Audio",
+   "s": "spotify",
+   "m": "audio",
+   "test": {
+    "medium": [
+     "audio"
+    ]
+   }
+  },
+  {
+   "id": "sms",
+   "name": "SMS",
+   "s": "sms-provider",
+   "m": "sms",
+   "test": {
+    "either": [
+     "sms"
+    ]
+   }
+  },
+  {
+   "id": "push",
+   "name": "Mobile Push Notifications",
+   "s": "firebase",
+   "m": "push",
+   "test": {
+    "medium_re": "(push$|mobile|notification)",
+    "or_source": [
+     "firebase"
+    ]
+   }
+  }
+ ],
+ "source_fix": {
+  "meta": "facebook",
+  "meta-ads": "facebook",
+  "meta_ads": "facebook",
+  "metaads": "facebook",
+  "facebook-ads": "facebook",
+  "facebook_ads": "facebook",
+  "facebookads": "facebook",
+  "fb-ads": "facebook",
+  "instagram-ads": "instagram",
+  "insta": "instagram",
+  "x": "twitter",
+  "x.com": "twitter",
+  "twitter-ads": "twitter",
+  "linkedin-ads": "linkedin",
+  "linkedin_ads": "linkedin",
+  "tiktok-ads": "tiktok",
+  "tiktok_ads": "tiktok",
+  "reddit-ads": "reddit",
+  "pinterest-ads": "pinterest",
+  "google-ads": "google",
+  "google_ads": "google",
+  "googleads": "google",
+  "adwords": "google",
+  "microsoft": "bing",
+  "microsoft-ads": "bing",
+  "bing-ads": "bing",
+  "yt": "youtube",
+  "youtube-ads": "youtube"
+ },
+ "medium_fix": {
+  "organic-social": "social",
+  "organic_social": "social",
+  "organicsocial": "social",
+  "newsletter": "email",
+  "mail": "email",
+  "edm": "email",
+  "mailing": "email",
+  "ad": "cpc",
+  "ads": "cpc",
+  "adwords": "cpc",
+  "sem": "cpc",
+  "search": "cpc",
+  "influencer": "affiliate",
+  "affiliates": "affiliate",
+  "partner": "referral",
+  "website": "referral",
+  "web": "referral",
+  "podcast": "audio",
+  "radio": "audio",
+  "story": "social",
+  "stories": "social",
+  "post": "social",
+  "bio": "social",
+  "whatsapp": "social",
+  "dm": "social"
+ },
+ "offline": [
+  "qr",
+  "qr-code",
+  "qrcode",
+  "qr_code",
+  "print",
+  "flyer",
+  "offline",
+  "poster",
+  "brochure",
+  "direct-mail",
+  "billboard",
+  "event"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "_same": ["f.cm", "f.m", "f.t_sms", "f.t_text", "track.rows.b", "uses.rows.b"],
+ "meta": {
+  "title": "Free QR Code Generator: No Sign-Up, PNG & SVG | XYZ Lab",
+  "description": "Free QR code generator with no sign-up, no watermark and no expiry. Download PNG or SVG, add GA4 campaign tracking, your colours and a logo.",
+  "name": "QR Code Generator", "alt": "QR code generator with UTM tracking", "crumb": "QR Code Generator",
+  "features": ["PNG download at 512, 1024 and 2048 pixels", "SVG download for print", "Campaign tracking for Google Analytics 4", "Content types: link, text, Wi-Fi, contact card, email, phone, SMS", "Custom colours, logo and a frame with text", "Automatic scan check", "Print size helper", "No account, no watermark, no expiry"]
+ },
+ "h1": "Free <span class=\"highlight\">QR Code Generator</span>",
+ "tagline": "No sign-up. No watermark. No expiry.",
+ "intro": "XYZ Lab's QR code generator turns a link, text, Wi-Fi login or contact card into a QR code that you download as PNG or SVG, free and without an account. The codes are static: they never expire, and they cannot be edited after printing.",
+ "f": {
+  "type": "What should the code open?", "t_url": "Link", "t_text": "Text", "t_wifi": "Wi-Fi", "t_card": "Contact", "t_email": "Email", "t_phone": "Phone", "t_sms": "SMS",
+  "url": "Web address", "utm": "Track scans in GA4", "utm_hint": "Adds campaign tags, so Google Analytics shows which code brought each visit.",
+  "src": "Source", "src_ph": "flyer, packaging, shop-window", "med": "Medium", "cmp": "Campaign", "cmp_ph": "summer-sale", "result": "The code opens this link",
+  "utm_note": "GA4 may list the medium qr as Unassigned. Report by source and medium, or build a custom channel group.", "utm_more": "Need more tags? Open the UTM Builder.",
+  "text": "Your text", "ssid": "Network name (SSID)", "sec": "Security", "open": "No password", "pass": "Password", "show": "Show password", "hid": "This is a hidden network",
+  "first": "First name", "last": "Last name", "org": "Company", "job": "Job title", "tel": "Phone number", "mail": "Email address", "web": "Website",
+  "to": "Send the email to", "subj": "Subject", "body": "Message",
+  "private": "Your content stays in your browser. I do not store it or send it to analytics.",
+  "size": "PNG size", "png": "Download PNG", "svg": "Download SVG", "copy": "Copy image", "test": "Scan it with your own phone before you print or publish it.",
+  "design": "Colours, logo and frame", "fg": "Code colour", "bg": "Background", "logo": "Logo", "logo_add": "Add your logo", "max": "up to 5 MB", "frame": "Frame with text", "ftext": "Text under the code", "design_reset": "Reset design",
+  "print": "How large should I print it?", "dist": "Scanning distance", "cm": "cm", "m": "m", "unit": "Unit", "dist_note": "A guideline, not a guarantee: one tenth of the scanning distance, and never below 2.5 cm."
+ },
+ "how": {"h": "How to create a QR code in three steps", "steps": [
+  "<strong>Choose the content.</strong> Paste a link, or pick text, Wi-Fi, contact, email, phone or SMS. The code appears as you type.",
+  "<strong>Change the design if you like.</strong> Set the colours, add a logo or a frame. The scan check tells you whether the code can still be read.",
+  "<strong>Download and test it.</strong> Take the SVG for print and the PNG for screens, then scan it with your own phone."]},
+ "track": {"h": "How to track QR code scans in GA4", "p1": "A QR code opens a link, so you can track it like any other campaign link. Turn on <strong>Track scans in GA4</strong> and say where the code will be. Here is an example for a card on a restaurant table:",
+  "c1": "Field", "c2": "Example", "c3": "What it tells you",
+  "rows": [{"a": "Source", "b": "table-card", "c": "Where the code is placed"}, {"a": "Medium", "b": "qr", "c": "That the visit came from a QR code"}, {"a": "Campaign", "b": "summer-menu", "c": "Which campaign it belongs to"}],
+  "result": "The code then opens this link:", "url": "https://example.com/menu?utm_source=table-card&amp;utm_medium=qr&amp;utm_campaign=summer-menu",
+  "p2": "In GA4, open <strong>Reports</strong>, then <strong>Acquisition</strong> and <strong>Traffic acquisition</strong>, and choose <strong>Session source / medium</strong>. The visits appear as <code>table-card / qr</code>.",
+  "p3": "Keep two things in mind. Google has no channel for <code>qr</code>, so the channel report may show these visits as <strong>Unassigned</strong>. And GA4 counts visits, not scans: people who scan the code but leave before the page loads are not counted.",
+  "p4": "You need a term, content or campaign ID as well?", "link": "Build the link in the UTM Builder"},
+ "uses": {"h": "Three marketing uses, with tags you can copy", "p": "Give every place its own source. Then you can compare them in one report.",
+  "c1": "Where", "c2": "Source / medium / campaign", "c3": "What to link to",
+  "rows": [{"a": "Packaging", "b": "packaging / qr / reorder", "c": "A short guide or a page to order again. Think about where buyers will be when they scan."}, {"a": "Event stand", "b": "trade-show / qr / product-demo", "c": "One page with one action, such as booking a demo. It must load fast on mobile data."}, {"a": "Print ad", "b": "city-magazine / qr / spring-offer", "c": "The exact offer from the ad, not your home page."}]},
+ "static": {"h": "Static or dynamic QR code: which one do you need?", "p1": "The codes on this page are <strong>static</strong>. Your content is part of the pattern itself, so the code works on its own and never expires. The price for that is simple: you cannot change it after printing.",
+  "p2": "A <strong>dynamic</strong> code contains a short link that forwards to your page. You can change the target later and count every scan, but the code stops working when the service or your plan ends.",
+  "a_h": "Take a static code", "a": "The link will stay the same, or the code must work for years without a subscription.", "b_h": "Pay for a dynamic code", "b": "The target may change after printing, or you need scan counts by place and device.", "c_h": "The way in between", "c": "Print a short link on your own domain. If the target changes, you redirect it yourself."},
+ "versus": {
+  "h": "XYZ Lab or QRFY: which QR code generator fits?",
+  "p": "QRFY sells dynamic codes by subscription and also offers free static codes. This page makes static codes, free and without an account. The facts about QRFY come from its own website on 23 December 2026.",
+  "c1": "What to compare",
+  "rows": [
+   {
+    "a": "Account",
+    "b": "Not needed",
+    "c": "Needed to download, with Google or email"
+   },
+   {
+    "a": "Price",
+    "b": "Free",
+    "c": "Static codes are free. Dynamic codes are free for 7 days, then from $19 a month, billed as $228 a year, plus VAT"
+   },
+   {
+    "a": "Change the link after printing",
+    "b": "No",
+    "c": "Yes, with a dynamic code"
+   },
+   {
+    "a": "Numbers",
+    "b": "Visits, in your own Google Analytics",
+    "c": "Scans, places and devices, with a dynamic code"
+   },
+   {
+    "a": "How long the code works",
+    "b": "As long as your page is online",
+    "c": "Static codes: without limit. Dynamic codes: while the trial or the plan runs"
+   },
+   {
+    "a": "File types",
+    "b": "PNG and SVG",
+    "c": "JPG, PNG, SVG and EPS"
+   },
+   {
+    "a": "Many codes at once",
+    "b": "No, one at a time",
+    "c": "Yes, on paid plans"
+   }
+  ],
+  "end": "Choose QRFY if the link may change after printing, or if you need scan counts or many codes at once. Stay here if the link is final and you want the file right away."
+ },
+ "print": {"h": "Print guide for QR codes", "rows": [
+  {"a": "Size", "b": "At least 2.5 cm wide. For longer distances, divide the scanning distance by 10: a poster read from 1.5 m needs a code of 15 cm."},
+  {"a": "Contrast", "b": "A dark code on a light background. Many scanners cannot read a light code on a dark background."},
+  {"a": "Border", "b": "Leave the light border around the code free. It is four squares wide and already part of every download."},
+  {"a": "File type", "b": "SVG for print, because it stays sharp at any size. A PNG with 2048 pixels works for screens, documents and small prints."},
+  {"a": "Surface", "b": "Keep the code flat and away from folds, tight curves and shiny film."},
+  {"a": "Test", "b": "Print one copy first and scan it with an iPhone and an Android phone, from the real distance."}]},
+ "faq": [
+  {"q": "Is this QR code generator really free?", "a": "Yes. There is no sign-up, no watermark and no limit on the number of codes."},
+  {"q": "Do these QR codes expire?", "a": "No. The content is stored in the pattern itself, so the code works for as long as the page behind it stays online."},
+  {"q": "Can I change a QR code after printing it?", "a": "No. These are static codes. If the target may change, print a link on your own domain that you can redirect, or use a paid service for dynamic codes."},
+  {"q": "Which file should I use for print?", "a": "SVG. It stays sharp at any size. Enlarging a small PNG adds no detail, so use the 2048 pixel PNG only if your printer cannot take an SVG."},
+  {"q": "Can I see how many people scanned my QR code?", "a": "You can see visits, not scans. Turn on campaign tracking and Google Analytics 4 reports every visit the code brings. People who scan it but leave before the page loads are not counted."},
+  {"q": "What can I put into a QR code?", "a": "A link, plain text, a Wi-Fi login, a contact card, an email, a phone number or an SMS. Shorter content makes a simpler code that is easier to scan."},
+  {"q": "How do I make a QR code easy to scan?", "a": "Keep the content short, use a dark code on a light background, leave the border free and print it at least 2.5 cm wide. Then test it with two different phones."},
+  {"q": "Is my content uploaded anywhere?", "a": "No. The code is made in your browser, and what you type is not sent to me or to analytics. Only links can be shared from this page, never Wi-Fi logins, contacts or text."}
+ ],
+ "js": {
+  "empty": "Your QR code appears here as you type.", "note": "Note", "scanme": "Scan me", "alt": "QR code: {what}", "w_text": "your text", "w_wifi": "Wi-Fi network {name}", "w_card": "contact card for {name}", "w_mail": "email to {name}", "w_tel": "call {name}", "w_sms": "SMS to {name}",
+  "e_url": "This does not look like a web address. Example: https://example.com", "e_scheme": "Only addresses that start with http:// or https:// work here.", "e_src": "Add a source, so GA4 can tell this code from others.", "e_ssid": "Add the network name.", "e_pass": "Add the password, or choose “No password”.", "e_name": "Add a name or a company.", "e_mail": "Add a complete email address.", "e_tel": "Add a phone number.",
+  "e_long": "Too long for a QR code: {n} of at most {max} characters. Shorten the content.", "e_long_logo": "Too long for a QR code with a logo: {n} of at most {max} characters. Shorten the content or remove the logo.", "too_long": "There is no code, because the content is too long.",
+  "e_logo": "Please choose a PNG, JPG or WebP image.", "e_logo_size": "The logo is larger than 5 MB.",
+  "n_https": "Added https:// to your address.", "n_replaced": "Your link already had campaign tags. They were replaced.", "n_tagged": "Your link already has campaign tags. They stay as they are.", "n_plus": "Add the country code, such as +49, so the number works abroad.",
+  "w_inverted": "The code is lighter than the background. Many scanners cannot read that.", "w_contrast": "The contrast is only {n} to 1. Use a darker code or a lighter background.", "w_dense": "This is a dense code with {n} × {n} squares. Shorten the content or print it larger.",
+  "scan_wait": "Checking the code…", "scan_ok": "Scan check passed. The code reads back exactly.", "scan_bad": "The scan check could not read this code. Use stronger colours, a smaller logo or shorter content.", "said_ready": "Your QR code is ready. Scan check passed.",
+  "img_copied": "Image copied.", "img_failed": "Your browser did not allow copying. Please download the PNG.", "no_logo": "Your logo is not part of the link.", "design_done": "Design reset.", "dist_out": "Print the code at least {size} wide."
+ }
+}
