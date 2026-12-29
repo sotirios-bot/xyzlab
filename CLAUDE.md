@@ -26,7 +26,7 @@
 - The Portuguese texts are Brazilian, with the flag of Brazil.
 - Every FAQ is one block in the structured data (JSON-LD, no microdata), word for word like the page.
 - The year in the footer is set in `_src/build.py`; `main.js` only ever raises it.
-- This repository is public, and this file can be opened on the site. Keep private decisions out of it, and out of commit messages.
+- This repository is public. Keep private decisions out of this file, and out of commit messages.
 
 ## Design system (redesign, December 2026)
 
@@ -41,6 +41,13 @@
 
 Header, footer and the tool pages come from `_src/` (see `_src/README.md`). Edit there and run `python3 _src/build.py`.
 Never edit a generated `index.html`. After a change, check all six languages.
+
+## Hosting: Vercel (since 29 December 2026)
+
+- A push to `claude/build-marketing-homepage-BWVwx` publishes the site, usually within a minute. GitHub Pages and the branch `gh-pages` are no longer used.
+- `vercel.json`: every address ends with a slash, and how long browsers keep files. A changed picture gets a new file name, otherwise visitors see the old one for up to an hour.
+- `.vercelignore`: files that stay off the site. Add every new internal file or folder there.
+- `www.xyzlab.com` forwards to `xyzlab.com`, set in Vercel under Domains. Keep forwards between domains there, not in `vercel.json`: two opposite ones send visitors in circles.
 
 ## Forwarding
 

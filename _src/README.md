@@ -35,7 +35,7 @@ language's text by `id`, so a table on the page and the tool use the same data.
 
 ## page.tpl
 
-(Not `.html`, because GitHub Pages would serve the raw template to visitors.)
+(The folder `_src` stays off the site, see `.vercelignore`.)
 
 `{{key}}` inserts HTML, `{{key|attr}}` escapes for an attribute, `{{#list}}..{{/list}}` repeats (`{{.}}` or the item's keys), `{{^key}}..{{/key}}` shows if empty.
 Ready-made: `{{shared_crumb}}` `{{shared_author}}` `{{shared_services}}` `{{shared_more}}` `{{shared_faq}}` `{{links.google}}` (also chatgpt, meta, tiktok, linkedin, utm, qr).
