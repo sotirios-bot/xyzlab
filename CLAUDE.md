@@ -47,7 +47,7 @@ Never edit a generated `index.html`. After a change, check all six languages.
 - A push to `claude/build-marketing-homepage-BWVwx` publishes the site, usually within a minute. GitHub Pages and the branch `gh-pages` are no longer used.
 - `vercel.json`: every address ends with a slash, and how long browsers keep files. A changed picture gets a new file name, otherwise visitors see the old one for up to an hour.
 - `.vercelignore`: files that stay off the site. Add every new internal file or folder there.
-- `www.xyzlab.com` forwards to `xyzlab.com`, set in Vercel under Domains. Keep forwards between domains there, not in `vercel.json`: two opposite ones send visitors in circles.
+- `www.xyzlab.com` forwards to `xyzlab.com`, set in Vercel under Domains. Keep forwards between own domains there, not in `vercel.json`: two opposite ones send visitors in circles. Only the technical address `xyzlab.vercel.app` is forwarded in `vercel.json`.
 
 ## Forwarding
 

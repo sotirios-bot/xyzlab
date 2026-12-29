@@ -1,6 +1,14 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "xyzlab.vercel.app" }],
+      "destination": "https://xyzlab.com/$1",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(assets/.*|style\\.css|main\\.js)",
