@@ -309,7 +309,7 @@ def product(lang, slug, s, cfg):
         sys.exit('%s/%s: every report picture needs its text' % (slug, lang))
     return {'product': p, 'page': page, 'shop': {'price': cfg['shop']['price'] or '00', 'link': cfg['shop']['link'] or '#'},
             'mail': 'mailto:?' + urllib.parse.urlencode({'subject': plain(s['meta']['name']), 'body': page}, quote_via=urllib.parse.quote),
-            'app_picture': picture(cfg['app'], s['app_alt'], True), 'example': asset(example) if on_disk(example) else '#',
+            'easy_icon': icon('zap'), 'app_picture': picture(cfg['app'], s['app_alt'], True), 'example': asset(example) if on_disk(example) else '#',
             'pictures': [dict(t, label=t['name'] or p['report_label'], img=picture(x, t['alt'])) for x, t in zip(cfg['reports'], s['reports'])],
             'files': [dict(f, name='%s-%s.zip' % (cfg['file'], f['id'])) for f in p['files']]}
 

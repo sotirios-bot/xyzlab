@@ -45,7 +45,7 @@ Never edit a generated `index.html`. After a change, check all six languages.
 ## Paid tools (since December 2026)
 
 - Google Ads Downloader, Landing Page Teardown, On-Page SEO Grabber and Email Swipe are sold. Never call them free. UTM Builder and QR Code Generator stay free.
-- All four are desktop apps for Windows and Mac (version 0.3). There is no browser extension: a page may only say that none is needed.
+- All four are desktop apps for Windows and Mac (version 0.3), not Chrome extensions. Make the point how easy they are: "Simply run it and start right away", no installation, no browser extension, no account. "Extension" may only appear to say that it is not one or needs none.
 - One payment, no subscription. In his words: "Download once, own forever, free updates".
 - Price and shop link of a tool: `shop` in `_src/tools/<slug>/config.json`, and the price also in its line in `llms.txt`. The build stops without them, and without the pictures. Until all is there, build with `--draft`: a button without a link leads nowhere, a missing picture is a dashed box. Never publish a dashed box.
 - The files that are sold never go into this repository or on the website: both are open to everyone. The shop delivers them.

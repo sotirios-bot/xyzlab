@@ -1,13 +1,14 @@
 {
  "en": {
   "offer": "Download once, own forever, free updates",
+  "easy_a": "Simply run it and start right away.", "easy_b": "No installation, no browser extension, no account.",
   "buy": "Buy the app", "see": "See what you get",
   "version": "Version",
   "phone": "The app needs a Windows PC or a Mac.", "phone_link": "Send the link to your computer:", "mail_link": "Email the link", "copy_link": "Copy the link",
   "example": "Example data", "swipe": "Swipe sideways to see the whole picture.", "report": "Download this example report", "report_label": "Excel report",
-  "how_h": "How it works in three steps",
+  "how_h": "Easy to use, in three steps",
   "gets_h": "What you get in Excel",
-  "setup_h": "Download and first start", "setup_p": "You get the download right after you pay. Choose the file for your computer:",
+  "setup_h": "Ready to use right after the download", "setup_p": "You get the download right after you pay. Choose the file for your computer, extract the zip and open the app. There is nothing to install.",
   "files": [
    {"id": "Windows", "a": "Windows 10 or 11", "b": "Zip file, 44 MB."},
    {"id": "Mac-AppleSilicon", "a": "Mac with Apple silicon", "b": "Zip file, 40 MB. For M1 or newer."},
@@ -18,7 +19,7 @@
   "win": ["Extract the zip.", "Double-click the program.", "If Windows shows <strong>Windows protected your PC</strong>, choose <strong>More info</strong>, then <strong>Run anyway</strong>."],
   "mac_h": "First start on a Mac",
   "mac": ["Open the zip and move the app to <strong>Applications</strong>.", "Open it. macOS blocks it the first time.", "Go to <strong>System Settings &gt; Privacy &amp; Security</strong> and choose <strong>Open Anyway</strong>."],
-  "why": "Why the extra step? The app is new and not yet registered with Microsoft or Apple, so your computer asks you first.",
+  "why": "Why the extra step? The app is new and not yet registered with Microsoft or Apple, so your computer asks you first. This is only for the first start.",
   "uses_h": "What to use it for",
   "limits_h": "Privacy and limits", "limits_a": "Privacy", "limits_b": "Limits",
   "privacy": ["Nothing is sent to XYZ Lab or anyone else. The app has no account, no tracking and no server.", "The Excel report is saved on your own computer."],

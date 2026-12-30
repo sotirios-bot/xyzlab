@@ -4,6 +4,7 @@
     <h1>{{h1}}</h1>
     <p class="tagline">{{tagline}}</p>
     <p>{{intro}}</p>
+    <p class="easy"><span class="icon-tile">{{easy_icon}}</span><span><strong>{{product.easy_a}}</strong> {{product.easy_b}}</span></p>
     <p class="price"><b>${{shop.price}} USD</b> <span>{{product.offer}}</span></p>
     <div class="btn-row"><a class="btn btn-primary" href="{{shop.link|attr}}" data-buy="{{cfg.version|attr}}">{{product.buy}}</a><a class="btn btn-outline" href="#in-excel">{{product.see}}</a></div>
     {{#promise}}<ul class="ticks">{{#items}}<li>{{.}}</li>{{/items}}</ul>{{/promise}}
@@ -29,11 +30,11 @@
   <section class="content-section" id="set-up"><h2>{{product.setup_h}}</h2><p>{{product.setup_p}}</p>
     <div class="card-grid">{{#files}}<div class="tip-card"><h3>{{a}}</h3><p>{{b}}</p><p><code>{{name}}</code></p></div>{{/files}}</div>
     <ul class="plain file-notes"><li>{{product.mac_note}}</li>{{#setup.needs}}<li>{{setup.needs}}</li>{{/setup.needs}}<li>{{product.licences}}</li></ul>
-    <p class="beta-note" id="beta"><span class="chip chip-warn">Beta</span> <span>{{setup.beta}}</span></p>
     <div class="two">
       <div class="tip-card"><h3>{{product.win_h}}</h3><ol class="steps">{{#product.win}}<li>{{.}}</li>{{/product.win}}</ol></div>
       <div class="tip-card"><h3>{{product.mac_h}}</h3><ol class="steps">{{#product.mac}}<li>{{.}}</li>{{/product.mac}}{{#setup.mac_step}}<li>{{setup.mac_step}}</li>{{/setup.mac_step}}</ol>{{#setup.mac_note}}<p class="fine">{{setup.mac_note}}</p>{{/setup.mac_note}}</div></div>
-    <p>{{product.why}}</p></section>
+    <p>{{product.why}}</p>
+    <p class="beta-note" id="beta"><span class="chip chip-warn">Beta</span> <span>{{setup.beta}}</span></p></section>
 
   <section class="content-section"><h2>{{product.uses_h}}</h2><div class="card-grid">{{#uses.rows}}<div class="tip-card"><h3>{{a}}</h3><p>{{b}}</p></div>{{/uses.rows}}</div>
     <p class="uses-end">{{uses.end}}</p></section>

@@ -1,13 +1,13 @@
 {
  "meta": {
   "title": "Email Swipe Tool: Competitor Emails in Excel | XYZ Lab",
-  "description": "Build a competitor email calendar from your Gmail Promotions tab: sender, subject, preheader, offer, CTA and send time in Excel. For Windows and Mac.",
+  "description": "Build a competitor email calendar from your Gmail Promotions tab: sender, subject, offer, CTA and send time in Excel. Simply run the app on Windows or Mac.",
   "name": "Email Swipe", "alt": "Competitor email calendar app", "crumb": "Email Swipe",
-  "features": ["Saves sender, subject, preheader, offer, call to action and send time of promotional emails to one Excel file", "Calendar with one row per day and one column per sender", "Senders sheet with emails per week, usual day and usual time", "Recognises offers in the subject, in the preheader and in the text of the email", "Never clicks, types or changes anything in Gmail", "Your emails stay on your computer"]
+  "features": ["Runs without installation, browser extension or account", "Saves sender, subject, preheader, offer, call to action and send time of promotional emails to one Excel file", "Calendar with one row per day and one column per sender", "Senders sheet with emails per week, usual day and usual time", "Recognises offers in the subject, in the preheader and in the text of the email", "Never clicks, types or changes anything in Gmail", "Your emails stay on your computer"]
  },
  "h1": "<span class=\"highlight\">Email Swipe</span> Tool for Competitor Newsletters",
  "tagline": "Open Gmail, scroll your Promotions tab, and get a competitor email calendar in Excel.",
- "intro": "XYZ Lab's Email Swipe is a desktop app that reads the promotional emails in your Gmail and saves the sender, subject, preheader, offer, call to action and send time into one Excel file. It works next to your browser, with no extension, no Google sign-in and no account.",
+ "intro": "XYZ Lab's Email Swipe is a desktop app that reads the promotional emails in your Gmail and saves the sender, subject, preheader, offer, call to action and send time into one Excel file. Run it next to your browser and scroll through Gmail. It needs no Google sign-in.",
  "promise": {"items": ["Everything stays on your computer. Your emails are never sent to XYZ Lab or anyone else.", "With <strong>Promotions only</strong>, the normal setting, your personal mail is not saved.", "The app cannot send, delete or change emails."]},
  "runs_on": "For Windows 10 and 11, and for macOS 12 or newer. Works with Gmail in a web browser.",
  "app_alt": "The Email Swipe app window, showing 62 saved emails from 8 senders and the latest promotional emails with their offers and calls to action",
@@ -48,13 +48,14 @@
   "b": ["It works with Gmail in a web browser on a computer. It does not read the Gmail phone app, Outlook or other mail services.", "It saves what was on your screen, so scroll through the list. It does not go through the mailbox by itself.", "The call to action is only known after you open the email.", "Offers and calls to action are found by their wording, so check them. English emails work best, and Gmail set to English works best.", "Text inside pictures cannot be read. An email that is one big picture gives sender, subject, preheader and send time only.", "Gmail can change its page, which may need an update of the app."],
   "note": "Not affiliated with or endorsed by Google. Gmail is a trademark of Google LLC."},
  "faq": [
+  {"q": "Do I need to install anything?", "a": "No. Download it, open it and open Gmail. A Mac asks for two approvals the first time."},
+  {"q": "Is it a Chrome extension?", "a": "No. It is a desktop app for Windows and Mac. You simply run it and start right away."},
   {"q": "Do I have to give access to my Gmail account?", "a": "No. The app reads the Gmail page that is open in your browser. It needs no sign-in and no password."},
   {"q": "Does it read my personal emails?", "a": "Not with the normal setting, <strong>Promotions only</strong>. It then saves only emails from Gmail's Promotions category."},
   {"q": "Can it read emails I received before I started?", "a": "Yes, any email that is still in your Gmail. Scroll back through the Promotions tab, or search for <code>category:promotions</code>."},
   {"q": "How do I get competitors' emails?", "a": "Sign up for their newsletters. Use one Gmail address for all of them to keep things tidy."},
   {"q": "Why is the call to action empty for some emails?", "a": "The call to action is inside the email. Open the email once and it is added."},
   {"q": "Does it work with Outlook or Apple Mail?", "a": "No. Gmail in a browser only."},
-  {"q": "Which browsers does it work with?", "a": "It is built for Chrome, Edge, Firefox, Brave, Opera, Vivaldi and Arc, and for Safari on a Mac. It has been checked against copies of Gmail's page layout, not yet on a live inbox, so it is in beta."},
-  {"q": "Do I need to install anything?", "a": "No. Download it, open it and open Gmail. A Mac asks for two approvals the first time."}],
+  {"q": "Which browsers does it work with?", "a": "It is built for Chrome, Edge, Firefox, Brave, Opera, Vivaldi and Arc, and for Safari on a Mac. It has been checked against copies of Gmail's page layout, not yet on a live inbox, so it is in beta."}],
  "js": {}
 }

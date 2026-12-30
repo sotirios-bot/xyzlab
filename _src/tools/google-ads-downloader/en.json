@@ -1,13 +1,13 @@
 {
  "meta": {
   "title": "Google Ads Downloader: Search Ads to Excel | XYZ Lab",
-  "description": "Save the text ads you see on Google to Excel: headline, description, display URL and final URL. A desktop app for Windows and Mac.",
+  "description": "Save the text ads you see on Google to Excel: headline, description, display URL and final URL. Simply run the app on Windows or Mac.",
   "name": "Google Ads Downloader", "alt": "App that saves Google search ads to Excel", "crumb": "Google Ads Downloader",
-  "features": ["Saves the text ads shown in Google results to one Excel file", "One row per ad with headline, description, display URL and final URL", "Saves date, search, placement, position and sitelinks", "Does not save the same ad twice while you scroll", "Never clicks an ad", "The Excel report stays on your computer"]
+  "features": ["Runs without installation, browser extension or account", "Saves the text ads shown in Google results to one Excel file", "One row per ad with headline, description, display URL and final URL", "Saves date, search, placement, position and sitelinks", "Does not save the same ad twice while you scroll", "Never clicks an ad", "The Excel report stays on your computer"]
  },
  "h1": "<span class=\"highlight\">Google Ads Downloader</span> for Windows and Mac",
  "tagline": "Search Google, scroll, and get the text ads in Excel.",
- "intro": "XYZ Lab's Google Ads Downloader is a desktop app that saves the text ads you see on Google into one Excel file. It works next to your browser, with no extension and no account.",
+ "intro": "XYZ Lab's Google Ads Downloader is a desktop app that saves the text ads you see on Google into one Excel file. Run it next to your browser and search as normal.",
  "promise": false,
  "runs_on": "For Windows 10 and 11, and for macOS 12 or newer.",
  "app_alt": "The Google Ads Downloader app window, showing 33 saved ads and the latest text ads for the search \"running shoes\"",
@@ -51,6 +51,7 @@
   "note": "Not affiliated with or endorsed by Google. Google and Google Ads are trademarks of Google LLC."},
  "faq": [
   {"q": "Do I need to install anything?", "a": "No. Download it, open it and search. A Mac asks for two approvals the first time."},
+  {"q": "Is it a Chrome extension?", "a": "No. It is a desktop app for Windows and Mac. You simply run it and start right away."},
   {"q": "Does it click on ads?", "a": "No, so it never costs the advertiser money."},
   {"q": "Can it download my own campaigns?", "a": "No. It saves ads shown in Google results and does not connect to a Google Ads account."},
   {"q": "Does it save Shopping ads?", "a": "Not yet. Text ads only."},
