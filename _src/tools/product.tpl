@@ -3,7 +3,7 @@
   <h1>{{h1}}</h1>
   <p class="tagline">{{tagline}}</p>
   <p>{{intro}}</p>
-  <p class="price"><b>${{shop.price}} USD</b></p>
+  <p class="price"><b>${{shop.price}} USD</b> <span>{{offer}}</span></p>
   <div class="btn-row"><a class="btn btn-primary" href="{{shop.link|attr}}" data-buy="{{cfg.version|attr}}">{{buy}}</a><a class="btn btn-outline" href="#in-excel">{{see}}</a></div>
   <p class="fine">{{runs_on}}</p>
   <p class="fine phone-note">{{phone}}</p>

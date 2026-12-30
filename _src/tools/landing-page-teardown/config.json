@@ -1,4 +1,4 @@
 {"template": "product.tpl", "category": "BusinessApplication", "version": "1.0", "systems": "Windows, macOS", "needs": "Chrome, Edge, Brave, Opera, Vivaldi or Arc",
- "shop": {"price": "", "link": ""},
+ "shop": {"price": "19.99", "link": ""},
  "og_image": "/assets/img/og-landing-page-teardown.png",
  "styles": ["assets/tools/product.css"], "scripts": ["assets/tools/product.js"]}

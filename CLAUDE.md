@@ -45,6 +45,7 @@ Never edit a generated `index.html`. After a change, check all six languages.
 ## Paid tools (since December 2026)
 
 - Google Ads Downloader, Landing Page Teardown and On-Page SEO Grabber are sold. Never call them free. UTM Builder and QR Code Generator stay free.
+- One payment, no subscription. In his words: "Download once, own forever, free updates".
 - Price and shop link of a tool: `shop` in `_src/tools/<slug>/config.json`, and the price also in its line in `llms.txt`. The build stops without them. Until they are known, build with `--draft`: the page shows "$00 USD", its button has no link yet, and search engines get no price.
 - The files that are sold never go into this repository or on the website: both are open to everyone. The shop delivers them.
 - These pages exist in English only. In the other languages the menu, footer and cards link to the English page. A new language needs only its `<lang>.json`.

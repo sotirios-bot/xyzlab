@@ -10,9 +10,9 @@
 
 ## Paid tools
 
-- [Google Ads Downloader](https://xyzlab.com/google-ads-downloader/): Desktop app for Windows 10 and 11, with a Mac version in beta. Saves the text ads shown in Google results to one Excel file, one row per ad, with date, search, headline, description, display URL, final URL, placement, position and sitelinks. Never clicks an ad, needs no Google Ads account, and the ads stay on the computer. No Shopping ads. Version 0.2. Not affiliated with or endorsed by Google.
-- [Landing Page Teardown](https://xyzlab.com/landing-page-teardown/): Browser extension for Chrome, Edge, Brave, Opera, Vivaldi and Arc on Windows and Mac. Reports the headline, calls to action, form fields, offer, trust signals, pixels and points to check of the open page, with Excel and PDF export. Sends nothing anywhere and gives no score. Version 1.0.
-- [On-Page SEO Grabber](https://xyzlab.com/on-page-seo-grabber/): Browser extension for the same browsers. Collects headings H1 to H6, body text, links, meta data and image alt text of the open page, adds quick checks, and exports to Excel and PDF. Reads one page at a time, sends nothing anywhere. Version 1.0.
+- [Google Ads Downloader](https://xyzlab.com/google-ads-downloader/): $19.99 USD, one payment, updates included. Desktop app for Windows 10 and 11, with a Mac version in beta. Saves the text ads shown in Google results to one Excel file, one row per ad, with date, search, headline, description, display URL, final URL, placement, position and sitelinks. Never clicks an ad, needs no Google Ads account, and the ads stay on the computer. No Shopping ads. Version 0.2. Not affiliated with or endorsed by Google.
+- [Landing Page Teardown](https://xyzlab.com/landing-page-teardown/): $19.99 USD, one payment, updates included. Browser extension for Chrome, Edge, Brave, Opera, Vivaldi and Arc on Windows and Mac. Reports the headline, calls to action, form fields, offer, trust signals, pixels and points to check of the open page, with Excel and PDF export. Sends nothing anywhere and gives no score. Version 1.0.
+- [On-Page SEO Grabber](https://xyzlab.com/on-page-seo-grabber/): $19.99 USD, one payment, updates included. Browser extension for the same browsers. Collects headings H1 to H6, body text, links, meta data and image alt text of the open page, adds quick checks, and exports to Excel and PDF. Reads one page at a time, sends nothing anywhere. Version 1.0.
 
 ## Free tools
 

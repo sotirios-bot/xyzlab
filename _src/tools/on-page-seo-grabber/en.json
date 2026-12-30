@@ -8,6 +8,7 @@
  "h1": "<span class=\"highlight\">On-Page SEO Grabber</span>",
  "tagline": "Headings, text, links, meta tags and alt text in one Excel file.",
  "intro": "XYZ Lab's On-Page SEO Grabber is a browser extension that collects the on-page SEO elements of the page you are on. See them in a report, then save them as Excel or PDF.",
+ "offer": "Download once, own forever, free updates",
  "buy": "Buy the extension", "see": "See what you get",
  "runs_on": "For Chrome, Edge, Brave, Opera, Vivaldi and Arc, on Windows and Mac. Version 1.0.",
  "phone": "The extension needs a browser on a computer. It does not run on a phone.",
@@ -52,6 +53,7 @@
   {"q": "Does it read pages built with JavaScript?", "a": "Yes. It reads the page as your browser shows it."},
   {"q": "What is the difference between missing and empty alt text?", "a": "Missing means there is no alt attribute. Empty is correct for purely decorative images."},
   {"q": "Does it check rankings or backlinks?", "a": "No, only what is on the page."},
-  {"q": "Which browsers does it work in?", "a": "It is built for Chrome, Edge, Brave, Opera, Vivaldi and Arc, on Windows and Mac, and tested in Chromium, the browser they are all based on. It does not work in Firefox or Safari."}],
+  {"q": "Which browsers does it work in?", "a": "It is built for Chrome, Edge, Brave, Opera, Vivaldi and Arc, on Windows and Mac, and tested in Chromium, the browser they are all based on. It does not work in Firefox or Safari."},
+  {"q": "Is it a one-time payment?", "a": "Yes. You download it once and own it forever, and updates are free."}],
  "js": {"copied_address": "Copied. Paste it into the address bar.", "copy_address": "Copy this address:"}
 }

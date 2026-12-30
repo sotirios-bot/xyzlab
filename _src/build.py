@@ -271,11 +271,11 @@ def check(slug, strings):
 # ---------- pages ----------
 
 def shop(slug, cfg):
-    """Price and shop link of a paid tool. Without them the page is only a draft."""
+    """Price and shop link of a paid tool. It can only be sold with both."""
     p = cfg['shop']
     if not (p['price'] and p['link']) and not DRAFT:
         sys.exit('%s: price or shop link is missing in config.json. To build with a placeholder: python3 _src/build.py --draft' % slug)
-    if not DRAFT and not any(SITE + url('en', slug) in l and '$%s USD' % p['price'] in l for l in open(os.path.join(ROOT, 'llms.txt'), encoding='utf-8')):
+    if p['price'] and not any(SITE + url('en', slug) in l and '$%s USD' % p['price'] in l for l in open(os.path.join(ROOT, 'llms.txt'), encoding='utf-8')):
         sys.exit('%s: write the price ($%s USD) into its line in llms.txt too' % (slug, p['price']))
     return {'price': p['price'] or '00', 'link': p['link'] or '#'}
 
@@ -366,7 +366,7 @@ def build_tool(slug):
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, 'w', encoding='utf-8') as f:
             f.write(out)
-    print('built %s (%s)%s' % (slug, ', '.join(langs), '  price or shop link is still missing' if 'shop' in cfg and not all(cfg['shop'].values()) else ''))
+    print('built %s (%s)%s' % (slug, ', '.join(langs), ''.join('  %s is still missing' % k for k, v in cfg.get('shop', {}).items() if not v)))
 
 
 def refresh_chrome(files, lang='en'):

@@ -8,6 +8,7 @@
  "h1": "<span class=\"highlight\">Google Ads Downloader</span> for Windows and Mac",
  "tagline": "Search Google, scroll, and get the text ads in Excel.",
  "intro": "XYZ Lab's Google Ads Downloader is a desktop app that saves the text ads you see on Google into one Excel file. It works next to your browser. You need no extension and no Google Ads account.",
+ "offer": "Download once, own forever, free updates",
  "buy": "Buy the app", "see": "See what you get",
  "runs_on": "For Windows 10 and 11. The Mac version is in beta. Version 0.2.",
  "phone": "The app needs a Windows or Mac computer. It does not run on a phone.",
@@ -62,6 +63,7 @@
   {"q": "Can it download my own campaigns?", "a": "No. It saves the ads shown in Google results and does not connect to a Google Ads account."},
   {"q": "Does it save Shopping ads?", "a": "Not yet. It saves text ads only."},
   {"q": "Why does my computer show a warning?", "a": "The app is not signed yet, so Windows and macOS do not know it. The section \"Download and set up\" shows how to open it."},
-  {"q": "Which browsers does it work with?", "a": "It is confirmed on Windows with Chrome. Edge, Firefox, Brave, Opera, Vivaldi, Arc and Safari are in beta, and so is the Mac version: they are built, but not confirmed yet."}],
+  {"q": "Which browsers does it work with?", "a": "It is confirmed on Windows with Chrome. Edge, Firefox, Brave, Opera, Vivaldi, Arc and Safari are in beta, and so is the Mac version: they are built, but not confirmed yet."},
+  {"q": "Is it a one-time payment?", "a": "Yes. You download it once and own it forever, and updates are free."}],
  "js": {}
 }

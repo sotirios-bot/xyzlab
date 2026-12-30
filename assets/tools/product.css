@@ -1,6 +1,7 @@
 /* Pages of the paid tools: price, picture of the result, set-up. Loaded after tools.css. */
-.tool-hero .price { margin: 1.1rem 0 .9rem; }
+.tool-hero .price { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; margin: 1.1rem 0 .9rem; color: var(--dark); }
 .tool-hero .price b { font-size: 1.45rem; margin: 0; }
+.tool-hero .price span { text-wrap: balance; }
 .tool-hero .btn-row { margin-bottom: 1rem; }
 .phone-note { display: none; }
 .content-section { scroll-margin-top: 74px; }   /* the button at the top jumps to a section: stop below the header */
