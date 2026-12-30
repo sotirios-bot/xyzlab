@@ -13,8 +13,8 @@
 
 ## One way to write it (checked on all pages, December 2026)
 
-- Tools in this order everywhere (menu, footer, cards, sitemap, `llms.txt`): Google, ChatGPT, Meta, TikTok, LinkedIn, UTM Builder, QR Code Generator (`SLUG` in `_src/build.py`). Ad channels in texts about his services: Google, ChatGPT, Meta, LinkedIn, TikTok.
-- Main headings (H1) of the five ad tools, approved by him on 24 December 2026: "X Ads Preview Tool", "X Ads Vorschau-Tool", "Herramienta de vista previa de X Ads", "Outil de prévisualisation X Ads", "Ferramenta de pré-visualização de X Ads", "Инструмент предпросмотра X Ads". H1s stay as they are unless he says so.
+- Tools in this order everywhere (menu, footer, cards, sitemap, `llms.txt`): UTM Builder, QR Code Generator (`SLUG` in `_src/build.py`). Ad channels in texts about his services: Google, ChatGPT, Meta, LinkedIn, TikTok.
+- Main headings (H1) stay as they are unless he says so.
 - Employers: WPP, HAVAS (capitals), Omnicom, Facebook (Meta), in this order.
 - XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914.
 - Prices always with USD. A new price goes into the home page cards, the service page and `llms.txt`.

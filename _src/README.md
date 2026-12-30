@@ -38,31 +38,24 @@ language's text by `id`, so a table on the page and the tool use the same data.
 (The folder `_src` stays off the site, see `.vercelignore`.)
 
 `{{key}}` inserts HTML, `{{key|attr}}` escapes for an attribute, `{{#list}}..{{/list}}` repeats (`{{.}}` or the item's keys), `{{^key}}..{{/key}}` shows if empty.
-Ready-made: `{{shared_crumb}}` `{{shared_author}}` `{{shared_services}}` `{{shared_more}}` `{{shared_faq}}` `{{links.google}}` (also chatgpt, meta, tiktok, linkedin, utm, qr).
+Ready-made: `{{shared_crumb}}` `{{shared_author}}` `{{shared_services}}` `{{shared_more}}` `{{shared_faq}}` `{{links.utm}}` `{{links.qr}}`.
 
 ```html
 <section class="tool-hero"><div class="container">{{shared_crumb}}<h1>{{h1}}</h1><p>{{intro}}</p></div></section>
 <section class="tool-section" aria-label="{{meta.name|attr}}"><div class="tool-wrap">
-  <div class="client-bar" hidden></div><div class="draft-bar" hidden></div>
-  <div class="mode-tabs" role="tablist" aria-label="{{meta.name|attr}}">
-    <button type="button" role="tab" data-v="edit" aria-selected="true">{{core.edit}}</button>
-    <button type="button" role="tab" data-v="preview" aria-selected="false" tabindex="-1">{{core.preview}}</button>
-  </div>
-  <div class="tool-grid"><div class="pane-edit">...</div><div class="pane-preview">...</div></div>
+  <form class="tool-grid">...</form>
 </div></section>
 <div class="page-wrap"> tips, spec table, steps, {{shared_author}} {{shared_services}} {{shared_more}} {{shared_faq}} </div>
 ```
 
-Look (see `tools.css`): `.field` + label, `.hint`, `.hint-row`, `.counter`, `.err`, `.row-2`, `.switch`, `.seg` (radio group or `role=tab` list), `.dropzone`, `.filebar`,
-`details.panel` > `summary` + `.panel-body`, `.btn-main` `.btn-alt` `.btn-quiet` `.btn-add` `.icon-btn`, `.actions`, `.preview-note`,
+Look (see `tools.css`): `.field` + label, `.hint`, `.err`, `.row-2`, `.switch`, `.seg` (radio group), `.dropzone`, `.filebar`,
+`details.panel` > `summary` + `.panel-body`, `.btn-main` `.btn-alt` `.btn-quiet`, `.actions`, `.preview-note`,
 `.content-section`, `.card-grid` > `.tip-card`, `ol.steps`, `.table-scroll` > `table.spec`.
-Checks panel: `<details class="panel checks"><summary>{{core.checks}} <span class="checks-sum"></span></summary><ul class="checks-list"></ul></details>`
 
 ## core.js (window.XL)
 
-`$ $$ el fill add t debounce say toast track trackOnce` · text: `len isWide counter` · links: `url domain encode decode shared shareLink copy` ·
-files: `image video blob free dropzone onPaste save csv script png` · UI: `tabs mode checks focusField draft reset clientView move sortable moveButtons cropper`
+`$ $$ el fill add t debounce say toast track trackOnce` · links: `url domain encode decode shared shareLink copy` ·
+files: `image blob free dropzone save csv script` · UI: `focusField reset`
 
 - Write user text with `textContent`, `XL.el(..., {text})` or `setAttribute`. Never build HTML from it.
-- `html2canvas` ignores `object-fit`. Draw creatives as a `background-image` (cover or contain plus position) so the PNG matches the screen.
 - `XL.track` never receives copy, URLs, names or file names.

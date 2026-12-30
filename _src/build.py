@@ -15,11 +15,9 @@ SITE = 'https://xyzlab.com'
 LANGS = ['en', 'de', 'es', 'fr', 'pt', 'ru']
 HAND_WRITTEN = ['index.html', 'ppc-campaign-management/index.html', 'seo-aeo-management/index.html',
                 'performance-marketing-training/index.html', 'terms/index.html', '404.html']
-# This order is used everywhere: menu, footer, tool cards, sitemap. Sotirios set it in the TikTok brief.
-SLUG = {'google': 'google-ads-preview', 'chatgpt': 'chatgpt-ads-preview', 'meta': 'meta-ads-preview',
-        'tiktok': 'tiktok-ads-preview', 'linkedin': 'linkedin-ads-preview',
-        'utm': 'campaign-utm-builder', 'qr': 'qr-code-generator'}
-ICON = {'google': 'search', 'chatgpt': 'bot', 'meta': 'thumbs-up', 'tiktok': 'music', 'linkedin': 'briefcase-business', 'utm': 'link', 'qr': 'qr-code'}
+# This order is used everywhere: menu, footer, tool cards, sitemap.
+SLUG = {'utm': 'campaign-utm-builder', 'qr': 'qr-code-generator'}
+ICON = {'utm': 'link', 'qr': 'qr-code'}
 FLAG = {'en': 'gb', 'pt': 'br'}   # the Portuguese texts are Brazilian
 LANG_NAME = {'en': 'English', 'de': 'Deutsch', 'es': 'Español', 'fr': 'Français', 'pt': 'Português', 'ru': 'Русский'}
 WHATSAPP, YOUTUBE, NEWSLETTER = 'https://wa.me/6594260742', 'https://www.youtube.com/@xyzl', 'https://xyzlab.beehiiv.com/'
@@ -103,8 +101,7 @@ def header(lang, slug=None):
            '      <button type="button" class="nav-toggle" aria-label="%s" aria-expanded="false" aria-controls="nav-links">%s%s</button>' % (esc(s['menu']), icon('menu'), icon('x')),
            '      <ul class="nav-links" id="nav-links">',
            drop('menu-services', esc(s['services']), '<ul class="nav-menu" id="menu-services">%s</ul>' % ''.join(li(u, t, i) for u, t, i, _ in services(lang))),
-           drop('menu-tools', esc(s['free_tools']), '<div class="nav-menu nav-menu--groups" id="menu-tools">%s%s</div>'
-                % (group('menu-ads', s['group_ads'], [k for k in SLUG if k not in ('utm', 'qr')]), group('menu-links', s['group_links'], ('utm', 'qr')))),
+           drop('menu-tools', esc(s['free_tools']), '<div class="nav-menu nav-menu--groups" id="menu-tools">%s</div>' % group('menu-links', s['group_links'], ('utm', 'qr'))),
            link('/#about', s['about_me']), link('/#reviews', s['reviews']), link('/#contact', s['contact'])]
     if slug:
         out.append(drop('menu-lang', '%s<span class="sr-only">%s: </span>%s' % (flag(lang), esc(s['language']), lang.upper()),
