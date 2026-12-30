@@ -1,0 +1,7 @@
+{"template": "product.tpl", "category": "BusinessApplication", "version": "0.3.0", "systems": "Windows 10, Windows 11, macOS 12 or newer", "needs": "Gmail in a web browser",
+ "shop": {"price": "19.99", "link": ""}, "file": "EmailSwipe",
+ "app": ["app-email.png", 1060, 1590],
+ "reports": [["report-email-calendar.png", 2826, 1106], ["report-email-list.png", 2754, 1116], ["report-email-senders.png", 2422, 890]],
+ "example": "example-email-swipe.xlsx",
+ "og_image": "/assets/img/og-email-swipe.png",
+ "styles": ["assets/tools/product.css"], "scripts": ["assets/tools/product.js"]}

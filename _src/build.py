@@ -4,11 +4,11 @@
   python3 _src/build.py               build every tool, refresh header/footer everywhere
   python3 _src/build.py qr-code-generator   build only the named tools
   python3 _src/build.py --chrome      only refresh header/footer/buttons on the hand-written pages
-  python3 _src/build.py --draft       also build paid tools that have no price or shop link yet: the page shows "$00 USD"
+  python3 _src/build.py --draft       also build paid tools that still miss their shop link, price or pictures
 
 Edit the files in _src, never the generated index.html files. No dependencies.
 """
-import datetime, hashlib, html, json, os, re, sys
+import datetime, hashlib, html, json, os, re, sys, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '_src')
@@ -18,15 +18,16 @@ HAND_WRITTEN = ['index.html', 'ppc-campaign-management/index.html', 'seo-aeo-man
                 'performance-marketing-training/index.html', 'terms/index.html', '404.html']
 # This order is used everywhere: menu, footer, tool cards, sitemap.
 SLUG = {'downloader': 'google-ads-downloader', 'teardown': 'landing-page-teardown', 'grabber': 'on-page-seo-grabber',
-        'utm': 'campaign-utm-builder', 'qr': 'qr-code-generator'}
-GROUPS = [('menu-ads', 'group_ads', ('downloader', 'teardown', 'grabber')), ('menu-links', 'group_links', ('utm', 'qr'))]
-ICON = {'downloader': 'download', 'teardown': 'layers', 'grabber': 'heading', 'utm': 'link', 'qr': 'qr-code'}
+        'swipe': 'email-swipe', 'utm': 'campaign-utm-builder', 'qr': 'qr-code-generator'}
+GROUPS = [('menu-research', 'group_research', ('downloader', 'teardown', 'grabber', 'swipe')), ('menu-links', 'group_links', ('utm', 'qr'))]
+ICON = {'downloader': 'download', 'teardown': 'layout-template', 'grabber': 'file-search', 'swipe': 'mail', 'utm': 'link', 'qr': 'qr-code'}
 DRAFT = '--draft' in sys.argv
 FLAG = {'en': 'gb', 'pt': 'br'}   # the Portuguese texts are Brazilian
 LANG_NAME = {'en': 'English', 'de': 'Deutsch', 'es': 'Español', 'fr': 'Français', 'pt': 'Português', 'ru': 'Русский'}
 WHATSAPP, YOUTUBE, NEWSLETTER = 'https://wa.me/6594260742', 'https://www.youtube.com/@xyzl', 'https://xyzlab.beehiiv.com/'
 NEW_TAB = ' target="_blank" rel="noopener"'
 SITE_STR = json.load(open(os.path.join(SRC, 'strings', 'site.json'), encoding='utf-8'))
+PRODUCT_STR = json.load(open(os.path.join(SRC, 'strings', 'product.json'), encoding='utf-8'))   # what the pages of all paid tools share
 
 GTM_HEAD = ("<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});"
             "var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;"
@@ -270,14 +271,47 @@ def check(slug, strings):
 
 # ---------- pages ----------
 
-def shop(slug, cfg):
-    """Price and shop link of a paid tool. It can only be sold with both."""
+def on_disk(path):
+    return os.path.exists(os.path.join(ROOT, path))
+
+
+def still_missing(slug, cfg):
+    """What a paid tool needs before it can be sold. Without --draft the build stops here."""
     p = cfg['shop']
-    if not (p['price'] and p['link']) and not DRAFT:
-        sys.exit('%s: price or shop link is missing in config.json. To build with a placeholder: python3 _src/build.py --draft' % slug)
     if p['price'] and not any(SITE + url('en', slug) in l and '$%s USD' % p['price'] in l for l in open(os.path.join(ROOT, 'llms.txt'), encoding='utf-8')):
         sys.exit('%s: write the price ($%s USD) into its line in llms.txt too' % (slug, p['price']))
-    return {'price': p['price'] or '00', 'link': p['link'] or '#'}
+    files = ['assets/img/' + x[0] for x in [cfg['app']] + cfg['reports']] + ['assets/examples/' + cfg['example'], cfg['og_image'].strip('/')]
+    gone = ['shop ' + k for k in p if not p[k]] + [f for f in files if not on_disk(f)]
+    if gone and not DRAFT:
+        sys.exit('%s: still missing: %s. To build anyway: python3 _src/build.py --draft' % (slug, ', '.join(gone)))
+    return gone
+
+
+def picture(size, alt, first=False):
+    """A picture of an app or its report. It is made at double size for sharp screens, so half its pixels is the largest it is shown."""
+    name, w, h = size
+    path = 'assets/img/' + name
+    if not on_disk(path):   # only with --draft
+        return ('<span role="img" aria-label="%s" style="display:grid;place-content:center;text-align:center;width:%dpx;max-width:100%%;aspect-ratio:%d/%d;border:2px dashed var(--mid);border-radius:var(--radius);'
+                'background:var(--white);color:var(--mid)"><b>%s</b>%d &times; %d px</span>' % (esc(alt), w // 2, w, h, name, w, h))
+    with open(os.path.join(ROOT, path), 'rb') as f:
+        head = f.read(24)
+    real = [int.from_bytes(head[16:20], 'big'), int.from_bytes(head[20:24], 'big')]
+    if real != [w, h]:
+        sys.exit('%s has %d x %d pixels, but config.json says %d x %d' % (name, real[0], real[1], w, h))
+    return '<img src="%s" width="%d" height="%d" alt="%s" %s />' % (asset(path), w // 2, h // 2, esc(alt), 'fetchpriority="high"' if first else 'loading="lazy" decoding="async"')
+
+
+def product(lang, slug, s, cfg):
+    """Everything product.tpl shows beside the texts of the tool: price, pictures, example report, files."""
+    p, page, example = PRODUCT_STR[lang], SITE + url(lang, slug), 'assets/examples/' + cfg['example']
+    if len(s['reports']) != len(cfg['reports']):
+        sys.exit('%s/%s: every report picture needs its text' % (slug, lang))
+    return {'product': p, 'page': page, 'shop': {'price': cfg['shop']['price'] or '00', 'link': cfg['shop']['link'] or '#'},
+            'mail': 'mailto:?' + urllib.parse.urlencode({'subject': plain(s['meta']['name']), 'body': page}, quote_via=urllib.parse.quote),
+            'app_picture': picture(cfg['app'], s['app_alt'], True), 'example': asset(example) if on_disk(example) else '#',
+            'pictures': [dict(t, label=t['name'] or p['report_label'], img=picture(x, t['alt'])) for x, t in zip(cfg['reports'], s['reports'])],
+            'files': [dict(f, name='%s-%s.zip' % (cfg['file'], f['id'])) for f in p['files']]}
 
 
 def schema(lang, slug, s, cfg):
@@ -295,6 +329,8 @@ def schema(lang, slug, s, cfg):
             del app['offers']
         if 'needs' in cfg:
             app['softwareRequirements'] = cfg['needs']
+        if on_disk('assets/img/' + cfg['app'][0]):
+            app['screenshot'] = SITE + '/assets/img/' + cfg['app'][0]
     out = [app,
            {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
                {'@type': 'ListItem', 'position': 1, 'name': SITE_STR[lang]['home'], 'item': SITE + '/'},
@@ -320,7 +356,7 @@ def build_tool(slug):
     strings = {l: json.load(open(os.path.join(base, l + '.json'), encoding='utf-8')) for l in langs}
     check(slug, strings)
     body = open(os.path.join(SRC, 'tools', cfg['template']) if 'template' in cfg else os.path.join(base, 'page.tpl'), encoding='utf-8').read()
-    extra = {'shop': shop(slug, cfg), 'picture': open(os.path.join(base, 'picture.html'), encoding='utf-8').read().strip()} if 'shop' in cfg else {}
+    gone = still_missing(slug, cfg) if 'shop' in cfg else []
     core_str = json.load(open(os.path.join(SRC, 'strings', 'core.json'), encoding='utf-8'))
     data = {k: json.load(open(os.path.join(base, f), encoding='utf-8')) for k, f in cfg.get('data', {}).items()}
     for key, (src, field) in cfg.get('merge', {}).items():
@@ -332,9 +368,11 @@ def build_tool(slug):
     for lang in langs:
         s, m = strings[lang], strings[lang]['meta']
         page = SITE + url(lang, slug)
+        if 'shop' in cfg:
+            s['faq'] += PRODUCT_STR[lang]['faq']
         crumb = '<nav class="breadcrumb" aria-label="%s"><a href="/">%s</a><span aria-hidden="true">›</span>%s</nav>' % (esc(SITE_STR[lang]['crumbs']), esc(SITE_STR[lang]['home']), esc(plain(m['crumb'])))
         ctx = dict(s, shared_crumb=crumb, lang=lang, slug=slug, core=core_str[lang], site=SITE_STR[lang], cfg=cfg, shared_author=author_block(lang), shared_services=services_block(lang),
-                   shared_more=more_tools_block(lang, slug), shared_faq=faq_block(lang, s['faq']), links={k: tool_link(lang, k)[0] for k in SLUG}, **extra)
+                   shared_more=more_tools_block(lang, slug), shared_faq=faq_block(lang, s['faq']), links={k: tool_link(lang, k)[0] for k in SLUG}, **(product(lang, slug, s, cfg) if 'shop' in cfg else {}))
         og = cfg.get('og_image', '/og-image.jpg').replace('{lang}', lang)
         alts = ['  <link rel="alternate" hreflang="%s" href="%s" />' % (h, SITE + url(l, slug)) for h, l in [('x-default', 'en')] + [(l, l) for l in langs]] if len(langs) > 1 else []
         js = dict(core_str[lang], **dict(s.get('js', {}), **data))
@@ -366,7 +404,7 @@ def build_tool(slug):
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, 'w', encoding='utf-8') as f:
             f.write(out)
-    print('built %s (%s)%s' % (slug, ', '.join(langs), ''.join('  %s is still missing' % k for k, v in cfg.get('shop', {}).items() if not v)))
+    print('built %s (%s)%s' % (slug, ', '.join(langs), '  still missing: ' + ', '.join(gone) if gone else ''))
 
 
 def refresh_chrome(files, lang='en'):

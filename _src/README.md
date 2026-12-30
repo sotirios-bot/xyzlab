@@ -13,7 +13,7 @@
 | One tool | `_src/tools/<slug>/`: `config.json`, `page.tpl`, `en.json` `de.json` `es.json` `fr.json` `pt.json` `ru.json` |
 | Browser code | `assets/tools/core.js` (shared), `assets/tools/<slug>.js`, look: `assets/tools/tools.css`, optional `assets/tools/<slug>.css` |
 
-`python3 _src/build.py <slug>` builds one tool. `--chrome` refreshes header and footer on the hand-written pages. `--draft` also builds paid tools that have no price or shop link yet, with "$00 USD" on the page.
+`python3 _src/build.py <slug>` builds one tool. `--chrome` refreshes header and footer on the hand-written pages. `--draft` also builds paid tools that still miss their shop link, price or pictures. The build lists what is missing.
 
 ## config.json
 
@@ -26,8 +26,10 @@ and cleans the address bar before any tag runs. Campaign parameters such as `utm
 language's text by `id`, so a table on the page and the tool use the same data.
 
 A paid tool has no `page.tpl`. It shares `_src/tools/product.tpl`, `assets/tools/product.css` and `product.js`:
-`{"template": "product.tpl", "version": "1.0", "systems": "Windows, macOS", "needs": "Chrome, Edge", "shop": {"price": "19", "link": "https://..."}, "styles": [...], "scripts": [...]}`.
-Its `picture.html` is the example picture at the top of the page.
+`{"template": "product.tpl", "version": "0.3.0", "systems": "Windows 10, macOS 12 or newer", "needs": "Chrome or Edge", "shop": {"price": "19.99", "link": "https://..."}, "file": "EmailSwipe",
+"app": ["app-email.png", 1060, 1590], "reports": [["report.png", 2826, 1106]], "example": "example.xlsx", "styles": [...], "scripts": [...]}`.
+`app` and `reports` are pictures in `assets/img` with their size in pixels, `example` is an Excel file in `assets/examples`, `file` is the first part of the names of the sold zip files.
+What all paid tools say in the same words (offer, buttons, first start, privacy, the last question) is in `_src/strings/product.json`.
 
 ## Strings
 
