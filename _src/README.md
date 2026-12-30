@@ -13,7 +13,7 @@
 | One tool | `_src/tools/<slug>/`: `config.json`, `page.tpl`, `en.json` `de.json` `es.json` `fr.json` `pt.json` `ru.json` |
 | Browser code | `assets/tools/core.js` (shared), `assets/tools/<slug>.js`, look: `assets/tools/tools.css`, optional `assets/tools/<slug>.css` |
 
-`python3 _src/build.py <slug>` builds one tool. `--chrome` refreshes header and footer on the hand-written pages.
+`python3 _src/build.py <slug>` builds one tool. `--chrome` refreshes header and footer on the hand-written pages. `--draft` also builds paid tools without a price or shop link, for a preview only.
 
 ## config.json
 
@@ -25,9 +25,14 @@ and cleans the address bar before any tag runs. Campaign parameters such as `utm
 `"data": {"ga4": "channels.json"}` hands a data file to the browser as `XL.t('ga4')`. `"merge": {"channels": ["ga4", "rules"]}` joins its rows with each
 language's text by `id`, so a table on the page and the tool use the same data.
 
+A paid tool has no `page.tpl`. It shares `_src/tools/product.tpl`, `assets/tools/product.css` and `product.js`:
+`{"template": "product.tpl", "version": "1.0", "systems": "Windows, macOS", "needs": "Chrome, Edge", "shop": {"price": "19", "link": "https://..."}, "styles": [...], "scripts": [...]}`.
+Its `picture.html` is the example picture at the top of the page.
+
 ## Strings
 
-- Same keys in all six files. The build stops on a missing key, an em dash, a space before a comma, or text left in English.
+- A tool has a page in every language it has a text file for. Links from the other languages go to the English page.
+- Same keys in all files. The build stops on a missing key, an em dash, a space before a comma, or text left in English.
 - Required: `meta` {`title` (max 65), `description` (70 to 165), `name`, `alt`, `crumb`, `features` []}, `faq` [{`q`, `a`}], `js` {} (reaches the browser as `XL.t('key')`).
 - The FAQ, its structured data and the meta tags all come from these strings, so they always match.
 - `"_same": ["key"]` in en.json lists strings that are meant to be identical in every language.

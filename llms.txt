@@ -1,12 +1,18 @@
 # XYZ Lab
 
-> XYZ Lab is the performance marketing company of Sotirios Seridis in Singapore. It offers live training and consulting, PPC campaign management (Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads, TikTok Ads) and SEO and AEO management. Clients work directly with Sotirios, a senior specialist with 15+ years of experience at WPP, HAVAS, Omnicom and Meta. The site also has two free tools in six languages: a UTM builder and a QR code generator. Neither needs an account. Free video tutorials are on YouTube at https://www.youtube.com/@xyzl.
+> XYZ Lab is the performance marketing company of Sotirios Seridis in Singapore. It offers live training and consulting, PPC campaign management (Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads, TikTok Ads) and SEO and AEO management. Clients work directly with Sotirios, a senior specialist with 15+ years of experience at WPP, HAVAS, Omnicom and Meta. The site also has two free tools in six languages: a UTM builder and a QR code generator. Neither needs an account. It sells three tools as downloads, with pages in English: an app that saves Google search ads to Excel, and two browser extensions that report what a landing page is made of and which on-page SEO elements a page has. Free video tutorials are on YouTube at https://www.youtube.com/@xyzl.
 
 ## Services
 
 - [Training & Consulting](https://xyzlab.com/performance-marketing-training/): Live performance marketing training for marketers, teams and business owners on Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads, Google Analytics and Tag Manager, SEO and AEO, data storytelling and reporting, and building websites and tools with AI. Online, or in person in Singapore. $400 USD for 3 hours with one topic, or $800 USD for 6 hours with up to 3 topics, for the whole team, with slides and recording.
 - [PPC Advertising](https://xyzlab.com/ppc-campaign-management/): Hands-on PPC campaign management across Google Ads, ChatGPT Ads, Meta Ads, LinkedIn Ads and TikTok Ads, from strategy and setup to optimisation and reporting. $300 USD a month per channel, ad spend not included. Month to month, with 30 days' notice.
 - [SEO & AEO](https://xyzlab.com/seo-aeo-management/): Hands-on SEO and Answer Engine Optimisation (AEO) to rank in search engines and get found in AI answers from ChatGPT, Perplexity, Gemini and similar tools. $200 to $300 USD a month per service. Month to month, with 30 days' notice.
+
+## Paid tools
+
+- [Google Ads Downloader](https://xyzlab.com/google-ads-downloader/): Desktop app for Windows 10 and 11, with a Mac version in beta. Saves the text ads shown in Google results to one Excel file, one row per ad, with date, search, headline, description, display URL, final URL, placement, position and sitelinks. Never clicks an ad, needs no Google Ads account, and the ads stay on the computer. No Shopping ads. Version 0.2. Not affiliated with or endorsed by Google.
+- [Landing Page Teardown](https://xyzlab.com/landing-page-teardown/): Browser extension for Chrome, Edge, Brave, Opera, Vivaldi and Arc on Windows and Mac. Reports the headline, calls to action, form fields, offer, trust signals, pixels and points to check of the open page, with Excel and PDF export. Sends nothing anywhere and gives no score. Version 1.0.
+- [On-Page SEO Grabber](https://xyzlab.com/on-page-seo-grabber/): Browser extension for the same browsers. Collects headings H1 to H6, body text, links, meta data and image alt text of the open page, adds quick checks, and exports to Excel and PDF. Reads one page at a time, sends nothing anywhere. Version 1.0.
 
 ## Free tools
 

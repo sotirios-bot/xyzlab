@@ -13,14 +13,14 @@
 
 ## One way to write it (checked on all pages, December 2026)
 
-- Tools in this order everywhere (menu, footer, cards, sitemap, `llms.txt`): UTM Builder, QR Code Generator (`SLUG` in `_src/build.py`). Ad channels in texts about his services: Google, ChatGPT, Meta, LinkedIn, TikTok.
+- Tools in this order everywhere (menu, footer, cards, sitemap, `llms.txt`): Google Ads Downloader, Landing Page Teardown, On-Page SEO Grabber, UTM Builder, QR Code Generator (`SLUG` in `_src/build.py`). Ad channels in texts about his services: Google, ChatGPT, Meta, LinkedIn, TikTok.
 - Main headings (H1) stay as they are unless he says so.
 - Employers: WPP, HAVAS (capitals), Omnicom, Facebook (Meta), in this order.
 - XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914.
 - Prices always with USD. A new price goes into the home page cards, the service page and `llms.txt`.
 - Headings, labels and lists in sentence case, only product and course names keep capitals. "eCommerce", "mockup", sizes as "1200 × 1200 px".
 - Home and service pages: every section heading has one yellow highlight. Tool pages: only the main heading.
-- Terms page: section 4 covers the free tools, section 5 the three paid services. When its text changes, change "Last updated" too.
+- Terms page: section 4 covers the free tools, section 5 the three paid services, section 6 the three paid tools. When its text changes, change "Last updated" too.
 - Training: 3 hours for 1 topic ($400 USD), 6 hours for up to 3 topics ($800 USD).
 - The number "100+ companies" always goes with the word "trained".
 - The Portuguese texts are Brazilian, with the flag of Brazil.
@@ -41,6 +41,15 @@
 
 Header, footer and the tool pages come from `_src/` (see `_src/README.md`). Edit there and run `python3 _src/build.py`.
 Never edit a generated `index.html`. After a change, check all six languages.
+
+## Paid tools (since December 2026)
+
+- Google Ads Downloader, Landing Page Teardown and On-Page SEO Grabber are sold. Never call them free. UTM Builder and QR Code Generator stay free.
+- Price and shop link of a tool: `shop` in `_src/tools/<slug>/config.json`, and the price also in its line in `llms.txt`. The build stops without them. `--draft` builds a preview with "$00 USD", which must never go live.
+- The files that are sold never go into this repository or on the website: both are open to everyone. The shop delivers them.
+- These pages exist in English only. In the other languages the menu, footer and cards link to the English page. A new language needs only its `<lang>.json`.
+- Use only facts about the tools that are confirmed. "Beta" stays on everything that is built but not tested.
+- The checkout and thank-you pages of the shop load `/assets/img/logo-112.png` and `/favicon.png`: keep both names. Never write an @ into those two templates, it breaks them.
 
 ## Hosting: Vercel (since 29 December 2026)
 

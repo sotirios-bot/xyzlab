@@ -7,7 +7,9 @@
       "has": [{ "type": "host", "value": "xyzlab.vercel.app" }],
       "destination": "https://xyzlab.com/$1",
       "permanent": true
-    }
+    },
+    { "source": "/google-ads-preview/", "destination": "/google-ads-downloader/", "permanent": true },
+    { "source": "/:lang(de|es|fr|pt|ru)/google-ads-preview/", "destination": "/google-ads-downloader/", "permanent": true }
   ],
   "headers": [
     {

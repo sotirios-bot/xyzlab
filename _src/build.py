@@ -4,6 +4,7 @@
   python3 _src/build.py               build every tool, refresh header/footer everywhere
   python3 _src/build.py qr-code-generator   build only the named tools
   python3 _src/build.py --chrome      only refresh header/footer/buttons on the hand-written pages
+  python3 _src/build.py --draft       also build paid tools that have no price or shop link yet, for a preview only
 
 Edit the files in _src, never the generated index.html files. No dependencies.
 """
@@ -16,8 +17,11 @@ LANGS = ['en', 'de', 'es', 'fr', 'pt', 'ru']
 HAND_WRITTEN = ['index.html', 'ppc-campaign-management/index.html', 'seo-aeo-management/index.html',
                 'performance-marketing-training/index.html', 'terms/index.html', '404.html']
 # This order is used everywhere: menu, footer, tool cards, sitemap.
-SLUG = {'utm': 'campaign-utm-builder', 'qr': 'qr-code-generator'}
-ICON = {'utm': 'link', 'qr': 'qr-code'}
+SLUG = {'downloader': 'google-ads-downloader', 'teardown': 'landing-page-teardown', 'grabber': 'on-page-seo-grabber',
+        'utm': 'campaign-utm-builder', 'qr': 'qr-code-generator'}
+GROUPS = [('menu-ads', 'group_ads', ('downloader', 'teardown', 'grabber')), ('menu-links', 'group_links', ('utm', 'qr'))]
+ICON = {'downloader': 'download', 'teardown': 'layers', 'grabber': 'heading', 'utm': 'link', 'qr': 'qr-code'}
+DRAFT = '--draft' in sys.argv
 FLAG = {'en': 'gb', 'pt': 'br'}   # the Portuguese texts are Brazilian
 LANG_NAME = {'en': 'English', 'de': 'Deutsch', 'es': 'Español', 'fr': 'Français', 'pt': 'Português', 'ru': 'Русский'}
 WHATSAPP, YOUTUBE, NEWSLETTER = 'https://wa.me/6594260742', 'https://www.youtube.com/@xyzl', 'https://xyzlab.beehiiv.com/'
@@ -55,6 +59,17 @@ def url(lang, slug):
     return '/%s/' % slug if lang == 'en' else '/%s/%s/' % (lang, slug)
 
 
+def langs_of(slug):
+    """A tool has a page in every language it has a text file for."""
+    return [l for l in LANGS if os.path.exists(os.path.join(SRC, 'tools', slug, l + '.json'))]
+
+
+def tool_link(lang, key):
+    """Address of a tool page and what a link to it needs: the same language where that page exists, English everywhere else."""
+    here = lang in langs_of(SLUG[key])
+    return url(lang if here else 'en', SLUG[key]), '' if here else ' hreflang="en"'
+
+
 # ---------- shared page parts ----------
 
 def build_icons():
@@ -84,10 +99,10 @@ def services(lang):
 
 
 def header(lang, slug=None):
-    """slug: a page that exists in all languages gets the language selector."""
+    """slug: a page that exists in more than one language gets the language selector."""
     s = SITE_STR[lang]
-    li = lambda u, t, i: '<li><a href="%s">%s%s</a></li>' % (u, icon(i), esc(t))
-    tool = lambda k: li(url(lang, SLUG[k]), s[k], ICON[k])
+    li = lambda u, t, i, x='': '<li><a href="%s"%s>%s%s</a></li>' % (u, x, icon(i), esc(t))
+    tool = lambda k: li(tool_link(lang, k)[0], s[k], ICON[k], tool_link(lang, k)[1])
     link = lambda u, t: '        <li><a class="nav-link" href="%s">%s</a></li>' % (u, esc(t))
     group = lambda i, t, keys: '<div><p class="nav-group" id="%s">%s</p><ul aria-labelledby="%s">%s</ul></div>' % (i, esc(t), i, ''.join(tool(k) for k in keys))
     flag = lambda l: '<img class="flag" src="/img/flags/%s.svg" alt="" width="24" height="18" />' % FLAG.get(l, l)
@@ -101,12 +116,12 @@ def header(lang, slug=None):
            '      <button type="button" class="nav-toggle" aria-label="%s" aria-expanded="false" aria-controls="nav-links">%s%s</button>' % (esc(s['menu']), icon('menu'), icon('x')),
            '      <ul class="nav-links" id="nav-links">',
            drop('menu-services', esc(s['services']), '<ul class="nav-menu" id="menu-services">%s</ul>' % ''.join(li(u, t, i) for u, t, i, _ in services(lang))),
-           drop('menu-tools', esc(s['free_tools']), '<div class="nav-menu nav-menu--groups" id="menu-tools">%s</div>' % group('menu-links', s['group_links'], ('utm', 'qr'))),
+           drop('menu-tools', esc(s['tools']), '<div class="nav-menu nav-menu--groups" id="menu-tools">%s</div>' % ''.join(group(i, s[t], keys) for i, t, keys in GROUPS)),
            link('/#about', s['about_me']), link('/#reviews', s['reviews']), link('/#contact', s['contact'])]
-    if slug:
+    if slug and len(langs_of(slug)) > 1:
         out.append(drop('menu-lang', '%s<span class="sr-only">%s: </span>%s' % (flag(lang), esc(s['language']), lang.upper()),
                         '<ul class="nav-menu" id="menu-lang">%s</ul>' % ''.join('<li><a href="%s" hreflang="%s" lang="%s"%s>%s%s</a></li>'
-                        % (url(l, slug), l, l, ' aria-current="page"' if l == lang else '', flag(l), LANG_NAME[l]) for l in LANGS), ' nav-lang'))
+                        % (url(l, slug), l, l, ' aria-current="page"' if l == lang else '', flag(l), LANG_NAME[l]) for l in langs_of(slug)), ' nav-lang'))
     return '\n'.join(out + ['        <li><a class="btn btn-primary btn-sm" href="/#contact">%s</a></li>' % esc(s['talk']), '      </ul>', '    </nav>', '  </header>'])
 
 
@@ -120,7 +135,7 @@ def footer(lang):
         '    <div class="container footer-inner">',
         '      <div class="footer-brand"><p>%s</p></div>' % about,
         col(s['services'], [li(u, t) for u, t, _, _ in services(lang)]),
-        col(s['free_tools'], [li(url(lang, SLUG[k]), s[k]) for k in SLUG]),
+        col(s['tools'], [li(tool_link(lang, k)[0], s[k], tool_link(lang, k)[1]) for k in SLUG]),
         col(s['company'], [li('/#about', s['about_me']), li('/#reviews', s['reviews']), li('/#contact', s['contact']), li('mailto:hello@xyzlab.com', 'hello@xyzlab.com'), li('/terms/', s['terms']), li('/sitemap.xml', s['sitemap'])]),
         col(s['follow'], [li(YOUTUBE, 'YouTube', NEW_TAB), li(NEWSLETTER, s['newsletter'], NEW_TAB)]),
         '    </div>',
@@ -149,7 +164,7 @@ def author_block(lang):
 
 
 def link_cards(cards):
-    return '<div class="card-grid">%s</div>' % ''.join('<a href="%s" class="link-card"><span class="icon-tile">%s</span><span><strong>%s</strong><span>%s</span></span></a>' % (u, icon(i), esc(t), esc(d)) for u, t, i, d in cards)
+    return '<div class="card-grid">%s</div>' % ''.join('<a href="%s"%s class="link-card"><span class="icon-tile">%s</span><span><strong>%s</strong><span>%s</span></span></a>' % (u, (x or [''])[0], icon(i), esc(t), esc(d)) for u, t, i, d, *x in cards)
 
 
 def services_block(lang):
@@ -158,7 +173,7 @@ def services_block(lang):
 
 def more_tools_block(lang, slug):
     s = SITE_STR[lang]
-    cards = [(url(lang, SLUG[k]), s[k], ICON[k], s['d_' + k]) for k in SLUG if SLUG[k] != slug]
+    cards = [(tool_link(lang, k)[0], s[k], ICON[k], s['d_' + k], tool_link(lang, k)[1]) for k in SLUG if SLUG[k] != slug]
     return '<section class="content-section" aria-labelledby="more-h"><h2 id="more-h">%s</h2>%s</section>' % (esc(s['more_h']), link_cards(cards))
 
 
@@ -226,7 +241,7 @@ def check(slug, strings):
     errs = []
     en = dict(walk(strings['en']))
     same_ok = set(strings['en'].get('_same', []))
-    for lang in LANGS:
+    for lang in strings:
         cur = dict(walk(strings[lang]))
         for k in sorted(set(en) - set(cur)):
             if not k.startswith('_same'):
@@ -255,12 +270,29 @@ def check(slug, strings):
 
 # ---------- pages ----------
 
+def shop(slug, cfg):
+    """Price and shop link of a paid tool. Without them the page is only a draft."""
+    p = cfg['shop']
+    if not (p['price'] and p['link']) and not DRAFT:
+        sys.exit('%s: price or shop link is missing in config.json. For a preview: python3 _src/build.py --draft' % slug)
+    if not DRAFT and not any(SITE + url('en', slug) in l and '$%s USD' % p['price'] in l for l in open(os.path.join(ROOT, 'llms.txt'), encoding='utf-8')):
+        sys.exit('%s: write the price ($%s USD) into its line in llms.txt too' % (slug, p['price']))
+    return {'price': p['price'] or '00', 'link': p['link'] or '#'}
+
+
 def schema(lang, slug, s, cfg):
     page, m = SITE + url(lang, slug), s['meta']
-    out = [{'@context': 'https://schema.org', '@type': 'WebApplication', 'name': m['name'], 'alternateName': m['alt'], 'url': page,
-            'description': plain(m['description']), 'applicationCategory': cfg['category'], 'operatingSystem': 'Any', 'browserRequirements': 'JavaScript',
-            'inLanguage': lang, 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
-            'featureList': [plain(x) for x in m['features']], 'publisher': {'@type': 'Organization', 'name': 'XYZ Lab', 'url': SITE}},
+    app = {'@context': 'https://schema.org', '@type': 'WebApplication', 'name': m['name'], 'alternateName': m['alt'], 'url': page,
+           'description': plain(m['description']), 'applicationCategory': cfg['category'], 'operatingSystem': 'Any', 'browserRequirements': 'JavaScript',
+           'inLanguage': lang, 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+           'featureList': [plain(x) for x in m['features']], 'publisher': {'@type': 'Organization', 'name': 'XYZ Lab', 'url': SITE}}
+    if 'shop' in cfg:  # a paid download
+        del app['browserRequirements'], app['isAccessibleForFree']
+        app.update({'@type': 'SoftwareApplication', 'operatingSystem': cfg['systems'], 'softwareVersion': cfg['version'], 'image': SITE + cfg['og_image'],
+                    'offers': {'@type': 'Offer', 'price': shop(slug, cfg)['price'], 'priceCurrency': 'USD', 'url': page}})
+        if 'needs' in cfg:
+            app['softwareRequirements'] = cfg['needs']
+    out = [app,
            {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
                {'@type': 'ListItem', 'position': 1, 'name': SITE_STR[lang]['home'], 'item': SITE + '/'},
                {'@type': 'ListItem', 'position': 2, 'name': plain(m['crumb']), 'item': page}]},
@@ -280,28 +312,28 @@ def guard(params):
 
 
 def build_tool(slug):
-    base = os.path.join(SRC, 'tools', slug)
+    base, langs = os.path.join(SRC, 'tools', slug), langs_of(slug)
     cfg = json.load(open(os.path.join(base, 'config.json'), encoding='utf-8'))
-    strings = {l: json.load(open(os.path.join(base, l + '.json'), encoding='utf-8')) for l in LANGS}
+    strings = {l: json.load(open(os.path.join(base, l + '.json'), encoding='utf-8')) for l in langs}
     check(slug, strings)
-    body = open(os.path.join(base, 'page.tpl'), encoding='utf-8').read()
+    body = open(os.path.join(SRC, 'tools', cfg['template']) if 'template' in cfg else os.path.join(base, 'page.tpl'), encoding='utf-8').read()
+    extra = {'shop': shop(slug, cfg), 'picture': open(os.path.join(base, 'picture.html'), encoding='utf-8').read().strip()} if 'shop' in cfg else {}
     core_str = json.load(open(os.path.join(SRC, 'strings', 'core.json'), encoding='utf-8'))
     data = {k: json.load(open(os.path.join(base, f), encoding='utf-8')) for k, f in cfg.get('data', {}).items()}
     for key, (src, field) in cfg.get('merge', {}).items():
-        for lang in LANGS:  # one row per data entry, with that language's text
+        for lang in langs:  # one row per data entry, with that language's text
             gone = {r['id'] for r in data[src][field]} ^ set(strings[lang][key])
             if gone:
                 sys.exit('%s/%s: %s does not match %s: %s' % (slug, lang, key, src, sorted(gone)))
             strings[lang][key] = [dict(r, **strings[lang][key][r['id']]) for r in data[src][field]]
-    for lang in LANGS:
+    for lang in langs:
         s, m = strings[lang], strings[lang]['meta']
         page = SITE + url(lang, slug)
         crumb = '<nav class="breadcrumb" aria-label="%s"><a href="/">%s</a><span aria-hidden="true">›</span>%s</nav>' % (esc(SITE_STR[lang]['crumbs']), esc(SITE_STR[lang]['home']), esc(plain(m['crumb'])))
         ctx = dict(s, shared_crumb=crumb, lang=lang, slug=slug, core=core_str[lang], site=SITE_STR[lang], cfg=cfg, shared_author=author_block(lang), shared_services=services_block(lang),
-                   shared_more=more_tools_block(lang, slug), shared_faq=faq_block(lang, s['faq']), links={k: url(lang, v) for k, v in SLUG.items()})
+                   shared_more=more_tools_block(lang, slug), shared_faq=faq_block(lang, s['faq']), links={k: tool_link(lang, k)[0] for k in SLUG}, **extra)
         og = cfg.get('og_image', '/og-image.jpg').replace('{lang}', lang)
-        alts = ['  <link rel="alternate" hreflang="x-default" href="%s" />' % (SITE + url('en', slug))] + \
-               ['  <link rel="alternate" hreflang="%s" href="%s" />' % (l, SITE + url(l, slug)) for l in LANGS]
+        alts = ['  <link rel="alternate" hreflang="%s" href="%s" />' % (h, SITE + url(l, slug)) for h, l in [('x-default', 'en')] + [(l, l) for l in langs]] if len(langs) > 1 else []
         js = dict(core_str[lang], **dict(s.get('js', {}), **data))
         out = '\n'.join(filter(None, [
             '<!DOCTYPE html>', '<!-- Generated by _src/build.py. Edit _src/tools/%s instead. -->' % slug,
@@ -319,29 +351,27 @@ def build_tool(slug):
             '  <link rel="preconnect" href="https://fonts.googleapis.com" />', '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />',
             '  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />',
             '  <link rel="stylesheet" href="%s" />' % asset('style.css'), '  <link rel="stylesheet" href="%s" />' % asset('assets/tools/tools.css'),
-            '  <link rel="stylesheet" href="%s" />' % asset('assets/tools/%s.css' % slug) if os.path.exists(os.path.join(ROOT, 'assets/tools/%s.css' % slug)) else '',
+            '\n'.join('  <link rel="stylesheet" href="%s" />' % asset(x) for x in cfg.get('styles', ['assets/tools/%s.css' % slug])),
             schema(lang, slug, s, cfg), '</head>', '<body class="tool-page">', '  ' + GTM_BODY, '  ' + header(lang, slug),
             '  <main id="main">', render(body, ctx).strip(), '  </main>', '  ' + footer(lang),
             '  <script>window.XT=%s</script>' % json.dumps(js, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'),
             '  <script src="%s"></script>' % asset('main.js'), '  <script src="%s"></script>' % asset('assets/tools/core.js'),
-            '\n'.join('  <script src="%s"></script>' % asset(x) for x in cfg.get('scripts', [])),
-            '  <script src="%s"></script>' % asset('assets/tools/%s.js' % slug), '</body>', '</html>', '']))
+            '\n'.join('  <script src="%s"></script>' % asset(x) for x in cfg.get('scripts', []) + ([] if 'template' in cfg else ['assets/tools/%s.js' % slug])), '</body>', '</html>', '']))
         if '—' in re.sub(r'<script[\s\S]*?</script>|<!--[\s\S]*?-->', '', out):
             sys.exit('%s/%s: em dash in the page' % (lang, slug))
         dest = os.path.join(ROOT, url(lang, slug).strip('/'), 'index.html')
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, 'w', encoding='utf-8') as f:
             f.write(out)
-    print('built %s (%d languages)' % (slug, len(LANGS)))
+    print('built %s (%s)%s' % (slug, ', '.join(langs), '  DRAFT, not for the live site: price or shop link is missing' if 'shop' in cfg and not all(cfg['shop'].values()) else ''))
 
 
-def refresh_chrome(files, lang_of):
-    """Swap in the shared header, footer, WhatsApp button and asset versions on pages that are still written by hand."""
+def refresh_chrome(files, lang='en'):
+    """Swap in the shared header, footer, WhatsApp button and asset versions on pages that are written by hand."""
     n = 0
     for rel in files:
         p = os.path.join(ROOT, rel)
         s = o = open(p, encoding='utf-8').read()
-        lang = lang_of(rel)
         s = re.sub(r'<header class="nav-wrapper">[\s\S]*?</header>', lambda m: header(lang), s, count=1)
         s = re.sub(r'<footer class="footer"[\s\S]*?</footer>', lambda m: footer(lang), s, count=1)
         s = re.sub(r'<svg class="icon"[^>]*><use href="/assets/icons\.svg(?:\?v=\w+)?#([\w-]+)"\s*/></svg>', lambda m: icon(m.group(1)), s)
@@ -357,7 +387,7 @@ def refresh_chrome(files, lang_of):
 def site_navigation(lang):
     """Structured data of the home page: the same names, order and links as the menu."""
     s = SITE_STR[lang]
-    pages = [(t, u) for u, t, _, _ in services(lang)] + [(s[k], url(lang, SLUG[k])) for k in SLUG]
+    pages = [(t, u) for u, t, _, _ in services(lang)] + [(s[k], tool_link(lang, k)[0]) for k in SLUG]
     data = {'@context': 'https://schema.org', '@type': 'SiteNavigationElement', 'name': 'Main Navigation',
             'hasPart': [{'@type': 'SiteNavigationElement', 'name': t, 'url': SITE + u} for t, u in pages]}
     return '<script type="application/ld+json">%s</script>' % json.dumps(data, ensure_ascii=False)
@@ -367,7 +397,7 @@ def sitemap():
     """All public pages in menu order. The date of a page changes only when its words change (_src/lastmod.json remembers them)."""
     store = os.path.join(SRC, 'lastmod.json')
     known = json.load(open(store, encoding='utf-8')) if os.path.exists(store) else {}
-    pages = ['/'] + [u for u, _, _, _ in services('en')] + [url(l, t) for l in LANGS for t in SLUG.values()]
+    pages = ['/'] + [u for u, _, _, _ in services('en')] + [url(l, t) for l in LANGS for t in SLUG.values() if l in langs_of(t)]
     dates = {}
     for u in pages:
         s = open(os.path.join(ROOT, u.strip('/'), 'index.html'), encoding='utf-8').read()
@@ -391,9 +421,8 @@ def main():
     if '--chrome' not in args:
         for slug in [a for a in args if not a.startswith('-')] or ready:
             build_tool(slug)
-    if not args or '--chrome' in args:
-        rest = [os.path.join('' if l == 'en' else l, t, 'index.html') for t in SLUG.values() if t not in ready for l in LANGS]
-        refresh_chrome(HAND_WRITTEN + rest, lambda r: r.split('/')[0] if r.split('/')[0] in LANGS else 'en')
+    if not [a for a in args if not a.startswith('-')]:
+        refresh_chrome(HAND_WRITTEN)
     sitemap()
 
 

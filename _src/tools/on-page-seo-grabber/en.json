@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "title": "On-Page SEO Grabber: Page to Excel | XYZ Lab",
+  "description": "Get H1 to H6, body text, links, meta title, meta description and image alt text from any page in a tidy Excel file. Browser extension with PDF export.",
+  "name": "On-Page SEO Grabber", "alt": "On-page SEO extension with Excel export", "crumb": "On-Page SEO Grabber",
+  "features": ["Headings H1 to H6 in page order", "Links with text, URL, rel and place on the page", "Meta title, meta description, canonical, robots, Open Graph, hreflang and structured data", "Images with alt text, missing or empty alt, URL and size", "Body text, including text hidden until clicked", "Quick checks", "Excel and PDF export"]
+ },
+ "h1": "<span class=\"highlight\">On-Page SEO Grabber</span>",
+ "tagline": "Headings, text, links, meta tags and alt text in one Excel file.",
+ "intro": "XYZ Lab's On-Page SEO Grabber is a browser extension that collects the on-page SEO elements of the page you are on. See them in a report, then save them as Excel or PDF.",
+ "buy": "Buy the extension", "see": "See what you get",
+ "runs_on": "For Chrome, Edge, Brave, Opera, Vivaldi and Arc, on Windows and Mac. Version 1.0.",
+ "phone": "The extension needs a browser on a computer. It does not run on a phone.",
+ "picture_label": "What the Excel file looks like",
+ "picture_alt": "Example of the Excel file with six sheets: Checks, Meta data, Headings, Links, Images and alt text, Body text. The Links sheet is open and lists made-up links.",
+ "picture_note": "The Links sheet of a made-up coffee shop page. The file has six sheets.",
+ "setup": {"h": "Download and set up", "p": "You get the download right after you pay. It is one small zip file, below 0.1 MB.",
+  "files": false,
+  "steps": {"items": [
+   "<strong>Extract the zip file</strong> and keep the folder.",
+   "<strong>Open the extensions page of your browser.</strong> Copy this address into the address bar: <span class=\"copy-line\"><code>chrome://extensions</code> <button type=\"button\" class=\"btn-quiet\" data-copy=\"chrome://extensions\" aria-label=\"Copy chrome://extensions\">Copy</button></span> In Edge, use this one: <span class=\"copy-line\"><code>edge://extensions</code> <button type=\"button\" class=\"btn-quiet\" data-copy=\"edge://extensions\" aria-label=\"Copy edge://extensions\">Copy</button></span>",
+   "<strong>Switch on Developer mode.</strong>",
+   "<strong>Choose Load unpacked</strong> and select the folder of the tool.",
+   "<strong>Pin the extension</strong> and click its icon on any page."]},
+  "end": "Tested in Chromium, the browser that Chrome, Edge, Brave, Opera, Vivaldi and Arc are based on. It does not work in Firefox or Safari."},
+ "how": {"h": "How it works in three steps", "steps": [
+  "<strong>Open the page you want to look at.</strong> It reads the page as your browser shows it.",
+  "<strong>Click the icon of the extension.</strong> It collects the elements and shows them in a report.",
+  "<strong>Save the report as Excel or PDF.</strong> In Excel, every part has its own sheet."]},
+ "gets": {"h": "What you get in Excel", "p": "The file has six sheets. The examples are made up.",
+  "c1": "Sheet", "c2": "What it shows", "c3": "Example",
+  "rows": [
+   {"a": "Checks", "b": "Quick signs, such as title length, H1, canonical and missing alt text", "c": "Two images without alt text"},
+   {"a": "Meta data", "b": "Title, description, canonical, robots, language, Open Graph, hreflang and structured data", "c": "Canonical: https://example.com/coffee/"},
+   {"a": "Headings", "b": "H1 to H6 in page order", "c": "H2: How we roast"},
+   {"a": "Links", "b": "Text, URL, internal or external, rel and place on the page", "c": "Shipping, https://example.com/shipping/, internal, footer"},
+   {"a": "Images and alt text", "b": "Alt text, missing or empty alt, image URL and size", "c": "Bag of coffee beans, https://example.com/beans.jpg"},
+   {"a": "Body text", "b": "All text in reading order, including text hidden until clicked", "c": "The answer inside a closed FAQ"}],
+  "end": "You see the same parts in the report first, before you save anything."},
+ "uses": {"h": "What to use it for", "rows": [
+   {"a": "Content audits", "b": "Get the text and the structure of a page without copying by hand."},
+   {"a": "Compare with a competitor", "b": "Save both pages and put the headings and meta data next to each other."},
+   {"a": "Move content to a new site", "b": "Take text, links and image addresses with you in one file."},
+   {"a": "Find images without alt text", "b": "See missing and empty alt text in one list."}],
+  "end": "Do you want help with the next step? I help you rank in search engines and get found in AI answers: <a href=\"/seo-aeo-management/\">SEO &amp; AEO</a>."},
+ "limits": {"h": "Privacy and limits", "a_h": "Privacy", "b_h": "Limits",
+  "a": ["It reads a page only after you click its icon or use its shortcut.", "Nothing is sent anywhere.", "What someone typed into a form is never read."],
+  "b": ["It reads one page at a time and does not crawl a site.", "The checks are quick signs, not a full audit.", "It does not check robots.txt, server headers, speed or rankings."],
+  "note": ""},
+ "faq": [
+  {"q": "Can it crawl my whole site?", "a": "No. It reads the page you have open."},
+  {"q": "Does it read pages built with JavaScript?", "a": "Yes. It reads the page as your browser shows it."},
+  {"q": "What is the difference between missing and empty alt text?", "a": "Missing means there is no alt attribute. Empty is correct for purely decorative images."},
+  {"q": "Does it check rankings or backlinks?", "a": "No, only what is on the page."},
+  {"q": "Which browsers does it work in?", "a": "It is built for Chrome, Edge, Brave, Opera, Vivaldi and Arc, on Windows and Mac, and tested in Chromium, the browser they are all based on. It does not work in Firefox or Safari."}],
+ "js": {"copied_address": "Copied. Paste it into the address bar.", "copy_address": "Copy this address:"}
+}

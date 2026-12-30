@@ -1,0 +1,4 @@
+{"template": "product.tpl", "category": "BusinessApplication", "version": "0.2", "systems": "Windows 10, Windows 11, macOS 12 or newer",
+ "shop": {"price": "", "link": ""},
+ "og_image": "/assets/img/og-google-ads-downloader.png",
+ "styles": ["assets/tools/product.css"], "scripts": ["assets/tools/product.js"]}
