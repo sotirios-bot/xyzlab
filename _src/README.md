@@ -13,7 +13,7 @@
 | One tool | `_src/tools/<slug>/`: `config.json`, `page.tpl`, `en.json` `de.json` `es.json` `fr.json` `pt.json` `ru.json` |
 | Browser code | `assets/tools/core.js` (shared), `assets/tools/<slug>.js`, look: `assets/tools/tools.css`, optional `assets/tools/<slug>.css` |
 
-`python3 _src/build.py <slug>` builds one tool. `--chrome` refreshes header and footer on the hand-written pages. `--draft` also builds paid tools without a price or shop link, for a preview only.
+`python3 _src/build.py <slug>` builds one tool. `--chrome` refreshes header and footer on the hand-written pages. `--draft` also builds paid tools that have no price or shop link yet, with "$00 USD" on the page.
 
 ## config.json
 

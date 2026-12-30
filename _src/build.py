@@ -4,7 +4,7 @@
   python3 _src/build.py               build every tool, refresh header/footer everywhere
   python3 _src/build.py qr-code-generator   build only the named tools
   python3 _src/build.py --chrome      only refresh header/footer/buttons on the hand-written pages
-  python3 _src/build.py --draft       also build paid tools that have no price or shop link yet, for a preview only
+  python3 _src/build.py --draft       also build paid tools that have no price or shop link yet: the page shows "$00 USD"
 
 Edit the files in _src, never the generated index.html files. No dependencies.
 """
@@ -274,7 +274,7 @@ def shop(slug, cfg):
     """Price and shop link of a paid tool. Without them the page is only a draft."""
     p = cfg['shop']
     if not (p['price'] and p['link']) and not DRAFT:
-        sys.exit('%s: price or shop link is missing in config.json. For a preview: python3 _src/build.py --draft' % slug)
+        sys.exit('%s: price or shop link is missing in config.json. To build with a placeholder: python3 _src/build.py --draft' % slug)
     if not DRAFT and not any(SITE + url('en', slug) in l and '$%s USD' % p['price'] in l for l in open(os.path.join(ROOT, 'llms.txt'), encoding='utf-8')):
         sys.exit('%s: write the price ($%s USD) into its line in llms.txt too' % (slug, p['price']))
     return {'price': p['price'] or '00', 'link': p['link'] or '#'}
@@ -288,8 +288,11 @@ def schema(lang, slug, s, cfg):
            'featureList': [plain(x) for x in m['features']], 'publisher': {'@type': 'Organization', 'name': 'XYZ Lab', 'url': SITE}}
     if 'shop' in cfg:  # a paid download
         del app['browserRequirements'], app['isAccessibleForFree']
-        app.update({'@type': 'SoftwareApplication', 'operatingSystem': cfg['systems'], 'softwareVersion': cfg['version'], 'image': SITE + cfg['og_image'],
-                    'offers': {'@type': 'Offer', 'price': shop(slug, cfg)['price'], 'priceCurrency': 'USD', 'url': page}})
+        app.update({'@type': 'SoftwareApplication', 'operatingSystem': cfg['systems'], 'softwareVersion': cfg['version'], 'image': SITE + cfg['og_image']})
+        if cfg['shop']['price']:
+            app['offers'].update(price=cfg['shop']['price'], url=page)
+        else:  # no placeholder price for search engines
+            del app['offers']
         if 'needs' in cfg:
             app['softwareRequirements'] = cfg['needs']
     out = [app,
@@ -363,7 +366,7 @@ def build_tool(slug):
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, 'w', encoding='utf-8') as f:
             f.write(out)
-    print('built %s (%s)%s' % (slug, ', '.join(langs), '  DRAFT, not for the live site: price or shop link is missing' if 'shop' in cfg and not all(cfg['shop'].values()) else ''))
+    print('built %s (%s)%s' % (slug, ', '.join(langs), '  price or shop link is still missing' if 'shop' in cfg and not all(cfg['shop'].values()) else ''))
 
 
 def refresh_chrome(files, lang='en'):
