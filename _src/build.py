@@ -5,6 +5,7 @@
   python3 _src/build.py qr-code-generator   build only the named tools
   python3 _src/build.py --chrome      only refresh header/footer/buttons on the hand-written pages
   python3 _src/build.py --draft       also build paid tools that still miss their shop link, price or pictures
+  python3 _src/build.py --draft --no-pictures   the same, but without a dashed box where a picture is missing
 
 Edit the files in _src, never the generated index.html files. No dependencies.
 """
@@ -22,6 +23,7 @@ SLUG = {'downloader': 'google-ads-downloader', 'teardown': 'landing-page-teardow
 GROUPS = [('menu-research', 'group_research', ('downloader', 'teardown', 'grabber', 'swipe')), ('menu-links', 'group_links', ('utm', 'qr'))]
 ICON = {'downloader': 'download', 'teardown': 'layout-template', 'grabber': 'file-search', 'swipe': 'mail', 'utm': 'link', 'qr': 'qr-code'}
 DRAFT = '--draft' in sys.argv
+BOXES = '--no-pictures' not in sys.argv   # a dashed box shows where a picture is missing
 FLAG = {'en': 'gb', 'pt': 'br'}   # the Portuguese texts are Brazilian
 LANG_NAME = {'en': 'English', 'de': 'Deutsch', 'es': 'Español', 'fr': 'Français', 'pt': 'Português', 'ru': 'Русский'}
 WHATSAPP, YOUTUBE, NEWSLETTER = 'https://wa.me/6594260742', 'https://www.youtube.com/@xyzl', 'https://xyzlab.beehiiv.com/'
@@ -292,7 +294,7 @@ def picture(size, alt, first=False):
     name, w, h = size
     path = 'assets/img/' + name
     if not on_disk(path):   # only with --draft
-        return ('<span role="img" aria-label="%s" style="display:grid;place-content:center;text-align:center;width:%dpx;max-width:100%%;aspect-ratio:%d/%d;border:2px dashed var(--mid);border-radius:var(--radius);'
+        return BOXES and ('<span role="img" aria-label="%s" style="display:grid;place-content:center;text-align:center;width:%dpx;max-width:100%%;aspect-ratio:%d/%d;border:2px dashed var(--mid);border-radius:var(--radius);'
                 'background:var(--white);color:var(--mid)"><b>%s</b>%d &times; %d px</span>' % (esc(alt), w // 2, w, h, name, w, h))
     with open(os.path.join(ROOT, path), 'rb') as f:
         head = f.read(24)
@@ -305,12 +307,13 @@ def picture(size, alt, first=False):
 def product(lang, slug, s, cfg):
     """Everything product.tpl shows beside the texts of the tool: price, pictures, example report, files."""
     p, page, example = PRODUCT_STR[lang], SITE + url(lang, slug), 'assets/examples/' + cfg['example']
+    shots = [dict(t, label=t['name'] or p['report_label'], img=picture(x, t['alt'])) for x, t in zip(cfg['reports'], s['reports'])]
     if len(s['reports']) != len(cfg['reports']):
         sys.exit('%s/%s: every report picture needs its text' % (slug, lang))
     return {'product': p, 'page': page, 'shop': {'price': cfg['shop']['price'] or '00', 'link': cfg['shop']['link'] or '#'},
             'mail': 'mailto:?' + urllib.parse.urlencode({'subject': plain(s['meta']['name']), 'body': page}, quote_via=urllib.parse.quote),
-            'easy_icon': icon('zap'), 'app_picture': picture(cfg['app'], s['app_alt'], True), 'example': asset(example) if on_disk(example) else '#',
-            'pictures': [dict(t, label=t['name'] or p['report_label'], img=picture(x, t['alt'])) for x, t in zip(cfg['reports'], s['reports'])],
+            'easy_icon': icon('zap'), 'app_picture': picture(cfg['app'], s['app_alt'], True), 'example': asset(example) if on_disk(example) else BOXES and '#',
+            'pictures': [x for x in shots if x['img']],
             'files': [dict(f, name='%s-%s.zip' % (cfg['file'], f['id'])) for f in p['files']]}
 
 

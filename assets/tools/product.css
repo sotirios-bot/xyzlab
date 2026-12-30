@@ -1,6 +1,7 @@
 /* Pages of the paid tools: price, pictures of the app and its report, first start. Loaded after tools.css. */
 .tool-hero { padding-bottom: clamp(2rem, 4vw, 3.2rem); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) min(25rem, 38vw); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.hero-grid > :only-child { grid-column: 1 / -1; }   /* no picture yet */
 .tool-hero .price { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; margin: 1.1rem 0 .9rem; color: var(--dark); }
 .tool-hero .price b { font-size: 1.45rem; margin: 0; }
 .tool-hero .price span { text-wrap: balance; }
