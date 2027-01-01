@@ -4,7 +4,7 @@
 
 - No em dashes anywhere on the site. Use a comma.
 - Page titles use `|` as separator, never a dash, and no dates or years.
-- No date on any page: no "Last updated", "checked on" or "compared on", and no date in an example. Only the year in the footer stays.
+- No date on any page: no "Last updated", "checked on" or "compared on", and no date in an example. Only the year in the footer stays, and the example dates inside the supplied pictures of the apps.
 - The language switcher lives in the header only, with flag images. Never put one inside a page.
 - On a translated page every link goes to the same language where that page exists, and no English text is left.
 - Services menu order: Training & Consulting first.
