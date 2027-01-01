@@ -19,9 +19,9 @@ HAND_WRITTEN = ['index.html', 'ppc-campaign-management/index.html', 'seo-aeo-man
                 'performance-marketing-training/index.html', 'terms/index.html', '404.html']
 # This order is used everywhere: menu, footer, tool cards, sitemap.
 SLUG = {'downloader': 'google-ads-downloader', 'teardown': 'landing-page-teardown', 'grabber': 'on-page-seo-grabber',
-        'swipe': 'email-swipe', 'utm': 'campaign-utm-builder', 'qr': 'qr-code-generator'}
-GROUPS = [('menu-research', 'group_research', ('downloader', 'teardown', 'grabber', 'swipe')), ('menu-links', 'group_links', ('utm', 'qr'))]
-ICON = {'downloader': 'download', 'teardown': 'layout-template', 'grabber': 'file-search', 'swipe': 'mail', 'utm': 'link', 'qr': 'qr-code'}
+        'promo': 'promo-email-grabber', 'utm': 'campaign-utm-builder', 'qr': 'qr-code-generator'}
+GROUPS = [('menu-research', 'group_research', ('downloader', 'teardown', 'grabber', 'promo')), ('menu-links', 'group_links', ('utm', 'qr'))]
+ICON = {'downloader': 'download', 'teardown': 'layout-template', 'grabber': 'file-search', 'promo': 'mail', 'utm': 'link', 'qr': 'qr-code'}
 DRAFT = '--draft' in sys.argv
 BOXES = '--no-pictures' not in sys.argv   # a dashed box shows where a picture is missing
 FLAG = {'en': 'gb', 'pt': 'br'}   # the Portuguese texts are Brazilian

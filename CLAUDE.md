@@ -13,7 +13,7 @@
 
 ## One way to write it (checked on all pages, December 2026)
 
-- Tools in this order everywhere (menu, footer, cards, sitemap, `llms.txt`): Google Ads Downloader, Landing Page Teardown, On-Page SEO Grabber, Email Swipe, UTM Builder, QR Code Generator (`SLUG` in `_src/build.py`). Ad channels in texts about his services: Google, ChatGPT, Meta, LinkedIn, TikTok.
+- Tools in this order everywhere (menu, footer, cards, sitemap, `llms.txt`): Google Ads Downloader, Landing Page Teardown, On-Page SEO Grabber, Promo Email Grabber, UTM Builder, QR Code Generator (`SLUG` in `_src/build.py`). Ad channels in texts about his services: Google, ChatGPT, Meta, LinkedIn, TikTok.
 - Main headings (H1) stay as they are unless he says so.
 - Employers: WPP, HAVAS (capitals), Omnicom, Facebook (Meta), in this order.
 - XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914.
@@ -44,7 +44,7 @@ Never edit a generated `index.html`. After a change, check all six languages.
 
 ## Paid tools (since December 2026)
 
-- Google Ads Downloader, Landing Page Teardown, On-Page SEO Grabber and Email Swipe are sold. Never call them free. UTM Builder and QR Code Generator stay free.
+- Google Ads Downloader, Landing Page Teardown, On-Page SEO Grabber and Promo Email Grabber are sold. Never call them free. UTM Builder and QR Code Generator stay free.
 - All four are desktop apps for Windows and Mac (version 0.3), not Chrome extensions. Make the point how easy they are: "Simply run it and start right away", no installation, no browser extension, no account. "Extension" may only appear to say that it is not one or needs none.
 - One payment, no subscription. In his words: "Download once, own forever, free updates".
 - Price and shop link of a tool: `shop` in `_src/tools/<slug>/config.json`, and the price also in its line in `llms.txt`. The build stops without them, and without the pictures. Until all is there, build with `--draft`: a button without a link leads nowhere, a missing picture is a dashed box. Never publish a dashed box: `--draft --no-pictures` leaves out what is missing, and is the build to publish until the pictures are there.

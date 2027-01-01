@@ -9,7 +9,8 @@
       "permanent": true
     },
     { "source": "/google-ads-preview/", "destination": "/google-ads-downloader/", "permanent": true },
-    { "source": "/:lang(de|es|fr|pt|ru)/google-ads-preview/", "destination": "/google-ads-downloader/", "permanent": true }
+    { "source": "/:lang(de|es|fr|pt|ru)/google-ads-preview/", "destination": "/google-ads-downloader/", "permanent": true },
+    { "source": "/email-swipe/", "destination": "/promo-email-grabber/", "permanent": true }
   ],
   "headers": [
     {

@@ -1,22 +1,22 @@
 {
  "meta": {
-  "title": "Email Swipe Tool: Competitor Emails in Excel | XYZ Lab",
+  "title": "Promo Email Grabber: Competitor Emails in Excel | XYZ Lab",
   "description": "Build a competitor email calendar from your Gmail Promotions tab: sender, subject, offer, CTA and send time in Excel. Simply run the app on Windows or Mac.",
-  "name": "Email Swipe", "alt": "Competitor email calendar app", "crumb": "Email Swipe",
+  "name": "Promo Email Grabber", "alt": "Competitor email calendar app", "crumb": "Promo Email Grabber",
   "features": ["Runs without installation, browser extension or account", "Saves sender, subject, preheader, offer, call to action and send time of promotional emails to one Excel file", "Calendar with one row per day and one column per sender", "Senders sheet with emails per week, usual day and usual time", "Recognises offers in the subject, in the preheader and in the text of the email", "Never clicks, types or changes anything in Gmail", "Your emails stay on your computer"]
  },
- "h1": "<span class=\"highlight\">Email Swipe</span> Tool for Competitor Newsletters",
+ "h1": "<span class=\"highlight\">Promo Email Grabber</span> for Competitor Newsletters",
  "tagline": "Open Gmail, scroll your Promotions tab, and get a competitor email calendar in Excel.",
- "intro": "XYZ Lab's Email Swipe is a desktop app that reads the promotional emails in your Gmail and saves the sender, subject, preheader, offer, call to action and send time into one Excel file. Run it next to your browser and scroll through Gmail. It needs no Google sign-in.",
+ "intro": "XYZ Lab's Promo Email Grabber is a desktop app that reads the promotional emails in your Gmail and saves the sender, subject, preheader, offer, call to action and send time into one Excel file. Run it next to your browser and scroll through Gmail. It needs no Google sign-in.",
  "promise": {"items": ["Everything stays on your computer. Your emails are never sent to XYZ Lab or anyone else.", "With <strong>Promotions only</strong>, the normal setting, your personal mail is not saved.", "The app cannot send, delete or change emails."]},
  "runs_on": "For Windows 10 and 11, and for macOS 12 or newer. Works with Gmail in a web browser.",
- "app_alt": "The Email Swipe app window, showing 62 saved emails from 8 senders and the latest promotional emails with their offers and calls to action",
+ "app_alt": "The Promo Email Grabber app window, showing 62 saved emails from 8 senders and the latest promotional emails with their offers and calls to action",
  "reports": [
-  {"name": "Calendar sheet", "alt": "Calendar sheet of the Email Swipe report: one row per day and one column per sender, with send times and subject lines"},
-  {"name": "Emails sheet", "alt": "Emails sheet of the Email Swipe report: date, time, sender, subject, offer, offer type and call to action for each email"},
-  {"name": "Senders sheet", "alt": "Senders sheet of the Email Swipe report: emails per week, usual day and time, share of emails with an offer and most used call to action for each sender"}],
+  {"name": "Calendar sheet", "alt": "Calendar sheet of the Promo Email Grabber report: one row per day and one column per sender, with send times and subject lines"},
+  {"name": "Emails sheet", "alt": "Emails sheet of the Promo Email Grabber report: date, time, sender, subject, offer, offer type and call to action for each email"},
+  {"name": "Senders sheet", "alt": "Senders sheet of the Promo Email Grabber report: emails per week, usual day and time, share of emails with an offer and most used call to action for each sender"}],
  "how": {"steps": [
-   "<strong>Open Email Swipe</strong> and leave it open. It is a small window that stays on top.",
+   "<strong>Open Promo Email Grabber</strong> and leave it open. It is a small window that stays on top.",
    "<strong>Open Gmail in your browser</strong> and scroll through the Promotions tab.",
    "<strong>Click Open Excel Report.</strong> Every email is there, with a calendar by sender."],
   "facts": [
@@ -25,8 +25,8 @@
    {"a": "Every email only once", "b": "Looking at an email again later adds missing details and never makes a second row."},
    {"a": "Promotions only", "b": "With this normal setting, only emails in Gmail's Promotions category are saved. The other setting, <strong>All mail I look at</strong>, saves every list and email you look at."},
    {"a": "No Promotions tab?", "b": "Type <code>category:promotions</code> in Gmail's search box."},
-   {"a": "A tip", "b": "Sign up for competitors' newsletters with one Gmail address. Then open the Promotions tab once a week with Email Swipe running."}]},
- "gets": {"p": "Everything goes into one file, <code>email-swipe.xlsx</code>. The calendar shows who sent what, on which day and at what time.",
+   {"a": "A tip", "b": "Sign up for competitors' newsletters with one Gmail address. Then open the Promotions tab once a week with Promo Email Grabber running."}]},
+ "gets": {"p": "Everything goes into one file, <code>promo-emails.xlsx</code>. The calendar shows who sent what, on which day and at what time.",
   "t": "The file has these three sheets. You can add your own columns and notes, and the app keeps them.", "c1": "Sheet", "c2": "What it shows",
   "rows": [
    {"a": "Emails", "b": "One row per email: date, time, weekday, sender, sender email, subject, preheader, offer, offer type, call to action, link of the call to action, other calls to action, and where it was read"},
