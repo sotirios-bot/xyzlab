@@ -9,9 +9,11 @@
     }
     if (buy) XL.track('buy_click', { version: buy.getAttribute('data-buy') });
   });
-  function wide() {   // a picture that is wider than its box gets a keyboard stop, so the arrow keys can move it
+  function wide() {   // a picture that is wider than its box gets a hint and a keyboard stop, so the arrow keys can move it
     XL.$$('.shot-scroll').forEach(function (box) {
-      if (box.scrollWidth > box.clientWidth) box.tabIndex = 0; else box.removeAttribute('tabindex');
+      var on = box.scrollWidth > box.clientWidth;
+      if (on) box.tabIndex = 0; else box.removeAttribute('tabindex');
+      box.parentNode.classList.toggle('wide', on);
     });
   }
   window.addEventListener('resize', wide);

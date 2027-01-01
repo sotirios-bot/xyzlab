@@ -10,17 +10,19 @@
  "intro": "XYZ Lab's Google Ads Downloader is a desktop app that saves the text ads you see on Google into one Excel file. Run it next to your browser and search as normal.",
  "promise": false,
  "runs_on": "For Windows 10 and 11, and for macOS 12 or newer.",
- "app_alt": "The Google Ads Downloader app window, showing 33 saved ads and the latest text ads for the search \"running shoes\"",
- "reports": [{"name": "", "alt": "Excel report of the Google Ads Downloader: one row per ad with date, search, headline, description, display URL, placement and position"}],
+ "app_alt": "The Google Ads Downloader window with saved text ads and the buttons Open Excel Report and Save Excel Report",
+ "reports": [{"name": "", "alt": "The Excel file google-ads.xlsx with one row per ad"}],
  "how": {"steps": [
    "<strong>Open the Google Ads Downloader</strong> and leave it open. It is a small window that stays on top.",
    "<strong>Search Google in your browser</strong> and scroll as normal.",
    "<strong>Click Open Excel Report.</strong> Every text ad you saw is there, one row per ad."],
+  "note": "", "tip": false,
   "facts": [
    {"a": "Top and bottom of the page", "b": "The app reads the text ads on the Google results page you have open. It never clicks an ad, so it never costs an advertiser money."},
    {"a": "No double rows", "b": "Scrolling does not save the same ad twice. A new search saves its ads again, so you can compare searches."},
-   {"a": "Always in view", "b": "The window shows the latest ads and three numbers: ads saved, ads this session and searches. A <strong>Pause</strong> button stops the saving."}]},
- "gets": {"p": "Every ad goes into the same file, <code>google-ads.xlsx</code>, one row per ad. With <strong>Save Excel Report</strong> you save a copy.",
+   {"a": "Always in view", "b": "The window shows the latest ads and three numbers: ads saved, ads this session and searches. A <strong>Pause</strong> button stops the saving."},
+   {"a": "Your ads from last time", "b": "The app opens with the ads you saved before, so you can carry on. <strong>Clear results</strong> starts a new list and a new Excel file. The earlier file is kept."}]},
+ "gets": {"p": "Every ad goes into the same file, <code>google-ads.xlsx</code>, one row per ad. With <strong>Save Excel Report</strong> you save a copy. After <strong>Clear results</strong>, the app starts a new <code>google-ads.xlsx</code>. The earlier file stays in the same folder, with the date and time in its name, such as <code>google-ads-2027-01-15-0930.xlsx</code>.",
   "t": "These are the 12 columns, with a made-up example:", "c1": "Column", "c2": "Example",
   "rows": [
    {"a": "Date and time", "b": "12 May, 10:14"},
@@ -37,7 +39,7 @@
    {"a": "Results page", "b": "1"}],
   "end": ""},
  "setup": {"needs": "",
-  "beta": "Version 0.3 passed its automatic checks, but it has not been run on real Windows and Mac computers yet. An earlier version (0.1) was confirmed on Windows with Chrome, on live Google results.",
+  "beta": "Version 0.4 passed its automatic checks, but it has not been run on real Windows and Mac computers yet. An earlier version (0.1) was confirmed on Windows with Chrome, on live Google results.",
   "mac_step": "Allow <strong>Accessibility</strong> access when asked. This is how the app reads the results page in the browser.", "mac_note": ""},
  "uses": {"rows": [
    {"a": "See competitors' offers", "b": "Read which offers and claims other advertisers show for your searches."},
@@ -55,7 +57,8 @@
   {"q": "Does it click on ads?", "a": "No, so it never costs the advertiser money."},
   {"q": "Can it download my own campaigns?", "a": "No. It saves ads shown in Google results and does not connect to a Google Ads account."},
   {"q": "Does it save Shopping ads?", "a": "Not yet. Text ads only."},
+  {"q": "Does the app remember my ads?", "a": "Yes. It opens with the ads from last time. Choose <strong>Clear results</strong> to start a new list and a new Excel file. The earlier Excel file is kept."},
   {"q": "Why does my computer show a warning?", "a": "The app is new and not yet registered with Microsoft or Apple."},
-  {"q": "Which browsers does it work with?", "a": "It is built for Chrome, Edge, Firefox, Brave, Opera, Vivaldi and Arc, and for Safari on a Mac. An earlier version (0.1) was confirmed on Windows with Chrome. Version 0.3 is in beta, because it has not been run on real computers yet."}],
+  {"q": "Which browsers does it work with?", "a": "It is built for Chrome, Edge, Firefox, Brave, Opera, Vivaldi and Arc, and for Safari on a Mac. An earlier version (0.1) was confirmed on Windows with Chrome. Version 0.4 is in beta, because it has not been run on real computers yet."}],
  "js": {}
 }

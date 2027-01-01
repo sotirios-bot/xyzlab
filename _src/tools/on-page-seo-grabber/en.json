@@ -1,25 +1,27 @@
 {
  "meta": {
   "title": "On-Page SEO Grabber: Page to Excel | XYZ Lab",
-  "description": "Get H1 to H6, body text, links, meta title, meta description and image alt text from any page in a tidy Excel file. Simply run the app on Windows or Mac.",
+  "description": "Get H1 to H6, body text, links, meta tags and alt text from one page, or up to 20 pages, in a tidy Excel file. Simply run the app on Windows or Mac.",
   "name": "On-Page SEO Grabber", "alt": "On-page SEO app with Excel export", "crumb": "On-Page SEO Grabber",
-  "features": ["Runs without installation, browser extension or account", "Headings H1 to H6 in page order", "Links with text, URL, type, rel and area of the page", "Meta title, meta description, canonical, robots, Open Graph, hreflang and structured data", "Images with alt text, missing or empty alt, URL and size", "Body text, including text that is hidden until clicked", "Quick checks with a result and the reason", "Reads pages built with JavaScript"]
+  "features": ["Runs without installation, browser extension or account", "Headings H1 to H6 in page order", "Links with text, URL, type, rel and area of the page", "Meta title, meta description, canonical, robots, Open Graph, hreflang and structured data", "Images with alt text, missing or empty alt, URL and size", "Body text, including text that is hidden until clicked", "Quick checks with a result and the reason", "Reads pages built with JavaScript", "Reads up to 20 pages into one Excel report, with one row per page on the first sheet"]
  },
  "h1": "<span class=\"highlight\">On-Page SEO Grabber</span>",
  "tagline": "Headings, text, links, meta tags and alt text of any page in one Excel file.",
- "intro": "XYZ Lab's On-Page SEO Grabber is a desktop app that collects the on-page SEO elements of any page into a tidy Excel report. Paste the address and click once.",
+ "intro": "XYZ Lab's On-Page SEO Grabber is a desktop app that collects the on-page SEO elements of any page into a tidy Excel report. Paste the address and click once. Or paste up to 20 addresses and get one report for all of them.",
  "promise": false,
  "runs_on": "For Windows 10 and 11, and for macOS 12 or newer. Needs Google Chrome, Microsoft Edge or Brave on the computer.",
- "app_alt": "The On-Page SEO Grabber app window after reading an example page: 394 words, 9 headings, 24 links, 10 images and two checks to review",
- "reports": [{"name": "Checks sheet", "alt": "Checks sheet of the On-Page SEO Grabber report: meta title, meta description, H1, heading order, canonical, alt text and more, each with a result and the reason"}],
+ "app_alt": "The On-Page SEO Grabber window with the report for one page: six numbers and the checks to review",
+ "reports": [{"name": "Checks sheet", "alt": "The Checks sheet in Excel with the result and the reason for each check"}],
  "how": {"steps": [
    "<strong>Open the On-Page SEO Grabber.</strong>",
    "<strong>Paste the address of a page.</strong> If the page is open in your browser, the app fills the address in for you.",
    "<strong>Click Grab this page.</strong> A few seconds later the report is ready: click <strong>Open Excel Report</strong>."],
+  "note": "For several pages at once, choose <strong>Several pages</strong> and paste up to 20 addresses, one on each line.", "tip": false,
   "facts": [
    {"a": "JavaScript included", "b": "The app loads the page fresh, in the background, and reads it after its JavaScript has run."},
    {"a": "Like a first-time visitor", "b": "It sees the page on a desktop screen, not logged in and with no cookies accepted."},
-   {"a": "A summary straight away", "b": "The window shows words, headings, links, images, images without alt text, and the checks to review."}]},
+   {"a": "A summary straight away", "b": "The window shows words, headings, links, images, images without alt text, and the checks to review."},
+   {"a": "Your last report is there", "b": "The app opens with your last report and your list of pages. <strong>Clear results</strong> empties the window. Your Excel reports stay in the report folder."}]},
  "gets": {"p": "Each page gets its own Excel file. With <strong>Save Excel Report</strong> you save a copy.",
   "t": "The file has these seven sheets:", "c1": "Sheet", "c2": "What it shows",
   "rows": [
@@ -31,26 +33,39 @@
    {"a": "Body text", "b": "All text in reading order, including text that is hidden until clicked"},
    {"a": "Page", "b": "Address, date, and how the page was read"}],
   "end": ""},
+ "more": {"id": "several-pages", "h": "Several pages in one report",
+  "p": "Check a whole set of pages in one go. Choose <strong>Several pages</strong>, paste up to 20 addresses, one on each line, and click <strong>Grab pages</strong>. Each page takes about ten seconds, so 20 pages take a few minutes.",
+  "app_alt": "The On-Page SEO Grabber window after reading six pages",
+  "reports": [{"name": "Overview sheet", "alt": "The Overview sheet in Excel with one row for each of six pages"}],
+  "t": "You get one Excel file for all pages:", "c1": "Sheet", "c2": "What it shows",
+  "rows": [
+   {"a": "Overview", "b": "One row per page: meta title and its length, meta description and its length, H1, number of H1 headings, canonical, robots, language, words, headings, links, images, images without alt text, the number of checks to review and which ones"},
+   {"a": "Checks, Meta data, Headings, Links, Images and alt text, Body text", "b": "The same lists as in the report for one page. A first column says which page each row belongs to"},
+   {"a": "About", "b": "The addresses, the date, and how the pages were read"}],
+  "end": "If one page cannot be read, the report is made from the other pages, and the Overview says which page failed and why."},
  "setup": {"needs": "The app also needs Google Chrome, Microsoft Edge or Brave on the computer. It uses the browser in the background to load the page.",
-  "beta": "Version 0.3 passed its automatic checks, but it has not been run on real Windows and Mac computers yet.",
+  "beta": "Version 0.4 passed its automatic checks, but it has not been run on real Windows and Mac computers yet.",
   "mac_step": "", "mac_note": "The app works without <strong>Accessibility</strong> access. If you allow it, the app fills in the address of the page that is open in your browser."},
  "uses": {"rows": [
    {"a": "Content audits", "b": "Get the text and the structure of a page without copying by hand."},
-   {"a": "Compare with a competitor", "b": "Grab both pages and put the headings and meta data next to each other."},
+   {"a": "Check a set of pages", "b": "Paste your main pages and see every title, description and H1 on one sheet."},
+   {"a": "Compare with a competitor", "b": "Paste both addresses and see the titles, descriptions and headings in one report."},
    {"a": "Move content to a new site", "b": "Take text, links and image addresses with you in one file."},
    {"a": "Find images without alt text", "b": "See missing and empty alt text in one list."},
    {"a": "Brief a writer", "b": "Show the structure of a page with all its headings in order."}],
   "end": "Do you want help with the next step? I help you rank in search engines and get found in AI answers: <a href=\"/seo-aeo-management/\">SEO &amp; AEO</a>."},
  "limits": {
   "a": [],
-  "b": ["It reads one page at a time and does not crawl a site.", "The checks are quick signs, not a full audit.", "It does not check robots.txt, server headers, speed, rankings or backlinks.", "Pages behind a login cannot be read, and some sites block automated visits."],
+  "b": ["It reads the pages you list, up to 20 at a time. It does not crawl a site or find pages by itself.", "The checks are quick signs, not a full audit.", "It does not check robots.txt, server headers, speed, rankings or backlinks.", "Pages behind a login cannot be read, and some sites block automated visits."],
   "note": ""},
  "faq": [
   {"q": "Do I need to install anything?", "a": "No. Download it, open it and paste the address of a page. A Mac asks for your approval the first time."},
   {"q": "Is it a Chrome extension?", "a": "No. It is a desktop app for Windows and Mac. You simply run it and start right away. It only needs Chrome, Edge or Brave to be on the computer."},
-  {"q": "Can it crawl my whole site?", "a": "No. It reads one page at a time."},
+  {"q": "Can I grab several pages at once?", "a": "Yes. Choose <strong>Several pages</strong> and paste up to 20 addresses. You get one report, with one row per page on the first sheet."},
+  {"q": "Can it crawl my whole site?", "a": "No. It reads the pages you paste, up to 20 at a time. It does not follow links to find more pages."},
   {"q": "Does it read pages built with JavaScript?", "a": "Yes. It reads the page after it has loaded fully."},
   {"q": "What is the difference between missing and empty alt text?", "a": "Missing means there is no alt attribute. Empty is correct for purely decorative images."},
-  {"q": "Does it check rankings or backlinks?", "a": "No, only what is on the page."}],
+  {"q": "Does it check rankings or backlinks?", "a": "No, only what is on the page."},
+  {"q": "Does the app remember my last report?", "a": "Yes. It opens with your last report. Choose <strong>Clear results</strong> to empty the window. Your Excel reports are not deleted."}],
  "js": {}
 }

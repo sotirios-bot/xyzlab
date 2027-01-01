@@ -26,9 +26,10 @@ and cleans the address bar before any tag runs. Campaign parameters such as `utm
 language's text by `id`, so a table on the page and the tool use the same data.
 
 A paid tool has no `page.tpl`. It shares `_src/tools/product.tpl`, `assets/tools/product.css` and `product.js`:
-`{"template": "product.tpl", "version": "0.3.0", "systems": "Windows 10, macOS 12 or newer", "needs": "Chrome or Edge", "shop": {"price": "19.99", "link": "https://..."}, "file": "PromoEmailGrabber",
-"app": ["app-email.png", 1060, 1590], "reports": [["report.png", 2826, 1106]], "example": "example.xlsx", "styles": [...], "scripts": [...]}`.
-`app` and `reports` are pictures in `assets/img` with their size in pixels, `example` is an Excel file in `assets/examples`, `file` is the first part of the names of the sold zip files.
+`{"template": "product.tpl", "version": "0.4.0", "systems": "Windows 10, macOS 12 or newer", "needs": "Chrome or Edge", "shop": {"price": "19.99", "link": "https://..."}, "file": "PromoEmailGrabber",
+"app": ["app-email.png", 1060, 1590], "reports": [["report.png", 2826, 1106, "example.xlsx"]], "more": {"app": [...], "reports": [...]}, "styles": [...], "scripts": [...]}`.
+`app` and `reports` are pictures in `assets/img` with their size in pixels. A fourth part is an Excel file in `assets/examples` that can be downloaded under the picture. `file` is the first part of the names of the sold zip files.
+`more` belongs to a second way to use the app (Compare pages, Several pages): its texts are under `more` in `en.json`, with a section of its own after "What you get in Excel".
 What all paid tools say in the same words (offer, buttons, first start, privacy, the last question) is in `_src/strings/product.json`.
 
 ## Strings

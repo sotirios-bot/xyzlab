@@ -1,25 +1,27 @@
 {
  "meta": {
   "title": "Landing Page Teardown Tool for CRO | XYZ Lab",
-  "description": "See the headline, CTAs, form fields, offer, trust signals and pixels of any landing page in one Excel report. Simply run the app on Windows or Mac.",
+  "description": "Headline, CTAs, form fields, offer, trust signals and pixels of any landing page in Excel. Compare up to 4 pages. Simply run the app on Windows or Mac.",
   "name": "Landing Page Teardown", "alt": "Landing page analysis app", "crumb": "Landing Page Teardown",
-  "features": ["Runs without installation, browser extension or account", "Headline and subhead", "Calls to action with link, how often they are used and whether they are on the first screen", "Form fields with type and whether they are required", "Offer wording and trust signals", "Ad pixels, tag managers, analytics, heatmaps, chat and page platform", "Points to check, each with the reason", "Screenshot of the first screen", "Excel report with a column for your notes"]
+  "features": ["Runs without installation, browser extension or account", "Headline and subhead", "Calls to action with link, how often they are used and whether they are on the first screen", "Form fields with type and whether they are required", "Offer wording and trust signals", "Ad pixels, tag managers, analytics, heatmaps, chat and page platform", "Points to check, each with the reason", "Screenshot of the first screen", "Excel report with a column for your notes", "Compares 2 to 4 pages side by side in one Excel report"]
  },
  "h1": "<span class=\"highlight\">Landing Page Teardown</span> Tool",
  "tagline": "Paste the address of any landing page and see what it is made of.",
- "intro": "XYZ Lab's Landing Page Teardown is a desktop app that turns any landing page into a structured Excel report: headline, calls to action, form fields, offer, trust signals and pixels. Paste the address and click once.",
+ "intro": "XYZ Lab's Landing Page Teardown is a desktop app that turns any landing page into a structured Excel report: headline, calls to action, form fields, offer, trust signals and pixels. Paste the address and click once. Or compare up to four pages, yours and your competitors', in one report.",
  "promise": false,
  "runs_on": "For Windows 10 and 11, and for macOS 12 or newer. Needs Google Chrome, Microsoft Edge or Brave on the computer.",
- "app_alt": "The Landing Page Teardown app window after reading an example page: 4 calls to action, 6 form fields, 16 trust signals, 4 pixels and two points to check",
- "reports": [{"name": "", "alt": "Excel report of the Landing Page Teardown: headline, subhead, calls to action, offer, form fields, trust signals and ad pixels of an example page"}],
+ "app_alt": "The Landing Page Teardown window with the report for one page: a screenshot, six numbers and the points to check",
+ "reports": [{"name": "Teardown sheet", "alt": "The Teardown sheet in Excel with the headline, calls to action, offer, form fields and pixels of one page"}],
  "how": {"steps": [
    "<strong>Open Landing Page Teardown.</strong>",
    "<strong>Paste the address of a page.</strong> If the page is open in your browser, the app fills the address in for you.",
    "<strong>Click Grab this page.</strong> A few seconds later the report is ready: click <strong>Open Excel Report</strong>."],
+  "note": "To compare pages, choose <strong>Compare pages</strong> and paste 2 to 4 addresses, one on each line.", "tip": false,
   "facts": [
    {"a": "Loaded in the background", "b": "The app loads the page fresh and reads it. The browser you are working in is not touched."},
    {"a": "Like a first-time visitor", "b": "It sees the page on a desktop screen, not logged in and with no cookies accepted."},
-   {"a": "A summary straight away", "b": "The window shows a small screenshot, the headline, six numbers and the points to check."}]},
+   {"a": "A summary straight away", "b": "The window shows a small screenshot, the headline, six numbers and the points to check."},
+   {"a": "Your last report is there", "b": "The app opens with your last report and your list of pages. <strong>Clear results</strong> empties the window. Your Excel reports stay in the report folder."}]},
  "gets": {"p": "Each page gets its own Excel file. The first sheet sums up the page and has a <strong>Your notes</strong> column for client work.",
   "t": "The file has these nine sheets:", "c1": "Sheet", "c2": "What it shows",
   "rows": [
@@ -33,26 +35,39 @@
    {"a": "Pixels and tools", "b": "Ad pixels, tag managers, analytics, heatmaps, chat, CRM and email tools, cookie banners and the page platform, with IDs when visible and whether each one loaded"},
    {"a": "Page", "b": "Address, date, and how the page was read"}],
   "end": ""},
+ "more": {"id": "compare", "h": "Compare up to four pages",
+  "p": "Put your page next to your competitors' pages. Choose <strong>Compare pages</strong>, paste 2 to 4 addresses, one on each line, and click <strong>Compare pages</strong>. Each page takes about ten seconds.",
+  "app_alt": "The Landing Page Teardown window after comparing three pages",
+  "reports": [{"name": "Compare sheet", "alt": "The Compare sheet in Excel with three landing pages side by side"}],
+  "t": "You get one Excel file with the pages side by side:", "c1": "Sheet", "c2": "What it shows",
+  "rows": [
+   {"a": "Compare", "b": "One column per page and one row per element: address, headline, subhead, first call to action, all calls to action, offer, form fields, trust signals, ad pixels, analytics and tags, and the page's section headings. Below that, seven numbers for each page: calls to action on the first screen, form fields, trust signals, pixels and tools, words, length in screens and points to check. With a <strong>Your notes</strong> column"},
+   {"a": "Screenshot 1 to Screenshot 4", "b": "The first screen of each page, as a new visitor sees it. One sheet per page"},
+   {"a": "Points to check, Calls to action, Form fields, Offer, Trust signals, Pixels and tools", "b": "The same lists as in the report for one page. A first column says which page each row belongs to"},
+   {"a": "About", "b": "The addresses, the date, and how the pages were read"}],
+  "end": "If one page cannot be read, the report is made from the other pages and says which page failed and why."},
  "setup": {"needs": "The app also needs Google Chrome, Microsoft Edge or Brave on the computer. It uses the browser in the background to load the page.",
-  "beta": "Version 0.3 passed its automatic checks, but it has not been run on real Windows and Mac computers yet.",
+  "beta": "Version 0.4 passed its automatic checks, but it has not been run on real Windows and Mac computers yet.",
   "mac_step": "", "mac_note": "The app works without <strong>Accessibility</strong> access. If you allow it, the app fills in the address of the page that is open in your browser."},
  "uses": {"rows": [
    {"a": "Prepare a pitch", "b": "Know what is on a prospect's page before the first call."},
    {"a": "Review a page for CRO", "b": "Start with the facts, then add your own notes in Excel."},
-   {"a": "Compare competitors' landing pages", "b": "Every report has the same sheets, so you can put them next to each other."},
+   {"a": "Compare competitors' landing pages", "b": "Paste up to four addresses and get one report with the pages side by side."},
    {"a": "Check your own page", "b": "Look at the button, the form and the pixels before a campaign starts."}],
   "end": "Do you want help with the ads that lead to the page? I set up and run campaigns: <a href=\"/ppc-campaign-management/\">PPC Advertising</a>."},
  "limits": {
   "a": ["What someone typed into a form is never read."],
-  "b": ["The headline, the offer and the trust signals are found by rules, so check them.", "Offer and trust wording is recognised in English only.", "Pixels can be missing if they wait for cookie consent, run on a server or are blocked.", "Fields in forms embedded from another site cannot be read.", "Pages behind a login cannot be read, and some sites block automated visits.", "It reads one page at a time, and there is no PDF export."],
+  "b": ["The headline, the offer and the trust signals are found by rules, so check them.", "Offer and trust wording is recognised in English only.", "Pixels can be missing if they wait for cookie consent, run on a server or are blocked.", "Fields in forms embedded from another site cannot be read.", "Pages behind a login cannot be read, and some sites block automated visits.", "It compares up to four pages at a time, and there is no PDF export."],
   "note": ""},
  "faq": [
   {"q": "Do I need to install anything?", "a": "No. Download it, open it and paste the address of a page. A Mac asks for your approval the first time."},
   {"q": "Is it a Chrome extension?", "a": "No. It is a desktop app for Windows and Mac. You simply run it and start right away. It only needs Chrome, Edge or Brave to be on the computer."},
+  {"q": "Can I compare my page with a competitor's page?", "a": "Yes. Choose <strong>Compare pages</strong> and paste 2 to 4 addresses. You get one Excel report with one column per page and a screenshot of every page."},
   {"q": "Does it work on any page?", "a": "On public web pages. Pages behind a login and files such as PDFs cannot be read."},
   {"q": "Does it give the page a score?", "a": "No. It shows what is there and lists points to check."},
   {"q": "Why is a pixel missing?", "a": "Many pixels wait until a visitor accepts cookies. The app accepts none, so those pixels do not load."},
   {"q": "Can the owner of the page see that I used it?", "a": "The app visits the page once, like any visitor. It sends nothing to XYZ Lab."},
-  {"q": "Can I send the report to a client?", "a": "Yes. Use <strong>Save Excel Report</strong> to save a copy. Check it first."}],
+  {"q": "Can I send the report to a client?", "a": "Yes. Use <strong>Save Excel Report</strong> to save a copy. Check it first."},
+  {"q": "Does the app remember my last report?", "a": "Yes. It opens with your last report. Choose <strong>Clear results</strong> to empty the window. Your Excel reports are not deleted."}],
  "js": {}
 }

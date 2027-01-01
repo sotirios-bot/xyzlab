@@ -17,16 +17,18 @@
 
 <div class="page-wrap">
   <section class="content-section"><h2>{{product.how_h}}</h2><ol class="steps">{{#how.steps}}<li>{{.}}</li>{{/how.steps}}</ol>
+    {{#how.note}}<p class="after-steps">{{how.note}}</p>{{/how.note}}{{#how.tip}}<p class="callout"><span class="icon-tile">{{tip_icon}}</span><span><strong>{{a}}</strong> {{b}}</span></p>{{/how.tip}}
     <div class="card-grid facts">{{#how.facts}}<div class="tip-card"><h3>{{a}}</h3><p>{{b}}</p></div>{{/how.facts}}</div></section>
 
-  <section class="content-section" id="in-excel"><h2>{{product.gets_h}}</h2><p>{{gets.p}}</p>
-    {{#pictures}}<figure class="shot"><div class="shot-scroll" role="region" aria-label="{{label|attr}}">{{img}}</div><figcaption><span class="chip chip-tip">{{product.example}}</span> {{name}} <span class="swipe">{{product.swipe}}</span></figcaption></figure>
-    {{/pictures}}{{#example}}<p class="example"><a class="btn btn-outline btn-sm" href="{{example|attr}}" download>{{product.report}}</a></p>{{/example}}
-    <p>{{gets.t}}</p>
-    <div class="table-scroll"><table class="spec fit"><thead><tr><th scope="col">{{gets.c1}}</th><th scope="col">{{gets.c2}}</th></tr></thead><tbody>
-      {{#gets.rows}}<tr><th scope="row">{{a}}</th><td>{{b}}</td></tr>{{/gets.rows}}</tbody></table></div>
-    {{#gets.end}}<p>{{gets.end}}</p>{{/gets.end}}</section>
+  {{#sheets}}<section class="content-section" id="{{id}}">{{#app}}<div class="beside"><div>{{/app}}<h2>{{h}}</h2><p>{{p}}</p>{{#app}}</div>
+    <figure class="shot">{{app}}<figcaption><span class="chip chip-tip">{{product.example}}</span></figcaption></figure></div>{{/app}}
+    {{#shots}}<figure class="shot"><div class="shot-scroll" role="region" aria-label="{{label|attr}}">{{img}}</div><figcaption><span class="chip chip-tip">{{product.example}}</span> {{name}} <span class="swipe">{{product.swipe}}</span></figcaption>{{#example}}<a class="btn btn-outline btn-sm" href="{{example|attr}}" download>{{product.report}}</a>{{/example}}</figure>
+    {{/shots}}<p>{{t}}</p>
+    <div class="table-scroll"><table class="spec fit"><thead><tr><th scope="col">{{c1}}</th><th scope="col">{{c2}}</th></tr></thead><tbody>
+      {{#rows}}<tr><th scope="row">{{a}}</th><td>{{b}}</td></tr>{{/rows}}</tbody></table></div>
+    {{#end}}<p>{{end}}</p>{{/end}}</section>
 
+  {{/sheets}}
   <section class="content-section" id="set-up"><h2>{{product.setup_h}}</h2><p>{{product.setup_p}}</p>
     <div class="card-grid">{{#files}}<div class="tip-card"><h3>{{a}}</h3><p>{{b}}</p><p><code>{{name}}</code></p></div>{{/files}}</div>
     <ul class="plain file-notes"><li>{{product.mac_note}}</li>{{#setup.needs}}<li>{{setup.needs}}</li>{{/setup.needs}}<li>{{product.licences}}</li></ul>

@@ -282,7 +282,9 @@ def still_missing(slug, cfg):
     p = cfg['shop']
     if p['price'] and not any(SITE + url('en', slug) in l and '$%s USD' % p['price'] in l for l in open(os.path.join(ROOT, 'llms.txt'), encoding='utf-8')):
         sys.exit('%s: write the price ($%s USD) into its line in llms.txt too' % (slug, p['price']))
-    files = ['assets/img/' + x[0] for x in [cfg['app']] + cfg['reports']] + ['assets/examples/' + cfg['example'], cfg['og_image'].strip('/')]
+    more = cfg.get('more', {'app': [], 'reports': []})
+    shots = [cfg['app']] + cfg['reports'] + [x for x in [more['app']] if x] + more['reports']
+    files = ['assets/img/' + x[0] for x in shots] + ['assets/examples/' + x[3] for x in shots if x[3:]] + [cfg['og_image'].strip('/')]
     gone = ['shop ' + k for k in p if not p[k]] + [f for f in files if not on_disk(f)]
     if gone and not DRAFT:
         sys.exit('%s: still missing: %s. To build anyway: python3 _src/build.py --draft' % (slug, ', '.join(gone)))
@@ -305,15 +307,21 @@ def picture(size, alt, first=False):
 
 
 def product(lang, slug, s, cfg):
-    """Everything product.tpl shows beside the texts of the tool: price, pictures, example report, files."""
-    p, page, example = PRODUCT_STR[lang], SITE + url(lang, slug), 'assets/examples/' + cfg['example']
-    shots = [dict(t, label=t['name'] or p['report_label'], img=picture(x, t['alt'])) for x, t in zip(cfg['reports'], s['reports'])]
-    if len(s['reports']) != len(cfg['reports']):
-        sys.exit('%s/%s: every report picture needs its text' % (slug, lang))
+    """Everything product.tpl shows beside the texts of the tool: price, pictures, example reports, files."""
+    p, page = PRODUCT_STR[lang], SITE + url(lang, slug)
+
+    def shots(files, texts):   # [picture, width, height] or [picture, width, height, example report to download]
+        if len(files) != len(texts):
+            sys.exit('%s/%s: every report picture needs its text' % (slug, lang))
+        out = [dict(t, label=t['name'] or p['report_label'], img=picture(f[:3], t['alt']), example=asset('assets/examples/' + f[3]) if f[3:] and on_disk('assets/examples/' + f[3]) else '') for f, t in zip(files, texts)]
+        return [x for x in out if x['img']]
+
+    sheets = [dict(s['gets'], id='in-excel', h=p['gets_h'], app='', shots=shots(cfg['reports'], s['reports']))]
+    if 'more' in cfg:   # a second way to use the app, with a report of its own
+        sheets.append(dict(s['more'], app=picture(cfg['more']['app'], s['more']['app_alt']), shots=shots(cfg['more']['reports'], s['more']['reports'])))
     return {'product': p, 'page': page, 'shop': {'price': cfg['shop']['price'] or '00', 'link': cfg['shop']['link'] or '#'},
             'mail': 'mailto:?' + urllib.parse.urlencode({'subject': plain(s['meta']['name']), 'body': page}, quote_via=urllib.parse.quote),
-            'easy_icon': icon('zap'), 'app_picture': picture(cfg['app'], s['app_alt'], True), 'example': asset(example) if on_disk(example) else BOXES and '#',
-            'pictures': [x for x in shots if x['img']],
+            'easy_icon': icon('zap'), 'tip_icon': icon('mail-open'), 'app_picture': picture(cfg['app'], s['app_alt'], True), 'sheets': sheets,
             'files': [dict(f, name='%s-%s.zip' % (cfg['file'], f['id'])) for f in p['files']]}
 
 

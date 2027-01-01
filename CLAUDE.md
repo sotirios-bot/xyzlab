@@ -45,12 +45,14 @@ Never edit a generated `index.html`. After a change, check all six languages.
 ## Paid tools (since December 2026)
 
 - Google Ads Downloader, Landing Page Teardown, On-Page SEO Grabber and Promo Email Grabber are sold. Never call them free. UTM Builder and QR Code Generator stay free.
-- All four are desktop apps for Windows and Mac (version 0.3), not Chrome extensions. Make the point how easy they are: "Simply run it and start right away", no installation, no browser extension, no account. "Extension" may only appear to say that it is not one or needs none.
+- All four are desktop apps for Windows and Mac (version 0.4), not Chrome extensions. Make the point how easy they are: "Simply run it and start right away", no installation, no browser extension, no account. "Extension" may only appear to say that it is not one or needs none.
 - One payment, no subscription. In his words: "Download once, own forever, free updates".
 - Price and shop link of a tool: `shop` in `_src/tools/<slug>/config.json`, and the price also in its line in `llms.txt`. The build stops without them, and without the pictures. Until all is there, build with `--draft`: a button without a link leads nowhere, a missing picture is a dashed box. Never publish a dashed box: `--draft --no-pictures` leaves out what is missing, and is the build to publish until the pictures are there.
 - The files that are sold never go into this repository or on the website: both are open to everyone. The shop delivers them.
-- Pictures of the apps and their reports are real and come with the app package: never redraw or replace them, and keep "Example data" under each one. They go into `assets/img`, the example reports into `assets/examples`, their names and sizes into `config.json`.
-- These pages exist in English only. In the other languages the menu, footer and cards link to the English page. A new language needs its `<lang>.json` for each tool and its part in `_src/strings/product.json`.
+- Pictures of the apps and their reports are real and come with the app package: never redraw or replace them, and keep "Example data" under each one. They go into `assets/img`, their names and sizes into `config.json`. Example reports for download only if he says yes: into `assets/examples`, and as the fourth part of the picture in `config.json`. The share images (`og-...png`) are text cards and do not show the app.
+- These pages exist in English only: do not translate them unless he asks. In the other languages the menu, footer and cards link to the English page. A new language needs its `<lang>.json` for each tool and its part in `_src/strings/product.json`.
+- Every app opens with the results from last time, and **Clear results** starts fresh without deleting anything. Promo Email Grabber: always say that opening an email gives additional data.
+- Cards on these pages: the last row never holds a single card.
 - Use only facts about the tools that are confirmed. "Beta" stays on everything that is built but not tested.
 - The checkout and thank-you pages of the shop load `/assets/img/logo-112.png` and `/favicon.png`: keep both names. Never write an @ into those two templates, it breaks them.
 
@@ -62,5 +64,7 @@ Never edit a generated `index.html`. After a change, check all six languages.
 - `www.xyzlab.com` forwards to `xyzlab.com`, set in Vercel under Domains. Keep forwards between own domains there, not in `vercel.json`: two opposite ones send visitors in circles. Only the technical address `xyzlab.vercel.app` is forwarded in `vercel.json`.
 
 ## Forwarding
+
+The old address of the Promo Email Grabber forwards to the new one (`vercel.json`). Keep it.
 
 `/utm-builder` (folder and `.html`) forwards to `/campaign-utm-builder/`. Check on 10 January 2027 in Search Console whether anyone still uses it, then remove it.
