@@ -31,7 +31,7 @@
   {{/sheets}}
   <section class="content-section" id="set-up"><h2>{{product.setup_h}}</h2><p>{{product.setup_p}}</p>
     <div class="card-grid">{{#files}}<div class="tip-card"><h3>{{a}}</h3><p>{{b}}</p><p><code>{{name}}</code></p></div>{{/files}}</div>
-    <ul class="plain file-notes"><li>{{product.mac_note}}</li>{{#setup.needs}}<li>{{setup.needs}}</li>{{/setup.needs}}<li>{{product.licences}}</li></ul>
+    <ul class="plain file-notes"><li>{{product.one_zip}}</li><li>{{product.mac_note}}</li>{{#setup.needs}}<li>{{setup.needs}}</li>{{/setup.needs}}<li>{{product.licences}}</li></ul>
     <div class="two">
       <div class="tip-card"><h3>{{product.win_h}}</h3><ol class="steps">{{#product.win}}<li>{{.}}</li>{{/product.win}}</ol></div>
       <div class="tip-card"><h3>{{product.mac_h}}</h3><ol class="steps">{{#product.mac}}<li>{{.}}</li>{{/product.mac}}{{#setup.mac_step}}<li>{{setup.mac_step}}</li>{{/setup.mac_step}}</ol>{{#setup.mac_note}}<p class="fine">{{setup.mac_note}}</p>{{/setup.mac_note}}</div></div>

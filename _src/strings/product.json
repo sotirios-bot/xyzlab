@@ -13,6 +13,7 @@
    {"id": "Windows", "a": "Windows 10 or 11", "b": "Zip file, 44 MB."},
    {"id": "Mac-AppleSilicon", "a": "Mac with Apple silicon", "b": "Zip file, 40 MB. For M1 or newer."},
    {"id": "Mac-Intel", "a": "Mac with Intel", "b": "Zip file, 42 MB."}],
+  "one_zip": "All three files come in one download of about 127 MB.",
   "mac_note": "The Mac app needs macOS 12 or newer. To see which Mac you have, open the Apple menu and choose <strong>About This Mac</strong>.",
   "licences": "Built with open-source software. The licence notices are inside the download.",
   "win_h": "First start on Windows",
