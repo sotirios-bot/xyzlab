@@ -1,5 +1,5 @@
 {"template": "product.tpl", "category": "BusinessApplication", "version": "0.4.1", "systems": "Windows 10, Windows 11, macOS 12 or newer", "needs": "Gmail in a web browser",
- "shop": {"price": "19.99", "link": ""}, "file": "PromoEmailGrabber",
+ "shop": {"price": "19.99", "link": "https://store.payproglobal.com/checkout?products[1][id]=141546"}, "file": "PromoEmailGrabber",
  "app": ["app-email.png", 1060, 1590],
  "reports": [["report-email-calendar.png", 2826, 1106], ["report-email-list.png", 2754, 1116], ["report-email-senders.png", 2222, 890]],
  "og_image": "/assets/img/og-promo-email-grabber.png",

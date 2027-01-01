@@ -1,5 +1,5 @@
 {"template": "product.tpl", "category": "BusinessApplication", "version": "0.4.0", "systems": "Windows 10, Windows 11, macOS 12 or newer", "needs": "Google Chrome, Microsoft Edge or Brave",
- "shop": {"price": "19.99", "link": ""}, "file": "OnPageSEOGrabber",
+ "shop": {"price": "19.99", "link": "https://store.payproglobal.com/checkout?products[1][id]=141545"}, "file": "OnPageSEOGrabber",
  "app": ["app-seo.png", 1140, 1790],
  "reports": [["report-seo.png", 2370, 1128]],
  "more": {"app": ["app-seo-pages.png", 1140, 1990], "reports": [["report-seo-pages.png", 3046, 1018]]},
