@@ -16,7 +16,7 @@
    "<strong>Open the On-Page SEO Grabber.</strong>",
    "<strong>Paste the address of a page.</strong> If the page is open in your browser, the app fills the address in for you.",
    "<strong>Click Grab this page.</strong> A few seconds later the report is ready: click <strong>Open Excel Report</strong>."],
-  "note": "For several pages at once, choose <strong>Several pages</strong> and paste up to 20 addresses, one on each line.", "tip": false,
+  "note": "For several pages at once, choose <strong>Several pages</strong> and paste up to 20 addresses, one on each line.",
   "facts": [
    {"a": "JavaScript included", "b": "The app loads the page fresh, in the background, and reads it after its JavaScript has run."},
    {"a": "Like a first-time visitor", "b": "It sees the page on a desktop screen, not logged in and with no cookies accepted."},

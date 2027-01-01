@@ -16,7 +16,7 @@
    "<strong>Open Landing Page Teardown.</strong>",
    "<strong>Paste the address of a page.</strong> If the page is open in your browser, the app fills the address in for you.",
    "<strong>Click Grab this page.</strong> A few seconds later the report is ready: click <strong>Open Excel Report</strong>."],
-  "note": "To compare pages, choose <strong>Compare pages</strong> and paste 2 to 4 addresses, one on each line.", "tip": false,
+  "note": "To compare pages, choose <strong>Compare pages</strong> and paste 2 to 4 addresses, one on each line.",
   "facts": [
    {"a": "Loaded in the background", "b": "The app loads the page fresh and reads it. The browser you are working in is not touched."},
    {"a": "Like a first-time visitor", "b": "It sees the page on a desktop screen, not logged in and with no cookies accepted."},

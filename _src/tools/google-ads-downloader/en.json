@@ -16,7 +16,7 @@
    "<strong>Open the Google Ads Downloader</strong> and leave it open. It is a small window that stays on top.",
    "<strong>Search Google in your browser</strong> and scroll as normal.",
    "<strong>Click Open Excel Report.</strong> Every text ad you saw is there, one row per ad."],
-  "note": "", "tip": false,
+  "note": "",
   "facts": [
    {"a": "Top and bottom of the page", "b": "The app reads the text ads on the Google results page you have open. It never clicks an ad, so it never costs an advertiser money."},
    {"a": "No double rows", "b": "Scrolling does not save the same ad twice. A new search saves its ads again, so you can compare searches."},

@@ -17,7 +17,7 @@
 
 <div class="page-wrap">
   <section class="content-section"><h2>{{product.how_h}}</h2><ol class="steps">{{#how.steps}}<li>{{.}}</li>{{/how.steps}}</ol>
-    {{#how.note}}<p class="after-steps">{{how.note}}</p>{{/how.note}}{{#how.tip}}<p class="callout"><span class="icon-tile">{{tip_icon}}</span><span><strong>{{a}}</strong> {{b}}</span></p>{{/how.tip}}
+    {{#how.note}}<p class="after-steps">{{how.note}}</p>{{/how.note}}
     <div class="card-grid facts">{{#how.facts}}<div class="tip-card"><h3>{{a}}</h3><p>{{b}}</p></div>{{/how.facts}}</div></section>
 
   {{#sheets}}<section class="content-section" id="{{id}}">{{#app}}<div class="beside"><div>{{/app}}<h2>{{h}}</h2><p>{{p}}</p>{{#app}}</div>
