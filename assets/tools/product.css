@@ -1,6 +1,6 @@
 /* Pages of the paid tools: price, pictures of the app and its report, first start. Loaded after tools.css. */
 .tool-hero { padding-bottom: clamp(2rem, 4vw, 3.2rem); }
-.hero-grid, .beside { display: grid; grid-template-columns: minmax(0, 1fr) min(25rem, 38vw); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.hero-grid, .beside { display: grid; grid-template-columns: minmax(0, 1fr) min(25rem, 38vw); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
 .hero-grid > :only-child { grid-column: 1 / -1; }   /* no picture yet */
 .tool-hero p, .tool-hero li, .content-section p, .content-section li, .spec td { text-wrap: pretty; }   /* no single short word on the last line */
 .tool-hero .price { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; margin: 1.1rem 0 .9rem; color: var(--dark); }
@@ -22,21 +22,24 @@
 .content-section:nth-of-type(odd) { background: none; box-shadow: none; clip-path: none; }
 .content-section:nth-of-type(even) { background: var(--light); box-shadow: 0 0 0 100vmax var(--light); clip-path: inset(0 -100vmax); }
 
-/* pictures of the app and its report: made at double size, with their own shadow */
-.shot { margin: 0; }
-.shot > img { margin: 0 auto; }
+/* Pictures of the app and its report: made at double size, with a clear margin for their own shadow. The margin hangs out of the column, so the
+   window itself lines up with the text. --w: width of the file in pixels, --x: its clear margin left and right, --k: one of its pixels on the page */
+.shot { --x: 90; --k: calc(100% / (var(--w) - 2 * var(--x))); margin: 0 -1.25rem; padding: 0 1.25rem; }
+.shot > img { width: calc(var(--w) * var(--k)); max-width: none; margin: calc(-45 * var(--k)) calc(-90 * var(--k)) calc(-90 * var(--k)); }
 .shot figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .6rem; margin-top: .7rem; font-size: .95rem; color: var(--mid); }
 .tool-hero .shot figcaption, .beside .shot figcaption { justify-content: center; }
-.shot-scroll { overflow-x: auto; }
+.shot-scroll { --s: max(var(--k), .35px); overflow-x: auto; margin: calc(-40 * var(--s)) calc(-80 * var(--s)) calc(-80 * var(--s)); }
 .shot-scroll > * { min-width: 720px; }
+.shot-scroll > img { width: 100%; min-width: calc(var(--w) * .35px); max-width: none; }   /* smaller than this the words in it cannot be read */
 .shot .btn { margin-top: .9rem; }
-.content-section > .shot { margin-bottom: 1.7rem; }
-.shot + .shot { max-width: 60rem; margin-top: 2rem; }
+.content-section > .shot { --x: 80; max-width: calc((var(--w) - 160) * .5px + 2.5rem); margin-bottom: 1.7rem; }
+.shot + .shot { margin-top: 2rem; }
+@media (max-width: 1240px) { .shot { overflow-x: clip; } }   /* the shadow never makes the page wider than the screen */
 .swipe, .shot + .shot .swipe { display: none; }   /* only under a picture that is wider than its box, and once is enough */
 .wide .swipe { display: inline; }
 
 /* a second way to use the app: the text beside the window */
-.beside { grid-template-columns: minmax(0, 1fr) min(22rem, 34vw); align-items: start; margin-bottom: 1.7rem; }
+.beside { grid-template-columns: minmax(0, 1fr) min(22rem, 34vw); align-items: center; margin-bottom: 1.7rem; }
 .beside p { max-width: 36rem; }
 
 .facts { margin-top: 1.8rem; }
@@ -56,7 +59,7 @@
 
 @media (max-width: 860px) {
   .hero-grid, .beside, .two { grid-template-columns: minmax(0, 1fr); }
-  .tool-hero .shot, .beside .shot { width: min(100%, 25rem); margin: .6rem auto 0; }
+  .tool-hero .shot, .beside .shot { justify-self: center; width: calc(min(100%, 25rem) + 2.5rem); margin: .6rem 0 0; }
 }
 /* cards: the last row never holds a single one */
 @media (max-width: 860px) {

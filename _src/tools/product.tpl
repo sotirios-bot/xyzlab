@@ -12,7 +12,7 @@
     <p class="fine">{{product.version}} {{cfg.version}} <a class="chip chip-warn" href="#beta">Beta</a></p>
     <div class="phone-note"><p><strong>{{product.phone}}</strong> {{product.phone_link}}</p><div class="actions"><a class="btn-quiet" href="{{mail|attr}}">{{product.mail_link}}</a><button type="button" class="btn-quiet" data-copy="{{page|attr}}">{{product.copy_link}}</button></div></div>
   </div>
-  {{#app_picture}}<figure class="shot">{{app_picture}}<figcaption><span class="chip chip-tip">{{product.example}}</span></figcaption></figure>{{/app_picture}}</div>
+  {{#app_picture}}<figure class="shot" style="--w:{{app_width}}">{{app_picture}}<figcaption><span class="chip chip-tip">{{product.example}}</span></figcaption></figure>{{/app_picture}}</div>
 </div></section>
 
 <div class="page-wrap">
@@ -21,8 +21,8 @@
     <div class="card-grid facts">{{#how.facts}}<div class="tip-card"><h3>{{a}}</h3><p>{{b}}</p></div>{{/how.facts}}</div></section>
 
   {{#sheets}}<section class="content-section" id="{{id}}">{{#app}}<div class="beside"><div>{{/app}}<h2>{{h}}</h2><p>{{p}}</p>{{#app}}</div>
-    <figure class="shot">{{app}}<figcaption><span class="chip chip-tip">{{product.example}}</span></figcaption></figure></div>{{/app}}
-    {{#shots}}<figure class="shot"><div class="shot-scroll" role="region" aria-label="{{label|attr}}">{{img}}</div><figcaption><span class="chip chip-tip">{{product.example}}</span> {{name}} <span class="swipe">{{product.swipe}}</span></figcaption>{{#example}}<a class="btn btn-outline btn-sm" href="{{example|attr}}" download>{{product.report}}</a>{{/example}}</figure>
+    <figure class="shot" style="--w:{{w}}">{{app}}<figcaption><span class="chip chip-tip">{{product.example}}</span></figcaption></figure></div>{{/app}}
+    {{#shots}}<figure class="shot" style="--w:{{w}}"><div class="shot-scroll" role="region" aria-label="{{label|attr}}">{{img}}</div><figcaption><span class="chip chip-tip">{{product.example}}</span> {{name}} <span class="swipe">{{product.swipe}}</span></figcaption>{{#example}}<a class="btn btn-outline btn-sm" href="{{example|attr}}" download>{{product.report}}</a>{{/example}}</figure>
     {{/shots}}<p>{{t}}</p>
     <div class="table-scroll"><table class="spec fit"><thead><tr><th scope="col">{{c1}}</th><th scope="col">{{c2}}</th></tr></thead><tbody>
       {{#rows}}<tr><th scope="row">{{a}}</th><td>{{b}}</td></tr>{{/rows}}</tbody></table></div>

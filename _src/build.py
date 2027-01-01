@@ -313,15 +313,15 @@ def product(lang, slug, s, cfg):
     def shots(files, texts):   # [picture, width, height] or [picture, width, height, example report to download]
         if len(files) != len(texts):
             sys.exit('%s/%s: every report picture needs its text' % (slug, lang))
-        out = [dict(t, label=t['name'] or p['report_label'], img=picture(f[:3], t['alt']), example=asset('assets/examples/' + f[3]) if f[3:] and on_disk('assets/examples/' + f[3]) else '') for f, t in zip(files, texts)]
+        out = [dict(t, label=t['name'] or p['report_label'], w=f[1], img=picture(f[:3], t['alt']), example=asset('assets/examples/' + f[3]) if f[3:] and on_disk('assets/examples/' + f[3]) else '') for f, t in zip(files, texts)]
         return [x for x in out if x['img']]
 
-    sheets = [dict(s['gets'], id='in-excel', h=p['gets_h'], app='', shots=shots(cfg['reports'], s['reports']))]
+    sheets = [dict(s['gets'], id='in-excel', h=p['gets_h'], app='', w='', shots=shots(cfg['reports'], s['reports']))]
     if 'more' in cfg:   # a second way to use the app, with a report of its own
-        sheets.append(dict(s['more'], app=picture(cfg['more']['app'], s['more']['app_alt']), shots=shots(cfg['more']['reports'], s['more']['reports'])))
+        sheets.append(dict(s['more'], app=picture(cfg['more']['app'], s['more']['app_alt']), w=cfg['more']['app'][1], shots=shots(cfg['more']['reports'], s['more']['reports'])))
     return {'product': p, 'page': page, 'shop': {'price': cfg['shop']['price'] or '00', 'link': cfg['shop']['link'] or '#'},
             'mail': 'mailto:?' + urllib.parse.urlencode({'subject': plain(s['meta']['name']), 'body': page}, quote_via=urllib.parse.quote),
-            'easy_icon': icon('zap'), 'app_picture': picture(cfg['app'], s['app_alt'], True), 'sheets': sheets,
+            'easy_icon': icon('zap'), 'app_picture': picture(cfg['app'], s['app_alt'], True), 'app_width': cfg['app'][1], 'sheets': sheets,
             'files': [dict(f, name='%s-%s.zip' % (cfg['file'], f['id'])) for f in p['files']]}
 
 
