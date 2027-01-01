@@ -22,10 +22,10 @@
    {"a": "No double rows", "b": "Scrolling does not save the same ad twice. A new search saves its ads again, so you can compare searches."},
    {"a": "Always in view", "b": "The window shows the latest ads and three numbers: ads saved, ads this session and searches. A <strong>Pause</strong> button stops the saving."},
    {"a": "Your ads from last time", "b": "The app opens with the ads you saved before, so you can carry on. <strong>Clear results</strong> starts a new list and a new Excel file. The earlier file is kept."}]},
- "gets": {"p": "Every ad goes into the same file, <code>google-ads.xlsx</code>, one row per ad. With <strong>Save Excel Report</strong> you save a copy. After <strong>Clear results</strong>, the app starts a new <code>google-ads.xlsx</code>. The earlier file stays in the same folder, with the date and time in its name, such as <code>google-ads-2027-01-15-0930.xlsx</code>.",
+ "gets": {"p": "Every ad goes into the same file, <code>google-ads.xlsx</code>, one row per ad. With <strong>Save Excel Report</strong> you save a copy. After <strong>Clear results</strong>, the app starts a new <code>google-ads.xlsx</code>. The earlier file stays in the same folder, with the date and time in its name.",
   "t": "These are the 12 columns, with a made-up example:", "c1": "Column", "c2": "Example",
   "rows": [
-   {"a": "Date and time", "b": "12 May, 10:14"},
+   {"a": "Date and time", "b": "When the ad was saved"},
    {"a": "Search", "b": "trail running shoes"},
    {"a": "Headline", "b": "Trail Shoes for Wet Ground"},
    {"a": "Description", "b": "Soles with a strong grip. Free returns."},

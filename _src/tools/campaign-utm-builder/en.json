@@ -27,7 +27,7 @@
  "ch": {"h": "Which GA4 channel will my link land in?", "p1": "GA4 sorts every visit into a channel by its source, medium and campaign name. It checks the rules from top to bottom, and the first match wins. The builder above uses the same rules.",
   "p2": "A “paid medium” is <code>ppc</code>, <code>retargeting</code>, anything that starts with <code>paid</code> or anything that contains <code>cp</code>, such as <code>cpc</code>, <code>cpm</code> and <code>cpv</code>.",
   "c1": "Channel", "c2": "GA4 rule", "c3": "Example: source / medium", "un": "No rule matches. This is normal for QR codes and print, because GA4 has no channel for them.",
-  "src": "Last checked on 23 December 2026 against Google's <a href=\"https://support.google.com/analytics/answer/9756891\" target=\"_blank\" rel=\"noopener\">default channel group page</a> and its list of known sites."},
+  "src": "Checked against Google's <a href=\"https://support.google.com/analytics/answer/9756891\" target=\"_blank\" rel=\"noopener\">default channel group page</a> and its list of known sites."},
  "channels": {
   "direct": {"rule": "Source is <code>(direct)</code> and the medium is <code>(none)</code> or <code>(not set)</code>. GA4 sets this itself."},
   "cross": {"rule": "The campaign name contains <code>cross-network</code>, such as Performance Max."},
@@ -64,8 +64,7 @@
   {"a": "Agree on one list of mediums", "b": "Two spellings for the same thing split your report in two."},
   {"a": "Keep tags off links inside your site", "b": "They mix campaign data into visits that came from somewhere else."}]},
  "cmp": {"h": "XYZ Lab or Google's Campaign URL Builder?", "p": "Both are free and build correct links. The difference is what happens around the link.", "c1": "Feature",
-  "rows": [{"a": "Result while you type", "b": "Yes", "c": "Yes"}, {"a": "Campaign ID", "b": "Yes", "c": "Yes"}, {"a": "Shows the expected GA4 channel", "b": "Yes", "c": "No"}, {"a": "Cleans upper case and spaces", "b": "Yes", "c": "No"}, {"a": "Presets for ad platforms", "b": "Yes", "c": "No"}, {"a": "Many links at once", "b": "Yes, up to 500", "c": "No"}, {"a": "QR code for the link", "b": "Yes", "c": "No"}, {"a": "Link shortener", "b": "No", "c": "Yes"}, {"a": "Links to Google Play", "b": "No", "c": "Yes"}],
-  "note": "Compared on 22 December 2026."},
+  "rows": [{"a": "Result while you type", "b": "Yes", "c": "Yes"}, {"a": "Campaign ID", "b": "Yes", "c": "Yes"}, {"a": "Shows the expected GA4 channel", "b": "Yes", "c": "No"}, {"a": "Cleans upper case and spaces", "b": "Yes", "c": "No"}, {"a": "Presets for ad platforms", "b": "Yes", "c": "No"}, {"a": "Many links at once", "b": "Yes, up to 500", "c": "No"}, {"a": "QR code for the link", "b": "Yes", "c": "No"}, {"a": "Link shortener", "b": "No", "c": "Yes"}, {"a": "Links to Google Play", "b": "No", "c": "Yes"}]},
  "faq": [
   {"q": "What is a UTM parameter?", "a": "A UTM parameter is a tag in a link that tells Google Analytics 4 where a visitor came from. The main ones are <strong>utm_source</strong>, <strong>utm_medium</strong> and <strong>utm_campaign</strong>. <strong>utm_term</strong>, <strong>utm_content</strong> and <strong>utm_id</strong> are optional."},
   {"q": "What is the difference between source and medium?", "a": "The source is the place, the medium is the kind of traffic. For a Facebook ad the source is <code>facebook</code> and the medium is <code>paid-social</code>. GA4 needs both to pick the right channel."},

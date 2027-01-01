@@ -40,7 +40,7 @@
   "a_h": "Nehmen Sie einen statischen Code", "a": "Der Link bleibt gleich, oder der Code muss jahrelang ohne Abo funktionieren.", "b_h": "Zahlen Sie für einen dynamischen Code", "b": "Das Ziel kann sich nach dem Druck ändern, oder Sie brauchen Scan-Zahlen nach Ort und Gerät.", "c_h": "Der Mittelweg", "c": "Drucken Sie einen kurzen Link auf Ihrer eigenen Domain. Ändert sich das Ziel, leiten Sie ihn selbst um."},
  "versus": {
   "h": "XYZ Lab oder QRFY: Welcher QR-Code-Generator passt?",
-  "p": "QRFY verkauft dynamische Codes im Abo und bietet auch kostenlose statische Codes an. Diese Seite erstellt statische Codes, kostenlos und ohne Konto. Die Angaben zu QRFY stammen von der Website des Anbieters, Stand 23. Dezember 2026.",
+  "p": "QRFY verkauft dynamische Codes im Abo und bietet auch kostenlose statische Codes an. Diese Seite erstellt statische Codes, kostenlos und ohne Konto. Die Angaben zu QRFY stammen von der Website des Anbieters.",
   "c1": "Worauf es ankommt",
   "rows": [
    {

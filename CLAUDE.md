@@ -4,6 +4,7 @@
 
 - No em dashes anywhere on the site. Use a comma.
 - Page titles use `|` as separator, never a dash, and no dates or years.
+- No date on any page: no "Last updated", "checked on" or "compared on", and no date in an example. Only the year in the footer stays.
 - The language switcher lives in the header only, with flag images. Never put one inside a page.
 - On a translated page every link goes to the same language where that page exists, and no English text is left.
 - Services menu order: Training & Consulting first.
@@ -20,7 +21,7 @@
 - Prices always with USD. A new price goes into the home page cards, the service page and `llms.txt`.
 - Headings, labels and lists in sentence case, only product and course names keep capitals. "eCommerce", "mockup", sizes as "1200 × 1200 px".
 - Home and service pages: every section heading has one yellow highlight. Tool pages: only the main heading.
-- Terms page: section 4 covers the free tools, section 5 the three paid services, section 6 the four paid tools. When its text changes, change "Last updated" too.
+- Terms page: section 4 covers the free tools, section 5 the three paid services, section 6 the four paid tools.
 - Training: 3 hours for 1 topic ($400 USD), 6 hours for up to 3 topics ($800 USD).
 - The number "100+ companies" always goes with the word "trained".
 - The Portuguese texts are Brazilian, with the flag of Brazil.

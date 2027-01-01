@@ -22,7 +22,7 @@
 `params` are the tool's own old query-string names. A script at the top of `<head>` moves them (and any `#v=2` link) into `window.__shared`
 and cleans the address bar before any tag runs. Campaign parameters such as `utm_*` stay.
 
-`"data": {"ga4": "channels.json"}` hands a data file to the browser as `XL.t('ga4')`. `"merge": {"channels": ["ga4", "rules"]}` joins its rows with each
+`"data": {"ga4": "channels.json"}` hands a data file to the browser as `XL.t('ga4')`. Its rules follow Google's default channel group page and its list of known sites, last compared on 23 December 2026: that date belongs here, never on the page. `"merge": {"channels": ["ga4", "rules"]}` joins its rows with each
 language's text by `id`, so a table on the page and the tool use the same data.
 
 A paid tool has no `page.tpl`. It shares `_src/tools/product.tpl`, `assets/tools/product.css` and `product.js`:

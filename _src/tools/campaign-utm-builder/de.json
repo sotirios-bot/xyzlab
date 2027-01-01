@@ -26,7 +26,7 @@
  "ch": {"h": "In welchem GA4-Channel landet mein Link?", "p1": "GA4 ordnet jeden Besuch anhand von Quelle, Medium und Kampagnenname einem Channel zu. Die Regeln werden von oben nach unten geprüft, der erste Treffer zählt. Der Builder oben nutzt dieselben Regeln.",
   "p2": "Ein „bezahltes Medium“ ist <code>ppc</code>, <code>retargeting</code>, alles, was mit <code>paid</code> beginnt, und alles, was <code>cp</code> enthält, etwa <code>cpc</code>, <code>cpm</code> und <code>cpv</code>.",
   "c1": "Channel", "c2": "Regel in GA4", "c3": "Beispiel: Quelle / Medium", "un": "Keine Regel passt. Bei QR-Codes und Druck ist das normal, denn GA4 hat dafür keinen Channel.",
-  "src": "Zuletzt geprüft am 23. Dezember 2026, anhand der Google-Seite zur <a href=\"https://support.google.com/analytics/answer/9756891?hl=de\" target=\"_blank\" rel=\"noopener\">Standard-Channelgruppe</a> und der dortigen Liste bekannter Websites."},
+  "src": "Geprüft anhand der Google-Seite zur <a href=\"https://support.google.com/analytics/answer/9756891?hl=de\" target=\"_blank\" rel=\"noopener\">Standard-Channelgruppe</a> und der dortigen Liste bekannter Websites."},
  "channels": {
   "direct": {"rule": "Quelle ist <code>(direct)</code>, Medium ist <code>(none)</code> oder <code>(not set)</code>. Das setzt GA4 selbst."},
   "cross": {"rule": "Der Kampagnenname enthält <code>cross-network</code>, etwa bei Performance Max."},
@@ -63,8 +63,7 @@
   {"a": "Eine feste Liste von Medien", "b": "Zwei Schreibweisen für dasselbe teilen Ihren Bericht in zwei Hälften."},
   {"a": "Keine Tags innerhalb Ihrer Website", "b": "Sie mischen Kampagnendaten in Besuche, die von woanders kamen."}]},
  "cmp": {"h": "XYZ Lab oder der Campaign URL Builder von Google?", "p": "Beide sind kostenlos und erzeugen korrekte Links. Der Unterschied liegt in dem, was rund um den Link passiert.", "c1": "Funktion",
-  "rows": [{"a": "Ergebnis beim Tippen", "b": "Ja", "c": "Ja"}, {"a": "Kampagnen-ID", "b": "Ja", "c": "Ja"}, {"a": "Zeigt den erwarteten GA4-Channel", "b": "Ja", "c": "Nein"}, {"a": "Bereinigt Großbuchstaben und Leerzeichen", "b": "Ja", "c": "Nein"}, {"a": "Vorlagen für Werbeplattformen", "b": "Ja", "c": "Nein"}, {"a": "Viele Links auf einmal", "b": "Ja, bis zu 500", "c": "Nein"}, {"a": "QR-Code zum Link", "b": "Ja", "c": "Nein"}, {"a": "Kurzlinks", "b": "Nein", "c": "Ja"}, {"a": "Links zu Google Play", "b": "Nein", "c": "Ja"}],
-  "note": "Verglichen am 22. Dezember 2026."},
+  "rows": [{"a": "Ergebnis beim Tippen", "b": "Ja", "c": "Ja"}, {"a": "Kampagnen-ID", "b": "Ja", "c": "Ja"}, {"a": "Zeigt den erwarteten GA4-Channel", "b": "Ja", "c": "Nein"}, {"a": "Bereinigt Großbuchstaben und Leerzeichen", "b": "Ja", "c": "Nein"}, {"a": "Vorlagen für Werbeplattformen", "b": "Ja", "c": "Nein"}, {"a": "Viele Links auf einmal", "b": "Ja, bis zu 500", "c": "Nein"}, {"a": "QR-Code zum Link", "b": "Ja", "c": "Nein"}, {"a": "Kurzlinks", "b": "Nein", "c": "Ja"}, {"a": "Links zu Google Play", "b": "Nein", "c": "Ja"}]},
  "faq": [
   {"q": "Was ist ein UTM-Parameter?", "a": "Ein UTM-Parameter ist ein Tag in einem Link, der Google Analytics 4 sagt, woher ein Besucher kommt. Die wichtigsten sind <strong>utm_source</strong>, <strong>utm_medium</strong> und <strong>utm_campaign</strong>. <strong>utm_term</strong>, <strong>utm_content</strong> und <strong>utm_id</strong> sind optional."},
   {"q": "Was ist der Unterschied zwischen Quelle und Medium?", "a": "Die Quelle ist der Ort, das Medium die Art des Traffics. Bei einer Facebook-Anzeige ist die Quelle <code>facebook</code> und das Medium <code>paid-social</code>. GA4 braucht beides, um den richtigen Channel zu wählen."},

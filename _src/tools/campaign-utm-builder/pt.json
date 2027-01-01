@@ -26,7 +26,7 @@
  "ch": {"h": "Em qual canal do GA4 meu link vai cair?", "p1": "O GA4 coloca cada visita em um canal de acordo com a origem, a mídia e o nome da campanha. As regras são verificadas de cima para baixo, e vale a primeira que corresponder. O gerador acima usa as mesmas regras.",
   "p2": "Uma “mídia paga” é <code>ppc</code>, <code>retargeting</code>, tudo o que começa com <code>paid</code> e tudo o que contém <code>cp</code>, como <code>cpc</code>, <code>cpm</code> e <code>cpv</code>.",
   "c1": "Canal", "c2": "Regra no GA4", "c3": "Exemplo: origem / mídia", "un": "Nenhuma regra corresponde. É normal para QR Codes e impressos, porque o GA4 não tem um canal para eles.",
-  "src": "Última verificação em 23 de dezembro de 2026, com a página do Google sobre o <a href=\"https://support.google.com/analytics/answer/9756891?hl=pt-BR\" target=\"_blank\" rel=\"noopener\">grupo de canais padrão</a> e a lista de sites conhecidos."},
+  "src": "Verificado com a página do Google sobre o <a href=\"https://support.google.com/analytics/answer/9756891?hl=pt-BR\" target=\"_blank\" rel=\"noopener\">grupo de canais padrão</a> e a lista de sites conhecidos."},
  "channels": {
   "direct": {"rule": "A origem é <code>(direct)</code> e a mídia é <code>(none)</code> ou <code>(not set)</code>. Quem define é o próprio GA4."},
   "cross": {"rule": "O nome da campanha contém <code>cross-network</code>, como na Performance Max."},
@@ -63,8 +63,7 @@
   {"a": "Defina uma única lista de mídias", "b": "Duas grafias para a mesma coisa dividem seu relatório em dois."},
   {"a": "Nada de tags dentro do seu site", "b": "Elas misturam dados de campanha com visitas que vieram de outro lugar."}]},
  "cmp": {"h": "XYZ Lab ou o Campaign URL Builder do Google?", "p": "Os dois são gratuitos e criam links corretos. A diferença está no que acontece em volta do link.", "c1": "Recurso",
-  "rows": [{"a": "Resultado enquanto você digita", "b": "Sim", "c": "Sim"}, {"a": "ID da campanha", "b": "Sim", "c": "Sim"}, {"a": "Mostra o canal esperado no GA4", "b": "Sim", "c": "Não"}, {"a": "Limpa maiúsculas e espaços", "b": "Sim", "c": "Não"}, {"a": "Modelos para plataformas de anúncios", "b": "Sim", "c": "Não"}, {"a": "Vários links de uma vez", "b": "Sim, até 500", "c": "Não"}, {"a": "QR Code do link", "b": "Sim", "c": "Não"}, {"a": "Encurtador de links", "b": "Não", "c": "Sim"}, {"a": "Links para o Google Play", "b": "Não", "c": "Sim"}],
-  "note": "Comparação feita em 22 de dezembro de 2026."},
+  "rows": [{"a": "Resultado enquanto você digita", "b": "Sim", "c": "Sim"}, {"a": "ID da campanha", "b": "Sim", "c": "Sim"}, {"a": "Mostra o canal esperado no GA4", "b": "Sim", "c": "Não"}, {"a": "Limpa maiúsculas e espaços", "b": "Sim", "c": "Não"}, {"a": "Modelos para plataformas de anúncios", "b": "Sim", "c": "Não"}, {"a": "Vários links de uma vez", "b": "Sim, até 500", "c": "Não"}, {"a": "QR Code do link", "b": "Sim", "c": "Não"}, {"a": "Encurtador de links", "b": "Não", "c": "Sim"}, {"a": "Links para o Google Play", "b": "Não", "c": "Sim"}]},
  "faq": [
   {"q": "O que é um parâmetro UTM?", "a": "Um parâmetro UTM é uma tag em um link que diz ao Google Analytics 4 de onde veio um visitante. Os principais são <strong>utm_source</strong>, <strong>utm_medium</strong> e <strong>utm_campaign</strong>. <strong>utm_term</strong>, <strong>utm_content</strong> e <strong>utm_id</strong> são opcionais."},
   {"q": "Qual é a diferença entre origem e mídia?", "a": "A origem é o lugar, a mídia é o tipo de tráfego. Em um anúncio do Facebook, a origem é <code>facebook</code> e a mídia é <code>paid-social</code>. O GA4 precisa das duas para escolher o canal certo."},

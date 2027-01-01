@@ -40,7 +40,7 @@
   "a_h": "Elige un código estático", "a": "El enlace no va a cambiar, o el código debe funcionar durante años sin suscripción.", "b_h": "Paga por un código dinámico", "b": "El destino puede cambiar después de imprimir, o necesitas contar escaneos por lugar y dispositivo.", "c_h": "El punto medio", "c": "Imprime un enlace corto de tu propio dominio. Si cambia el destino, lo rediriges tú."},
  "versus": {
   "h": "XYZ Lab o QRFY: ¿qué generador de códigos QR te conviene?",
-  "p": "QRFY vende códigos dinámicos por suscripción y también ofrece códigos estáticos gratuitos. Esta página crea códigos estáticos, gratis y sin cuenta. Los datos sobre QRFY proceden de su propia web, a 23 de diciembre de 2026.",
+  "p": "QRFY vende códigos dinámicos por suscripción y también ofrece códigos estáticos gratuitos. Esta página crea códigos estáticos, gratis y sin cuenta. Los datos sobre QRFY proceden de su propia web.",
   "c1": "Qué comparar",
   "rows": [
    {

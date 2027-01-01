@@ -41,7 +41,7 @@
   "a_h": "Take a static code", "a": "The link will stay the same, or the code must work for years without a subscription.", "b_h": "Pay for a dynamic code", "b": "The target may change after printing, or you need scan counts by place and device.", "c_h": "The way in between", "c": "Print a short link on your own domain. If the target changes, you redirect it yourself."},
  "versus": {
   "h": "XYZ Lab or QRFY: which QR code generator fits?",
-  "p": "QRFY sells dynamic codes by subscription and also offers free static codes. This page makes static codes, free and without an account. The facts about QRFY come from its own website on 23 December 2026.",
+  "p": "QRFY sells dynamic codes by subscription and also offers free static codes. This page makes static codes, free and without an account. The facts about QRFY come from its own website.",
   "c1": "What to compare",
   "rows": [
    {

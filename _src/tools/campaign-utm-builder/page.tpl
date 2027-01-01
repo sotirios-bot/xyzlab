@@ -91,7 +91,7 @@
 
   <section class="content-section"><h2>{{cmp.h}}</h2><p>{{cmp.p}}</p>
     <div class="table-scroll"><table class="spec fit"><thead><tr><th scope="col">{{cmp.c1}}</th><th scope="col">XYZ Lab</th><th scope="col">Google</th></tr></thead><tbody>
-      {{#cmp.rows}}<tr><th scope="row">{{a}}</th><td>{{b}}</td><td>{{c}}</td></tr>{{/cmp.rows}}</tbody></table></div><p class="fine">{{cmp.note}}</p></section>
+      {{#cmp.rows}}<tr><th scope="row">{{a}}</th><td>{{b}}</td><td>{{c}}</td></tr>{{/cmp.rows}}</tbody></table></div></section>
 
   {{shared_author}}
   {{shared_services}}
